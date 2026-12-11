@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Vòng lặp sau chạy bao nhiêu lần?",
+      "code_snippet": "for i in range(3, 8):\n    print(i)",
+      "options": ["4 lần", "5 lần", "6 lần", "8 lần"],
+      "correct_index": 1,
+      "explanation": "range(3, 8) gồm 3,4,5,6,7 — tức 5 giá trị, không bao gồm 8.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for i in range(0, 10, 3):\n    print(i, end=\" \")",
+      "options": ["0 3 6 9", "0 3 6", "3 6 9", "0 1 2 3"],
+      "correct_index": 0,
+      "explanation": "Bắt đầu 0, bước 3, dừng trước 10: 0, 3, 6, 9.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "i = 0\nwhile i < 3:\n    print(i)\n    i += 1",
+      "options": ["0 1 2", "0 1 2 3", "1 2 3", "Vòng lặp vô hạn"],
+      "correct_index": 0,
+      "explanation": "In 0,1,2 rồi i = 3 không còn nhỏ hơn 3 nên dừng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Lệnh break trong vòng lặp có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Bỏ qua lượt hiện tại, sang lượt kế", "Thoát khỏi vòng lặp ngay lập tức", "Kết thúc chương trình", "Khởi động lại vòng lặp"],
+      "correct_index": 1,
+      "explanation": "break thoát hẳn khỏi vòng lặp gần nhất; continue mới là bỏ qua lượt hiện tại.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for i in range(1, 6):\n    if i % 2 == 0:\n        continue\n    print(i)",
+      "options": ["1 3 5", "2 4", "1 2 3 4 5", "1 2 3 4 5 6"],
+      "correct_index": 0,
+      "explanation": "Các số chẵn bị continue bỏ qua, chỉ còn in 1, 3, 5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "total = 0\nfor i in range(1, 5):\n    total += i\nprint(total)",
+      "options": ["4", "10", "15", "5"],
+      "correct_index": 1,
+      "explanation": "Tổng 1+2+3+4 = 10.",
+      "difficulty": 1
+    },
+    {
+      "question": "range(5, 0, -1) sinh ra dãy nào?",
+      "code_snippet": null,
+      "options": ["5 4 3 2 1", "5 4 3 2 1 0", "1 2 3 4 5", "0 1 2 3 4 5"],
+      "correct_index": 0,
+      "explanation": "Bắt đầu 5, bước -1, dừng trước 0: 5,4,3,2,1.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for i in range(3):\n    if i == 1:\n        break\n    print(i)",
+      "options": ["0 1 2", "0", "0 1", "1 2"],
+      "correct_index": 1,
+      "explanation": "i = 0 được in; tới i = 1 thì break nên dừng hẳn.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for i in range(2):\n    for j in range(2):\n        print(i, j)",
+      "options": ["4 dòng: (0,0),(0,1),(1,0),(1,1)", "2 dòng", "3 dòng", "Vòng lặp vô hạn"],
+      "correct_index": 0,
+      "explanation": "Hai vòng lặp lồng nhau tạo 2 × 2 = 4 cặp giá trị.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khối else của vòng lặp for chạy khi nào?",
+      "code_snippet": null,
+      "options": ["Mỗi lượt lặp", "Khi vòng lặp kết thúc tự nhiên (không bị break)", "Chỉ khi vòng lặp rỗng", "Không bao giờ chạy"],
+      "correct_index": 1,
+      "explanation": "for...else chạy else khi vòng lặp duyệt hết mà không gặp break.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau gây ra vấn đề gì?",
+      "code_snippet": "n = 5\nwhile n > 0:\n    print(n)",
+      "options": ["Lỗi cú pháp", "In 5 lần rồi dừng", "Vòng lặp vô hạn", "Không in gì"],
+      "correct_index": 2,
+      "explanation": "Thiếu lệnh giảm n nên điều kiện n > 0 luôn đúng — vòng lặp vô hạn.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "s = 0\nfor x in [1, 2, 3, 4]:\n    s += x\nprint(s)",
+      "options": ["10", "4", "1234", "0"],
+      "correct_index": 0,
+      "explanation": "Cộng dồn các phần tử 1+2+3+4 = 10.",
+      "difficulty": 1
+    },
+    {
+      "question": "Lệnh continue khác break ở điểm nào?",
+      "code_snippet": null,
+      "options": ["continue thoát hẳn vòng lặp, break bỏ qua lượt", "continue bỏ qua lượt hiện tại, break thoát hẳn vòng lặp", "Cả hai giống nhau", "continue chỉ dùng trong while"],
+      "correct_index": 1,
+      "explanation": "continue nhảy sang lượt kế tiếp; break dừng vòng lặp hoàn toàn.",
+      "difficulty": 1
+    },
+    {
+      "question": "range(1, 10, 2) sinh ra bao nhiêu giá trị?",
+      "code_snippet": null,
+      "options": ["5", "4", "9", "10"],
+      "correct_index": 0,
+      "explanation": "1,3,5,7,9 — 5 giá trị.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for i in range(5):\n    pass\nprint(i)",
+      "options": ["4", "5", "0", "Lỗi NameError"],
+      "correct_index": 0,
+      "explanation": "Sau vòng lặp, i giữ giá trị cuối cùng là 4.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau đếm gì?",
+      "code_snippet": "count = 0\nfor i in range(1, 11):\n    if i % 3 == 0:\n        count += 1\nprint(count)",
+      "options": ["3", "4", "10", "1"],
+      "correct_index": 0,
+      "explanation": "Các bội của 3 trong 1..10 là 3, 6, 9 — có 3 số.",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn lặp đúng N lần (N nhập từ bàn phím), cách viết nào đúng?",
+      "code_snippet": null,
+      "options": ["for i in range(N):", "for i in range(1, N):", "while N:", "for i in N:"],
+      "correct_index": 0,
+      "explanation": "range(N) sinh N giá trị 0..N-1, lặp đúng N lần.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "i = 10\nwhile i > 0:\n    i -= 3\nprint(i)",
+      "options": ["1", "-2", "0", "10"],
+      "correct_index": 1,
+      "explanation": "10 -> 7 -> 4 -> 1 -> -2; khi i = -2 thì i > 0 sai nên dừng, in -2.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for ch in \"abc\":\n    print(ch, end=\"-\")",
+      "options": ["a-b-c-", "abc", "a b c", "c-b-a-"],
+      "correct_index": 0,
+      "explanation": "Lặp qua từng ký tự, mỗi ký tự kèm dấu '-' và không xuống dòng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vòng lặp nào phù hợp nhất khi số lần lặp CHƯA biết trước?",
+      "code_snippet": null,
+      "options": ["for", "while", "range", "match"],
+      "correct_index": 1,
+      "explanation": "while lặp theo điều kiện, phù hợp khi chưa biết số lần lặp chính xác.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tổng các số chẵn từ 1 đến N",
+      "description": "Đọc số nguyên dương $N$ ($1 \\le N \\le 10^6$). Tính và in ra tổng các số chẵn trong đoạn từ $1$ đến $N$.",
+      "test_cases": [
+        { "input": "5", "expected_output": "6", "is_sample": true, "note": "2 + 4 = 6" },
+        { "input": "10", "expected_output": "30", "is_sample": true, "note": "2+4+6+8+10 = 30" },
+        { "input": "1", "expected_output": "0", "is_sample": false, "note": "Trường hợp biên: không có số chẵn" },
+        { "input": "2", "expected_output": "2", "is_sample": false, "note": "Trường hợp biên: chỉ có số 2" }
+      ],
+      "hints": [
+        "Đọc N = int(input()).",
+        "Khởi tạo total = 0 rồi lặp i từ 1 đến N.",
+        "Nếu i % 2 == 0 thì cộng vào total. Có thể dùng range(2, N + 1, 2) để lặp thẳng các số chẵn."
+      ],
+      "solution": "n = int(input())\ntotal = 0\nfor i in range(2, n + 1, 2):\n    total += i\nprint(total)",
+      "difficulty": 2
+    }
+  ]
+}

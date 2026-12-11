@@ -1,0 +1,180 @@
+{
+  "quizzes": [
+    {
+      "question": "Vòng lặp for (int i = 0; i < 5; i++) chạy bao nhiêu lần?",
+      "code_snippet": null,
+      "options": ["4", "5", "6", "Vô hạn"],
+      "correct_index": 1,
+      "explanation": "i nhận giá trị 0,1,2,3,4 — tổng 5 lần.",
+      "difficulty": 1
+    },
+    {
+      "question": "Sự khác biệt chính giữa while và do-while là gì?",
+      "code_snippet": null,
+      "options": ["while chạy nhanh hơn", "do-while chạy thân ít nhất một lần", "do-while không có điều kiện", "while không có break"],
+      "correct_index": 1,
+      "explanation": "do-while kiểm tra điều kiện sau khi chạy thân nên luôn chạy ít nhất một lần.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for (int i = 1; i <= 10; i++) {\n    if (i == 5) break;\n    cout << i << \" \";\n}",
+      "options": ["1 2 3 4", "1 2 3 4 5", "5 6 7 8 9 10", "1 2 3 4 5 6 7 8 9 10"],
+      "correct_index": 0,
+      "explanation": "break khi i = 5, nên in 1 2 3 4.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for (int i = 1; i <= 6; i++) {\n    if (i % 2 == 0) continue;\n    cout << i << \" \";\n}",
+      "options": ["1 3 5", "2 4 6", "1 2 3 4 5 6", "1 2 3"],
+      "correct_index": 0,
+      "explanation": "continue bỏ qua số chẵn, chỉ in 1 3 5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Range-based for (int x : a) dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Đếm số phần tử", "Duyệt từng phần tử của dãy", "Sắp xếp dãy", "Xóa dãy"],
+      "correct_index": 1,
+      "explanation": "Cú pháp for (kiểu x : dãy) duyệt lần lượt các phần tử.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int s = 0;\nfor (int i = 1; i <= 4; i++) s += i;\ncout << s;",
+      "options": ["4", "10", "15", "24"],
+      "correct_index": 1,
+      "explanation": "1+2+3+4 = 10.",
+      "difficulty": 1
+    },
+    {
+      "question": "Điều gì xảy ra nếu điều kiện vòng lặp không bao giờ sai?",
+      "code_snippet": null,
+      "options": ["Lỗi biên dịch", "Vòng lặp vô hạn", "Vòng lặp chạy 1 lần", "Chương trình bỏ qua vòng lặp"],
+      "correct_index": 1,
+      "explanation": "Không có điều kiện dừng sẽ tạo vòng lặp vô hạn.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for (int i = 0; i < 3; i++)\n    for (int j = 0; j < 2; j++)\n        cout << i << j << \" \";",
+      "options": ["00 01 10 11 20 21", "01 11 21", "00 10 20", "00 01 02"],
+      "correct_index": 0,
+      "explanation": "Vòng lặp lồng nhau sinh 6 cặp: 00, 01, 10, 11, 20, 21.",
+      "difficulty": 3
+    },
+    {
+      "question": "while (true) khác gì while (1)?",
+      "code_snippet": null,
+      "options": ["Khác hoàn toàn", "Không khác, cả hai là vòng lặp vô hạn vô điều kiện", "while(true) nhanh hơn", "while(1) bị lỗi"],
+      "correct_index": 1,
+      "explanation": "true chuyển thành 1, nên cả hai đều là vòng lặp vô hạn cần break để thoát.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int i = 0;\nwhile (i < 3) {\n    cout << i;\n    i += 2;\n}",
+      "options": ["012", "02", "0", "0123"],
+      "correct_index": 1,
+      "explanation": "i = 0, rồi 2; khi i = 4 (sau tăng) thì dừng. In 0 rồi 2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để sửa giá trị từng phần tử qua range-based for, cần khai báo thế nào?",
+      "code_snippet": null,
+      "options": ["for (int x : a)", "for (int &x : a)", "for (int *x : a)", "for (int x[] : a)"],
+      "correct_index": 1,
+      "explanation": "Dùng tham chiếu int &x để sửa trực tiếp phần tử trong dãy.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra mấy lần 'hi'?",
+      "code_snippet": "int n = 3;\ndo {\n    cout << \"hi\";\n    n--;\n} while (n > 0);",
+      "options": ["1", "2", "3", "0"],
+      "correct_index": 2,
+      "explanation": "n = 3 -> chạy 3 lần (3, 2, 1) rồi dừng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh break trong vòng lặp lồng nhau thoát khỏi vòng nào?",
+      "code_snippet": null,
+      "options": ["Tất cả các vòng", "Chỉ vòng lặp gần nhất đang chứa nó", "Vòng ngoài cùng", "Không thoát được"],
+      "correct_index": 1,
+      "explanation": "break chỉ thoát vòng lặp bao quanh nó gần nhất.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for (int i = 10; i > 0; i -= 3) cout << i << \" \";",
+      "options": ["10 7 4 1", "10 7 4", "10 9 8", "10 7 4 1 -2"],
+      "correct_index": 0,
+      "explanation": "10, 7, 4, 1 rồi i = -2 không thỏa i > 0 nên dừng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vòng lặp nào phù hợp khi cần chạy thân ít nhất một lần rồi mới kiểm tra điều kiện?",
+      "code_snippet": null,
+      "options": ["for", "while", "do-while", "range-based for"],
+      "correct_index": 2,
+      "explanation": "do-while kiểm tra điều kiện sau, đảm bảo thân chạy ít nhất một lần.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vòng lặp nào phù hợp nhất khi biết trước chính xác số lần lặp?",
+      "code_snippet": null,
+      "options": ["for", "while", "do-while", "range-based for"],
+      "correct_index": 0,
+      "explanation": "Khi biết trước số lần lặp, for với biến đếm là lựa chọn tự nhiên nhất.",
+      "difficulty": 1
+    },
+    {
+      "question": "for (;;) tương đương với điều gì?",
+      "code_snippet": null,
+      "options": ["Vòng lặp vô hạn", "Lỗi cú pháp", "Vòng lặp chạy một lần", "Vòng lặp không chạy"],
+      "correct_index": 0,
+      "explanation": "Cả ba phần của for đều bỏ trống nên điều kiện luôn đúng, tạo vòng lặp vô hạn cần break để thoát.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int i = 0;\nwhile (i < 5) {\n    i++;\n    if (i == 3) continue;\n    cout << i;\n}",
+      "options": ["12345", "1245", "1234", "12"],
+      "correct_index": 1,
+      "explanation": "continue bỏ qua lần i = 3, các giá trị in ra là 1 2 4 5.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int s = 0;\nfor (int i = 1; i <= 5; i++)\n    if (i % 2 == 0) s += i;\ncout << s;",
+      "options": ["6", "9", "15", "2"],
+      "correct_index": 0,
+      "explanation": "Chỉ cộng các số chẵn: 2 + 4 = 6.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì khi điều kiện ngay từ đầu đã sai?",
+      "code_snippet": "int n = 0;\ndo {\n    cout << n;\n} while (n > 0);",
+      "options": ["Không in gì", "0", "-1", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "do-while luôn chạy thân ít nhất một lần nên in 0 rồi mới kiểm tra điều kiện sai.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "In bảng cửu chương",
+      "description": "Đọc một số nguyên $n$ ($1 \\le n \\le 9$). In ra bảng cửu chương của $n$ theo định dạng `n x i = ket_qua`, mỗi dòng cho $i$ từ 1 đến 9.",
+      "test_cases": [
+        { "input": "3", "expected_output": "3 x 1 = 3\n3 x 2 = 6\n3 x 3 = 9\n3 x 4 = 12\n3 x 5 = 15\n3 x 6 = 18\n3 x 7 = 21\n3 x 8 = 24\n3 x 9 = 27", "is_sample": true, "note": "Bảng cửu chương 3" },
+        { "input": "1", "expected_output": "1 x 1 = 1\n1 x 2 = 2\n1 x 3 = 3\n1 x 4 = 4\n1 x 5 = 5\n1 x 6 = 6\n1 x 7 = 7\n1 x 8 = 8\n1 x 9 = 9", "is_sample": false, "note": "Trường hợp biên: n = 1" }
+      ],
+      "hints": [
+        "Dùng vòng for i từ 1 đến 9.",
+        "In theo định dạng: cout << n << \" x \" << i << \" = \" << n * i << endl;"
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    for (int i = 1; i <= 9; i++) {\n        cout << n << \" x \" << i << \" = \" << n * i << endl;\n    }\n    return 0;\n}",
+      "difficulty": 1
+    }
+  ]
+}

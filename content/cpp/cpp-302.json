@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Câu lệnh nào tạo cửa sổ 800x600 có tiêu đề trong SFML?",
+      "code_snippet": null,
+      "options": ["sf::RenderWindow window(800, 600, \"Game\");", "sf::RenderWindow window(sf::VideoMode(800, 600), \"Game\");", "sf::Window window = sf::VideoMode(800, 600);", "sf::RenderWindow window(\"Game\", 800, 600);"],
+      "correct_index": 1,
+      "explanation": "Cửa sổ được tạo bằng sf::RenderWindow(sf::VideoMode(rong, cao), \"tieu de\").",
+      "difficulty": 1
+    },
+    {
+      "question": "Trình tự vẽ đúng trong một khung hình là gì?",
+      "code_snippet": null,
+      "options": ["draw -> clear -> display", "clear -> draw -> display", "display -> draw -> clear", "clear -> display -> draw"],
+      "correct_index": 1,
+      "explanation": "Xóa màn hình bằng clear, vẽ bằng draw, rồi hiện lên bằng display.",
+      "difficulty": 1
+    },
+    {
+      "question": "window.display() làm gì?",
+      "code_snippet": null,
+      "options": ["Hiện nội dung đã vẽ lên cửa sổ", "Xóa toàn bộ khung hình", "Đóng cửa sổ", "Đổi màu nền"],
+      "correct_index": 0,
+      "explanation": "display() trao đổi buffer và hiển thị những gì đã vẽ ra cửa sổ.",
+      "difficulty": 1
+    },
+    {
+      "question": "window.clear(sf::Color::Black) làm gì?",
+      "code_snippet": null,
+      "options": ["Xóa toàn bộ khung hình trước bằng màu đen", "Vẽ một hình chữ nhật đen", "Đổi tiêu đề cửa sổ thành Black", "Tắt cửa sổ"],
+      "correct_index": 0,
+      "explanation": "clear() xóa nội dung khung hình trước đó và tô bằng màu truyền vào.",
+      "difficulty": 1
+    },
+    {
+      "question": "sf::CircleShape circle(50.f); tạo hình gì?",
+      "code_snippet": null,
+      "options": ["Hình tròn bán kính 50 pixel", "Hình tròn đường kính 50 pixel", "Hình vuông cạnh 50 pixel", "50 hình tròn"],
+      "correct_index": 0,
+      "explanation": "Tham số của sf::CircleShape là bán kính, nên 50.f là bán kính 50 pixel.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh nào tạo hình chữ nhật rộng 100, cao 50?",
+      "code_snippet": null,
+      "options": ["sf::RectangleShape r(100.f, 50.f);", "sf::RectangleShape r(sf::Vector2f(100.f, 50.f));", "sf::RectangleShape r(sf::Vector2i(100, 50));", "sf::RectangleShape r = {100, 50};"],
+      "correct_index": 1,
+      "explanation": "sf::RectangleShape nhận sf::Vector2f kích thước (rong, cao).",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau đặt tâm hình tròn ở (320, 240) đúng hay sai?",
+      "code_snippet": "sf::CircleShape ball(40.f);\nball.setOrigin(40.f, 40.f);\nball.setPosition(320.f, 240.f);",
+      "options": ["Đúng, vì origin bằng bán kính nên tâm nằm ở vị trí đặt", "Sai, phải dùng setCenter", "Sai, CircleShape không có origin", "Sai, phải nhân đôi bán kính"],
+      "correct_index": 0,
+      "explanation": "Với hình tròn, đặt origin bằng bán kính thì điểm neo trùng tâm, setPosition đặt tại tâm.",
+      "difficulty": 2
+    },
+    {
+      "question": "sf::Color(255, 0, 0) là màu gì?",
+      "code_snippet": null,
+      "options": ["Đỏ", "Xanh lá", "Xanh dương", "Đen"],
+      "correct_index": 0,
+      "explanation": "Thứ tự tham số là đỏ, lục, lam (RGB), nên (255,0,0) là màu đỏ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Màu nào KHÔNG phải màu có sẵn của sf::Color?",
+      "code_snippet": null,
+      "options": ["sf::Color::Red", "sf::Color::Yellow", "sf::Color::Purple", "sf::Color::Cyan"],
+      "correct_index": 2,
+      "explanation": "SFML có Red, Yellow, Cyan... nhưng không có sf::Color::Purple.",
+      "difficulty": 2
+    },
+    {
+      "question": "Gốc tọa độ (0, 0) của SFML nằm ở đâu?",
+      "code_snippet": null,
+      "options": ["Góc trên-trái, trục y hướng xuống dưới", "Góc dưới-trái, trục y hướng lên trên", "Chính giữa cửa sổ", "Góc trên-phải, trục y hướng xuống"],
+      "correct_index": 0,
+      "explanation": "SFML dùng gốc ở góc trên-trái với trục x sang phải và trục y hướng xuống.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao đặt setOrigin là quan trọng?",
+      "code_snippet": null,
+      "options": ["Quyết định điểm neo khi đặt vị trí và xoay", "Đổi màu của hình", "Đặt lại kích thước cửa sổ", "Tắt chế độ vẽ"],
+      "correct_index": 0,
+      "explanation": "Origin là điểm neo: setPosition đặt điểm này và hình xoay quanh nó.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phải gọi window.draw(shape) bao nhiêu lần để hiện một hình trong khung hình?",
+      "code_snippet": null,
+      "options": ["Một lần mỗi khung hình", "Chỉ một lần cho cả chương trình", "Hai lần mỗi khung hình", "Không cần gọi, SFML tự vẽ"],
+      "correct_index": 0,
+      "explanation": "Vì màn hình được clear mỗi khung hình, phải draw lại đối tượng mỗi khung hình.",
+      "difficulty": 2
+    },
+    {
+      "question": "Sự kiện nào dùng để đóng cửa sổ khi bấm nút X?",
+      "code_snippet": null,
+      "options": ["sf::Event::Closed", "sf::Event::Resized", "sf::Event::LostFocus", "sf::Event::MouseMoved"],
+      "correct_index": 0,
+      "explanation": "Khi bấm nút X, event.type là sf::Event::Closed; ta gọi window.close().",
+      "difficulty": 2
+    },
+    {
+      "question": "setOutlineThickness và setOutlineColor dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Vẽ đường viền quanh hình với độ dày và màu", "Tô màu bên trong hình", "Di chuyển hình", "Đổi kích thước cửa sổ"],
+      "correct_index": 0,
+      "explanation": "Outline là viền bao quanh hình; thiết lập độ dày và màu viền.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để vẽ hình tam giác bằng sf::CircleShape, đặt setPointCount bao nhiêu?",
+      "code_snippet": null,
+      "options": ["2", "3", "4", "6"],
+      "correct_index": 1,
+      "explanation": "setPointCount(3) cho tam giác, 4 cho hình vuông, 6 cho lục giác.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với CircleShape, setPosition(100.f, 200.f) đặt cái gì ở (100, 200) khi origin mặc định?",
+      "code_snippet": null,
+      "options": ["Góc trên-trái của hình vuông bao quanh hình tròn", "Tâm hình tròn", "Đáy hình tròn", "Không có gì, lệnh bị bỏ qua"],
+      "correct_index": 0,
+      "explanation": "Origin mặc định là (0,0); với hình tròn đó là góc trên-trái của hộp bao.",
+      "difficulty": 3
+    },
+    {
+      "question": "window.isOpen() trả về false khi nào?",
+      "code_snippet": null,
+      "options": ["Sau khi gọi window.close()", "Sau mỗi khung hình", "Khi bấm phím Space", "Khi điểm số bằng 0"],
+      "correct_index": 0,
+      "explanation": "isOpen() trả false sau khi close() được gọi, khiến vòng lặp game kết thúc.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "sf::RectangleShape r(sf::Vector2f(80.f, 20.f));\nsf::Vector2f s = r.getSize();\ncout << s.x;",
+      "options": ["80", "20", "100", "0"],
+      "correct_index": 0,
+      "explanation": "getSize() trả về kích thước; s.x là chiều rộng bằng 80.",
+      "difficulty": 3
+    },
+    {
+      "question": "window.setFramerateLimit(60) nên đặt ở đâu?",
+      "code_snippet": null,
+      "options": ["Sau khi tạo cửa sổ, trước vòng lặp game", "Bên trong mỗi lần lặp", "Sau window.display()", "Trong main trước khi include"],
+      "correct_index": 0,
+      "explanation": "Cấu hình cửa sổ đặt một lần sau khi tạo, trước khi vào vòng lặp game.",
+      "difficulty": 1
+    },
+    {
+      "question": "Màu nền sáng nhất trong cửa sổ đạt được bằng clear với màu nào?",
+      "code_snippet": null,
+      "options": ["sf::Color::Black", "sf::Color::White", "sf::Color::Blue", "sf::Color(50, 50, 50)"],
+      "correct_index": 1,
+      "explanation": "sf::Color::White là (255,255,255), sáng nhất.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Kiểm tra click có nằm trong hình tròn",
+      "description": "Trong không gian tọa độ SFML, một hình tròn có tâm (cx, cy) và bán kính r. Đọc tâm, bán kính và một điểm click (mx, my). In ra YES nếu điểm nằm trong hoặc trên đường tròn, ngược lại in NO. Dữ liệu vào là số nguyên trên một dòng: cx cy r mx my.",
+      "test_cases": [
+        { "input": "100 100 50 100 100", "expected_output": "YES", "is_sample": true, "note": "Click đúng tâm" },
+        { "input": "100 100 50 200 100", "expected_output": "NO", "is_sample": true, "note": "Cách tâm 100 > bán kính 50" },
+        { "input": "100 100 50 150 100", "expected_output": "YES", "is_sample": false, "note": "Nằm đúng trên đường tròn" },
+        { "input": "0 0 10 8 8", "expected_output": "NO", "is_sample": false, "note": "Gần tâm nhưng ngoài đường tròn" }
+      ],
+      "hints": [
+        "Dùng khoảng cách bình phương để tránh căn bậc hai: dx*dx + dy*dy <= r*r.",
+        "dx = mx - cx, dy = my - cy.",
+        "Điều kiện nằm trong hoặc trên đường tròn là <= nên phải dùng dấu <= chứ không phải <."
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int cx, cy, r, mx, my;\n    if (cin >> cx >> cy >> r >> mx >> my) {\n        long long dx = mx - cx;\n        long long dy = my - cy;\n        if (dx * dx + dy * dy <= (long long)r * r)\n            cout << \"YES\";\n        else\n            cout << \"NO\";\n    }\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

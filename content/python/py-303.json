@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Để một đối tượng di chuyển mỗi khung hình theo vận tốc, cách cập nhật nào đúng?",
+      "code_snippet": null,
+      "options": ["rect.x += vx; rect.y += vy", "rect.x = vx; rect.y = vy", "rect.x *= vx", "rect.x = vx / vy"],
+      "correct_index": 0,
+      "explanation": "Vị trí mới = vị trí cũ cộng vận tốc, nên dùng phép cộng += mỗi khung hình.",
+      "difficulty": 1
+    },
+    {
+      "question": "Sự khác nhau giữa rect.move(dx, dy) và rect.move_ip(dx, dy) là gì?",
+      "code_snippet": null,
+      "options": ["move trả về Rect mới; move_ip thay đổi rect tại chỗ", "move chỉ dùng được cho ảnh", "move_ip chậm hơn và sai hơn", "Cả hai đều xóa rect"],
+      "correct_index": 0,
+      "explanation": "move() trả về một Rect mới, còn move_ip() (in place) sửa trực tiếp rect hiện tại.",
+      "difficulty": 2
+    },
+    {
+      "question": "rect_a.colliderect(rect_b) trả về gì?",
+      "code_snippet": null,
+      "options": ["True nếu hai Rect chồng lên nhau, ngược lại False", "Tọa độ giao điểm", "Diện tích phần chồng", "Rect mới là phần giao"],
+      "correct_index": 0,
+      "explanation": "colliderect() là hàm kiểm tra va chạm, trả về giá trị True/False.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao khi dùng rect.x += vx * dt ta có thể mất phần thập phân?",
+      "code_snippet": null,
+      "options": ["Vì pygame.Rect chỉ lưu tọa độ dạng số nguyên", "Vì dt luôn bằng 0", "Vì pygame không hỗ trợ phép nhân", "Vì vx phải là chuỗi"],
+      "correct_index": 0,
+      "explanation": "Rect lưu tọa độ bằng int, nên kết quả float bị cắt. Muốn mượt cần giữ vị trí dạng float (ví dụ Vector2) rồi mới gán vào rect.",
+      "difficulty": 3
+    },
+    {
+      "question": "Muốn quả bóng nảy khi chạm biên trái/phải, ta làm gì với vận tốc ngang vx?",
+      "code_snippet": null,
+      "options": ["Đảo dấu: vx = -vx", "Đặt vx = 0", "Nhân đôi vx", "Giữ nguyên vx"],
+      "correct_index": 0,
+      "explanation": "Đảo dấu vận tốc làm bóng đổi hướng, tạo hiệu ứng nảy.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách gọn nhất để giữ một Rect luôn nằm trong màn hình là gì?",
+      "code_snippet": null,
+      "options": ["rect.clamp_ip(screen.get_rect())", "rect.x = 0", "screen.fill(rect)", "rect.move_ip(0, 0)"],
+      "correct_index": 0,
+      "explanation": "clamp_ip() kéo rect vào trong vùng cho trước; screen.get_rect() chính là toàn màn hình.",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn nhân vật di chuyển liên tục khi giữ phím, nên dùng gì?",
+      "code_snippet": null,
+      "options": ["pygame.key.get_pressed() kiểm tra mỗi khung hình", "Chỉ dùng sự kiện KEYDOWN một lần", "pygame.event.get() để đọc phím", "screen.fill()"],
+      "correct_index": 0,
+      "explanation": "Sự kiện KEYDOWN chỉ phát một lần khi nhấn; muốn di chuyển liên tục phải kiểm tra key.get_pressed() mỗi khung hình.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm rect.collidepoint(x, y) dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Kiểm tra điểm (x, y) có nằm trong Rect không", "Vẽ một điểm tại (x, y)", "Di chuyển Rect tới (x, y)", "Đặt tâm Rect tại (x, y)"],
+      "correct_index": 0,
+      "explanation": "collidepoint() trả về True nếu điểm nằm trong Rect, hữu ích khi kiểm tra click chuột.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong pygame, pygame.Vector2 là gì?",
+      "code_snippet": null,
+      "options": ["Một kiểu vector 2 chiều (x, y) hỗ trợ số thực và phép toán vector", "Một loại Rect đặc biệt", "Một hàm vẽ mũi tên", "Một định dạng ảnh"],
+      "correct_index": 0,
+      "explanation": "Vector2 lưu hai thành phần x, y dạng float và hỗ trợ cộng, trừ, nhân vô hướng, chuẩn hóa.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau gây ra hiệu ứng gì cho quả bóng?",
+      "code_snippet": "ball.x += vx\nif ball.left < 0:\n    vx = -vx",
+      "options": ["Bóng nảy khi chạm biên trái", "Bóng dừng lại ở biên trái", "Bóng biến mất", "Bóng tăng tốc gấp đôi"],
+      "correct_index": 0,
+      "explanation": "Khi mép trái vượt qua 0, vận tốc ngang đổi dấu làm bóng bật trở lại.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tại sao nên dùng delta time thay vì cộng thẳng vận tốc mỗi khung?",
+      "code_snippet": null,
+      "options": ["Để tốc độ chuyển động ổn định dù FPS thay đổi giữa các máy", "Để vẽ nhanh hơn", "Để giảm bộ nhớ", "Để tự động phát hiện va chạm"],
+      "correct_index": 0,
+      "explanation": "dt giúp chuyển động tính theo đơn vị thời gian thực, không phụ thuộc số khung hình mỗi giây.",
+      "difficulty": 3
+    },
+    {
+      "question": "clock.tick(60) trả về giá trị gì?",
+      "code_snippet": null,
+      "options": ["Số mili-giây kể từ lần gọi tick trước đó", "FPS hiện tại", "Số khung hình đã vẽ", "True hoặc False"],
+      "correct_index": 0,
+      "explanation": "tick() trả về thời gian đã trôi qua (mili-giây) từ lần gọi trước, dùng để tính delta time.",
+      "difficulty": 2
+    },
+    {
+      "question": "Sự khác nhau giữa rect.clamp(other) và rect.clamp_ip(other) là gì?",
+      "code_snippet": null,
+      "options": ["clamp trả về Rect mới; clamp_ip sửa Rect tại chỗ", "clamp chỉ cho ảnh; clamp_ip cho Rect", "clamp xóa Rect; clamp_ip giữ nguyên", "Không có khác biệt"],
+      "correct_index": 0,
+      "explanation": "clamp() trả về bản sao đã được kéo vào trong; clamp_ip() thay đổi chính rect đó (in place).",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong game có trọng lực, vận tốc dọc vy của vật rơi thay đổi thế nào mỗi khung hình?",
+      "code_snippet": null,
+      "options": ["Tăng dần: vy += gravity (hoặc gravity * dt)", "Giữ nguyên không đổi", "Luôn bằng 0", "Giảm dần về 0"],
+      "correct_index": 0,
+      "explanation": "Trọng lực làm vận tốc rơi tăng dần theo thời gian, nên cộng thêm một lượng gia tốc mỗi khung.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hai Rect chỉ chạm nhau đúng ở mép (không chồng lên) thì colliderect() trả về gì?",
+      "code_snippet": null,
+      "options": ["False", "True", "None", "Báo lỗi"],
+      "correct_index": 0,
+      "explanation": "colliderect() yêu cầu diện tích chồng lên nhau thật sự; chỉ chạm mép thì không tính là va chạm.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào dịch Rect sang phải 5 pixel TẠI CHỖ?",
+      "code_snippet": null,
+      "options": ["rect.move_ip(5, 0)", "rect.move(5, 0)", "rect.clamp_ip(5, 0)", "rect.collidepoint(5, 0)"],
+      "correct_index": 0,
+      "explanation": "move_ip() sửa trực tiếp rect (in place); move() chỉ trả về rect mới mà không đổi rect gốc.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để nhân vật không đi ra ngoài màn hình, mỗi khung hình cần kiểm tra điều gì?",
+      "code_snippet": null,
+      "options": ["Các mép left/right/top/bottom của nhân vật so với kích thước màn hình rồi giới hạn lại", "Chỉ kiểm tra va chạm với sprite khác", "Chỉ kiểm tra FPS", "Không cần kiểm tra gì"],
+      "correct_index": 0,
+      "explanation": "Phải so các mép của Rect nhân vật với biên màn hình, rồi chỉnh lại vị trí hoặc dùng clamp_ip.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vận tốc vx âm nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Đối tượng di chuyển sang trái", "Đối tượng đứng yên", "Đối tượng di chuyển sang phải", "Đối tượng biến mất"],
+      "correct_index": 0,
+      "explanation": "Trục x hướng sang phải, nên vx âm làm đối tượng đi ngược lại, tức sang trái.",
+      "difficulty": 1
+    },
+    {
+      "question": "Sau bao nhiêu khung hình thì rect.x bằng bao nhiêu?",
+      "code_snippet": "rect = pygame.Rect(0, 0, 10, 10)\nvx = 3\nfor _ in range(4):\n    rect.x += vx\nprint(rect.x)",
+      "options": ["12", "3", "7", "24"],
+      "correct_index": 0,
+      "explanation": "Mỗi khung cộng 3: sau 4 khung rect.x = 0 + 4 * 3 = 12.",
+      "difficulty": 3
+    },
+    {
+      "question": "pygame.Rect.move_ip(dx, dy) làm gì?",
+      "code_snippet": null,
+      "options": ["Dịch Rect đi dx theo trục x và dy theo trục y, sửa tại chỗ", "Tạo Rect mới ở vị trí (dx, dy)", "Đặt kích thước Rect thành (dx, dy)", "Trả về khoảng cách tới (dx, dy)"],
+      "correct_index": 0,
+      "explanation": "move_ip() cộng thêm dx, dy vào vị trí hiện tại của Rect và lưu lại ngay.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Mô phỏng bóng nảy đơn giản",
+      "description": "Mô phỏng một điểm nảy bên trong vùng chữ nhật từ 0 đến W theo trục x và 0 đến H theo trục y. Mỗi bước, vị trí cộng thêm vận tốc. Nếu vượt quá biên, phản xạ lại: khi x < 0 thì x = -x và vx = -vx; khi x > W thì x = 2*W - x và vx = -vx (tương tự cho y với H). Đọc vào bốn dòng: dòng 1 gồm W H (hai số nguyên), dòng 2 gồm x y vx vy (bốn số nguyên, vx và vy mỗi giá trị thuộc {-1, 0, 1}), dòng 3 là số bước n. In ra vị trí cuối cùng dạng \"x y\".",
+      "test_cases": [
+        { "input": "10 10\n5 5 1 1\n3", "expected_output": "8 8", "is_sample": true, "note": "Đi chéo không chạm biên" },
+        { "input": "10 10\n9 5 1 0\n5", "expected_output": "6 5", "is_sample": true, "note": "Chạm biên phải rồi bật lại" },
+        { "input": "10 10\n1 1 -1 -1\n4", "expected_output": "3 3", "is_sample": false, "note": "Nảy ở biên trái và biên trên" },
+        { "input": "5 5\n0 0 0 0\n3", "expected_output": "0 0", "is_sample": false, "note": "Đứng yên" }
+      ],
+      "hints": [
+        "Đọc dữ liệu: W, H = map(int, input().split()); x, y, vx, vy = map(int, input().split()); n = int(input()).",
+        "Mỗi bước cộng vận tốc rồi kiểm tra biên: nếu x < 0 thì x = -x và đổi dấu vx; nếu x > W thì x = 2 * W - x và đổi dấu vx.",
+        "Làm tương tự cho y với biên H, dùng elif để tránh xử lý hai lần trong cùng một bước."
+      ],
+      "solution": "W, H = map(int, input().split())\nx, y, vx, vy = map(int, input().split())\nn = int(input())\nfor _ in range(n):\n    x += vx\n    y += vy\n    if x < 0:\n        x = -x\n        vx = -vx\n    elif x > W:\n        x = 2 * W - x\n        vx = -vx\n    if y < 0:\n        y = -y\n        vy = -vy\n    elif y > H:\n        y = 2 * H - y\n        vy = -vy\nprint(x, y)",
+      "difficulty": 2
+    }
+  ]
+}

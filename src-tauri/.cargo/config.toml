@@ -1,0 +1,3 @@
+# Máy ít RAM (~4GB): biên dịch tuần tự để tránh hết bộ nhớ khi build Tauri.
+[build]
+jobs = 1

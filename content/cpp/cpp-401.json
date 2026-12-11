@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Trong C++, kiểu nào giữ được nhiều chữ số có nghĩa hơn?",
+      "code_snippet": null,
+      "options": ["float", "double", "Cả hai bằng nhau", "int"],
+      "correct_index": 1,
+      "explanation": "double (64-bit) giữ khoảng 15-16 chữ số có nghĩa, float (32-bit) chỉ khoảng 7.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "double s = 0.1 + 0.2;\ncout << (s == 0.3);",
+      "options": ["1", "0", "0.3", "Lỗi biên dịch"],
+      "correct_index": 1,
+      "explanation": "0.1 và 0.2 không có biểu diễn nhị phân hữu hạn nên tổng là 0.30000000000000004, khác 0.3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kiểu double giữ được khoảng bao nhiêu chữ số có nghĩa?",
+      "code_snippet": null,
+      "options": ["7", "15-16", "32", "2"],
+      "correct_index": 1,
+      "explanation": "double 64-bit cho khoảng 15-16 chữ số thập phân có nghĩa.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào trong <cmath> làm tròn đến số nguyên gần nhất?",
+      "code_snippet": null,
+      "options": ["floor", "ceil", "round", "trunc"],
+      "correct_index": 2,
+      "explanation": "round(x) làm tròn tới số nguyên gần nhất; floor xuống, ceil lên, trunc cắt phần thập phân.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "cout << floor(2.7) << \" \" << floor(-2.7);",
+      "options": ["2 -3", "2 -2", "3 -3", "-2 -3"],
+      "correct_index": 0,
+      "explanation": "floor luôn làm tròn xuống: floor(2.7)=2, floor(-2.7)=-3.",
+      "difficulty": 3
+    },
+    {
+      "question": "Giá trị lớn nhất của kiểu int 32-bit là bao nhiêu?",
+      "code_snippet": null,
+      "options": ["2147483647", "1000000000", "32767", "9223372036854775807"],
+      "correct_index": 0,
+      "explanation": "int 32-bit có bit dấu nên tối đa là 2^31 - 1 = 2147483647.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để lưu giá trị khoảng 10^18 trong C++ nên dùng kiểu nào?",
+      "code_snippet": null,
+      "options": ["int", "float", "long long", "short"],
+      "correct_index": 2,
+      "explanation": "long long là số nguyên 64-bit, chứa được tới khoảng 9.2 * 10^18; int chỉ tới ~2.1 * 10^9.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách so sánh hai số thực double nào là đúng?",
+      "code_snippet": null,
+      "options": ["a == b", "a - b == 0", "fabs(a - b) < eps", "a != b"],
+      "correct_index": 2,
+      "explanation": "Do sai số biểu diễn, phải kiểm tra khoảng cách nhỏ hơn eps thay vì so sánh bằng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "cout << ceil(3.1);",
+      "options": ["3", "4", "3.1", "0"],
+      "correct_index": 1,
+      "explanation": "ceil làm tròn lên số nguyên nhỏ nhất không nhỏ hơn giá trị: ceil(3.1)=4.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "cout << trunc(-2.7);",
+      "options": ["-2", "-3", "2", "-2.7"],
+      "correct_index": 0,
+      "explanation": "trunc cắt phần thập phân về phía 0: trunc(-2.7) = -2.",
+      "difficulty": 3
+    },
+    {
+      "question": "Thư viện nào cung cấp floor, ceil, fabs và pow?",
+      "code_snippet": null,
+      "options": ["<math>", "<cmath>", "<algorithm>", "<numeric>"],
+      "correct_index": 1,
+      "explanation": "Các hàm toán học nằm trong <cmath>.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "cout << (int)3.99;",
+      "options": ["4", "3", "3.99", "Lỗi biên dịch"],
+      "correct_index": 1,
+      "explanation": "Ép double sang int cắt phần thập phân (về phía 0): 3.99 -> 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao 0.1 không được biểu diễn chính xác trong máy tính?",
+      "code_snippet": null,
+      "options": ["Vì máy tính lưu số theo hệ nhị phân", "Vì double quá nhỏ", "Vì C++ bị lỗi", "Vì thiếu #include <cmath>"],
+      "correct_index": 0,
+      "explanation": "Số thực được lưu dạng nhị phân; 0.1 không có biểu diễn nhị phân hữu hạn nên bị làm tròn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Giá trị eps thường dùng khi so sánh hai số thực là gì?",
+      "code_snippet": null,
+      "options": ["1e-9", "1", "100", "0"],
+      "correct_index": 0,
+      "explanation": "eps nhỏ như 1e-9 đủ nhỏ để coi hai số là bằng nhau trong hầu hết bài toán.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "cout << 7 / 2.0;",
+      "options": ["3", "3.5", "4", "3.0"],
+      "correct_index": 1,
+      "explanation": "Có một toán hạng double (2.0) nên phép chia là chia thực: 7 / 2.0 = 3.5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "cout << round(2.5);",
+      "options": ["2", "3", "2.5", "0"],
+      "correct_index": 1,
+      "explanation": "round làm tròn 0.5 ra xa 0, nên round(2.5) = 3.",
+      "difficulty": 3
+    },
+    {
+      "question": "numeric_limits<int>::max() trả về gì?",
+      "code_snippet": null,
+      "options": ["Giá trị lớn nhất của kiểu int", "Số bit của int", "Số phần tử mảng tối đa", "Một giá trị double"],
+      "correct_index": 0,
+      "explanation": "numeric_limits<T>::max() cho giá trị lớn nhất biểu diễn được của kiểu T.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với dữ liệu tiền tệ, cách nào tránh sai số tốt nhất?",
+      "code_snippet": null,
+      "options": ["Dùng float", "Dùng double", "Lưu bằng số nguyên ở đơn vị nhỏ nhất (đồng, cent)", "Dùng char"],
+      "correct_index": 2,
+      "explanation": "Số nguyên không có sai số làm tròn, nên lưu tiền theo đơn vị nhỏ nhất là an toàn nhất.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau gặp vấn đề gì?",
+      "code_snippet": "int a = 2000000000, b = 2000000000;\nint c = a + b;",
+      "options": ["Tràn số nguyên (hành vi không xác định)", "Lỗi cú pháp", "Lỗi thiếu thư viện", "Không có vấn đề gì"],
+      "correct_index": 0,
+      "explanation": "Tổng 4 tỉ vượt giới hạn int (~2.1 tỉ) nên bị tràn, gây hành vi không xác định.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "double x = 1.0 / 3.0;\ncout << (x * 3 == 1.0);",
+      "options": ["1", "0", "Lỗi biên dịch", "1.0"],
+      "correct_index": 1,
+      "explanation": "1/3 không biểu diễn chính xác nên x*3 không đúng bằng 1.0; kết quả so sánh là false (0).",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Diện tích hình tròn làm tròn 2 chữ số",
+      "description": "Đọc bán kính r (số thực, r >= 0). Dùng hằng số pi = 3.14159, tính diện tích hình tròn S = pi * r * r và in ra với đúng 2 chữ số thập phân.",
+      "test_cases": [
+        { "input": "1", "expected_output": "3.14", "is_sample": true, "note": "r = 1" },
+        { "input": "2", "expected_output": "12.57", "is_sample": true, "note": "r = 2" },
+        { "input": "0.5", "expected_output": "0.79", "is_sample": false, "note": "Bán kính nhỏ" },
+        { "input": "10", "expected_output": "314.16", "is_sample": false, "note": "Bán kính lớn" }
+      ],
+      "hints": [
+        "Dùng double cho bán kính và diện tích để tránh mất chính xác.",
+        "Tính S = 3.14159 * r * r.",
+        "In đúng 2 chữ số: cout << fixed << setprecision(2) << S; (cần <iomanip>)."
+      ],
+      "solution": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    double r;\n    if (cin >> r) {\n        const double pi = 3.14159;\n        double s = pi * r * r;\n        cout << fixed << setprecision(2) << s << endl;\n    }\n    return 0;\n}",
+      "difficulty": 1
+    }
+  ]
+}

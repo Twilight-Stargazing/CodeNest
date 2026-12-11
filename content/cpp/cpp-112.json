@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Kiểu dữ liệu nào nên dùng để tránh tràn số với giá trị lớn trong C++?",
+      "code_snippet": null,
+      "options": ["int", "short", "long long", "char"],
+      "correct_index": 2,
+      "explanation": "long long (64-bit) chứa được số tới ~9.2 × 10^18.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 5;\ncout << a / 2 << \" \" << a % 2;",
+      "options": ["2 1", "2.5 1", "3 1", "2 0"],
+      "correct_index": 0,
+      "explanation": "5/2 = 2 (chia nguyên), 5%2 = 1.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào sắp xếp vector v giảm dần?",
+      "code_snippet": null,
+      "options": ["sort(v.begin(), v.end());", "sort(v.begin(), v.end(), greater<int>());", "v.descending();", "reverse_sort(v);"],
+      "correct_index": 1,
+      "explanation": "Truyền greater<int>() làm comparator giảm dần.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {3, 1, 2};\nsort(v.begin(), v.end());\ncout << v[0] << v[2];",
+      "options": ["31", "13", "312", "21"],
+      "correct_index": 1,
+      "explanation": "Sau sort: 1 2 3 -> v[0]=1, v[2]=3 -> '13'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách khai báo con trỏ tới biến int a?",
+      "code_snippet": null,
+      "options": ["int p = &a;", "int *p = &a;", "int &p = a;", "int *p = a;"],
+      "correct_index": 1,
+      "explanation": "int *p = &a khai báo con trỏ p trỏ tới địa chỉ của a.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "map<string, int> m;\nm[\"a\"] = 5;\nm[\"b\"] = 3;\nfor (auto &kv : m) cout << kv.first;",
+      "options": ["ab", "ba", "53", "a5b3"],
+      "correct_index": 0,
+      "explanation": "map sắp theo khóa: 'a' rồi 'b' -> 'ab'.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s = \"7\";\ncout << stoi(s) * 2;",
+      "options": ["77", "14", "72", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "stoi(\"7\") = 7, nhân 2 = 14.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 10;\nwhile (x > 0) x -= 4;\ncout << x;",
+      "options": ["0", "2", "-2", "10"],
+      "correct_index": 2,
+      "explanation": "10 -> 6 -> 2 -> -2; dừng khi -2 <= 0, in -2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách truyền vector vào hàm để KHÔNG sao chép và không cho sửa?",
+      "code_snippet": null,
+      "options": ["vector<int> v", "vector<int> &v", "const vector<int> &v", "vector<int> *v"],
+      "correct_index": 2,
+      "explanation": "const vector<int>& tránh copy và đảm bảo không sửa.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "struct P { int x, y; };\nP p = {2, 3};\ncout << p.x * p.y;",
+      "options": ["23", "6", "5", "2"],
+      "correct_index": 1,
+      "explanation": "p.x = 2, p.y = 3, tích = 6.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "for (int i = 0; i < 3; i++) {\n    if (i == 1) continue;\n    cout << i;\n}",
+      "options": ["012", "02", "0", "12"],
+      "correct_index": 1,
+      "explanation": "continue bỏ qua i = 1, chỉ in 0 và 2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Làm sao tìm phần tử lớn thứ tự trong vector bằng STL (cách gọn nhất)?",
+      "code_snippet": null,
+      "options": ["max_element()", "sắp xếp rồi lấy phần tử", "tự viết vòng lặp là cách duy nhất", "sum()"],
+      "correct_index": 1,
+      "explanation": "Muốn lớn thứ k, thường sắp xếp (sort) rồi lấy chỉ số; max_element chỉ lấy phần tử lớn nhất.",
+      "difficulty": 3
+    },
+    {
+      "question": "Chương trình C++ bắt đầu thực thi từ đâu?",
+      "code_snippet": null,
+      "options": ["#include", "hàm main()", "dòng đầu tiên", "hàm đầu tiên định nghĩa"],
+      "correct_index": 1,
+      "explanation": "Hàm main() là điểm khởi đầu thực thi.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a[3] = {2, 4, 6};\nint s = 0;\nfor (int x : a) s += x;\ncout << s;",
+      "options": ["6", "12", "246", "3"],
+      "correct_index": 1,
+      "explanation": "2 + 4 + 6 = 12.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách chuyển số nguyên 5 thành chuỗi \"5\" trong C++?",
+      "code_snippet": null,
+      "options": ["str(5)", "to_string(5)", "string(5)", "itos(5)"],
+      "correct_index": 1,
+      "explanation": "to_string() chuyển giá trị số thành chuỗi.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 3, b = 5;\ncout << (a > b ? a : b);",
+      "options": ["3", "5", "35", "1"],
+      "correct_index": 1,
+      "explanation": "Toán tử ba ngôi: a > b sai nên lấy b = 5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 7, b = 2;\ncout << (double)a / b;",
+      "options": ["3", "3.5", "4", "3.0"],
+      "correct_index": 1,
+      "explanation": "Ép a sang double trước khi chia nên kết quả là 3.5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Điều gì xảy ra nếu quên break giữa các case trong switch?",
+      "code_snippet": null,
+      "options": ["Lỗi biên dịch", "Các case phía sau cũng chạy (fall-through)", "Case đầu bị bỏ qua", "Chương trình dừng"],
+      "correct_index": 1,
+      "explanation": "Thiếu break gây chạy tiếp vào các case sau, gọi là fall-through.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 5;\nif (x = 0) cout << \"co\";\nelse cout << \"khong\";",
+      "options": ["co", "khong", "Lỗi biên dịch", "5"],
+      "correct_index": 1,
+      "explanation": "Dùng = thay == là gán x = 0, giá trị 0 là false nên in 'khong'.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao không nên so sánh hai số double bằng ==?",
+      "code_snippet": null,
+      "options": ["Vì double không so sánh được", "Vì sai số chấm động có thể làm hai giá trị tưởng bằng nhau lại khác", "Vì == chỉ dùng cho int", "Vì double luôn bằng nhau"],
+      "correct_index": 1,
+      "explanation": "Sai số biểu diễn dấu phẩy động khiến == dễ sai; nên dùng ngưỡng epsilon.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Thống kê dãy số",
+      "description": "Đọc số nguyên dương $n$ rồi đọc $n$ số nguyên. In ra 3 giá trị trên 3 dòng: giá trị nhỏ nhất, giá trị lớn nhất, và tổng của dãy. Dùng `vector` và có thể dùng STL.",
+      "test_cases": [
+        { "input": "5\n3 7 2 9 1", "expected_output": "1\n9\n22", "is_sample": true, "note": "min 1, max 9, tổng 22" },
+        { "input": "3\n-5 -2 -9", "expected_output": "-9\n-2\n-16", "is_sample": true, "note": "Toàn số âm" },
+        { "input": "1\n42", "expected_output": "42\n42\n42", "is_sample": false, "note": "Trường hợp biên: một phần tử" },
+        { "input": "4\n1000000000 1000000000 1000000000 1000000000", "expected_output": "1000000000\n1000000000\n4000000000", "is_sample": false, "note": "Trường hợp biên: tổng vượt quá int, cần long long" }
+      ],
+      "hints": [
+        "Dùng vector<long long> để tránh tràn số khi tính tổng.",
+        "Có thể dùng *min_element và *max_element từ <algorithm>.",
+        "Tổng bằng cách cộng dồn trong lúc đọc, kiểu long long."
+      ],
+      "solution": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    vector<long long> v(n);\n    long long sum = 0;\n    for (int i = 0; i < n; i++) {\n        cin >> v[i];\n        sum += v[i];\n    }\n    cout << *min_element(v.begin(), v.end()) << endl;\n    cout << *max_element(v.begin(), v.end()) << endl;\n    cout << sum;\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

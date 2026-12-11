@@ -1,0 +1,184 @@
+{
+  "quizzes": [
+    {
+      "question": "cpp-httplib là loại thư viện gì?",
+      "code_snippet": null,
+      "options": ["Header-only (chỉ cần một file .h)", "Cần biên dịch thành .lib riêng", "Chỉ chạy trên Windows", "Thư viện giao diện đồ họa"],
+      "correct_index": 0,
+      "explanation": "cpp-httplib là header-only: chỉ cần include httplib.h, không cần biên dịch thư viện riêng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cần include file nào để dùng cpp-httplib?",
+      "code_snippet": null,
+      "options": ["httplib.h", "http.h", "server.hpp", "cpphttp.hpp"],
+      "correct_index": 0,
+      "explanation": "Thư viện cung cấp một header duy nhất tên httplib.h.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đối tượng nào đại diện cho HTTP server trong cpp-httplib?",
+      "code_snippet": null,
+      "options": ["httplib::Server", "httplib::Client", "httplib::Request", "httplib::Router"],
+      "correct_index": 0,
+      "explanation": "httplib::Server là lớp dùng để đăng ký route và lắng nghe kết nối.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào đăng ký một route GET?",
+      "code_snippet": null,
+      "options": ["svr.get(\"/x\", handler)", "svr.Get(\"/x\", handler)", "svr.route(\"/x\", handler)", "svr.on(\"/x\", handler)"],
+      "correct_index": 1,
+      "explanation": "Trong cpp-httplib, tên hàm viết hoa theo method: svr.Get, svr.Post, svr.Put, svr.Delete.",
+      "difficulty": 2
+    },
+    {
+      "question": "Handler route nhận những tham số nào?",
+      "code_snippet": null,
+      "options": ["(const httplib::Request&, httplib::Response&)", "(int, int)", "(std::string)", "(void)"],
+      "correct_index": 0,
+      "explanation": "Handler nhận request chỉ đọc và response có thể ghi để tạo phản hồi.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào đặt nội dung (body) cho response?",
+      "code_snippet": null,
+      "options": ["res.set_content(\"abc\", \"text/plain\")", "res.send(\"abc\")", "res.write(\"abc\")", "res.body(\"abc\")"],
+      "correct_index": 0,
+      "explanation": "res.set_content nhận chuỗi body và content-type.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào dùng để chạy server?",
+      "code_snippet": null,
+      "options": ["svr.run()", "svr.listen(host, port)", "svr.start()", "svr.serve()"],
+      "correct_index": 1,
+      "explanation": "svr.listen(host, port) bind và chạy server, chặn luồng chính tới khi dừng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với route regex `R\"(/users/(\\d+))\"`, lấy giá trị id bắt được bằng cách nào?",
+      "code_snippet": null,
+      "options": ["req.params[1]", "req.matches[1]", "req.body", "req.query(\"id\")"],
+      "correct_index": 1,
+      "explanation": "Các nhóm regex nằm trong req.matches; matches[0] là toàn bộ path, matches[1] là nhóm đầu tiên.",
+      "difficulty": 3
+    },
+    {
+      "question": "Lấy giá trị query param tên \"q\" bằng cách nào?",
+      "code_snippet": null,
+      "options": ["req.get_param_value(\"q\")", "req.query(\"q\")", "req.body.q", "req.params.q"],
+      "correct_index": 0,
+      "explanation": "req.get_param_value(\"q\") trả về giá trị của query param q.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách đặt mã trạng thái 404 cho response?",
+      "code_snippet": null,
+      "options": ["res.status = 404;", "res.code(404);", "res.set_status(404);", "res.send(404);"],
+      "correct_index": 0,
+      "explanation": "res.status là trường công khai, gán trực tiếp mã trạng thái.",
+      "difficulty": 2
+    },
+    {
+      "question": "Mã trạng thái mặc định của một response nếu không đặt là gì?",
+      "code_snippet": null,
+      "options": ["200", "404", "500", "0"],
+      "correct_index": 0,
+      "explanation": "Mặc định response là 200 OK cho tới khi bạn gán res.status khác.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kiểm tra request có query param \"q\" hay không bằng cách nào?",
+      "code_snippet": null,
+      "options": ["req.has_param(\"q\")", "req.contains(\"q\")", "req.q != nullptr", "req.count(\"q\")"],
+      "correct_index": 0,
+      "explanation": "req.has_param(\"q\") trả true nếu query param tồn tại.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trên Windows (MinGW), cần thêm cờ/thư viện nào khi biên dịch?",
+      "code_snippet": null,
+      "options": ["-lws2_32", "-lwinmm", "-luser32", "không cần gì"],
+      "correct_index": 0,
+      "explanation": "cpp-httplib dùng Winsock nên trên Windows phải link ws2_32.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trên Linux/macOS thường cần cờ nào khi biên dịch server?",
+      "code_snippet": null,
+      "options": ["-pthread", "-lm", "-ldl", "không cần gì"],
+      "correct_index": 0,
+      "explanation": "Vì thư viện dùng luồng, cần link thư viện pthread.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đăng ký route POST cho đường dẫn \"/echo\" viết thế nào?",
+      "code_snippet": null,
+      "options": ["svr.Post(\"/echo\", handler)", "svr.Get(\"/echo\", handler)", "svr.Send(\"POST\", \"/echo\")", "svr.add(\"POST\")"],
+      "correct_index": 0,
+      "explanation": "Mỗi method có hàm riêng: svr.Post cho POST.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau trả về gì khi gọi GET /ping?",
+      "code_snippet": "svr.Get(\"/ping\", [](const httplib::Request&, httplib::Response& res) {\n    res.set_content(\"pong\", \"text/plain\");\n});",
+      "options": ["pong", "ping", "404 Not Found", "Chuỗi rỗng"],
+      "correct_index": 0,
+      "explanation": "Handler đặt body là \"pong\" nên response trả về pong.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trường req.body chứa gì?",
+      "code_snippet": null,
+      "options": ["Dữ liệu body client gửi lên", "Danh sách header", "Mã trạng thái", "Đường dẫn request"],
+      "correct_index": 0,
+      "explanation": "req.body là chuỗi thô phần thân của request.",
+      "difficulty": 2
+    },
+    {
+      "question": "Địa chỉ host \"0.0.0.0\" khi gọi listen nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Chỉ nhận kết nối nội bộ", "Nhận kết nối từ mọi địa chỉ mạng", "Địa chỉ không hợp lệ", "Chỉ nhận từ localhost"],
+      "correct_index": 1,
+      "explanation": "0.0.0.0 lắng nghe trên mọi giao diện mạng; 127.0.0.1 chỉ nhận kết nối nội bộ.",
+      "difficulty": 3
+    },
+    {
+      "question": "svr.listen chặn luồng chính cho tới khi nào?",
+      "code_snippet": null,
+      "options": ["Cho tới khi server dừng", "Cho tới khi có đúng một request", "Cho tới khi hết RAM", "Nó trả về ngay lập tức"],
+      "correct_index": 0,
+      "explanation": "listen giữ luồng chính chạy vòng lặp phục vụ tới khi bị dừng (ví dụ svr.stop()).",
+      "difficulty": 3
+    },
+    {
+      "question": "Content-type \"text/plain\" cho biết điều gì?",
+      "code_snippet": null,
+      "options": ["Body là văn bản thuần", "Body là JSON", "Body là ảnh", "Body rỗng"],
+      "correct_index": 0,
+      "explanation": "text/plain báo client rằng nội dung là văn bản thuần, không có định dạng đặc biệt.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Trích giá trị từ query string",
+      "description": "Mô phỏng việc server lấy tham số query. Dòng đầu vào là query string dạng `key=value&key2=value2`. Dòng thứ hai là tên key cần tìm. In ra giá trị tương ứng, hoặc `NOT_FOUND` nếu không có key đó.",
+      "test_cases": [
+        { "input": "name=An&age=20\nage", "expected_output": "20", "is_sample": true, "note": "Lấy giá trị ở giữa chuỗi" },
+        { "input": "name=An&age=20\nname", "expected_output": "An", "is_sample": true, "note": "Lấy giá trị đầu tiên" },
+        { "input": "a=1&b=2&c=3\nc", "expected_output": "3", "is_sample": false, "note": "Key ở cuối chuỗi" },
+        { "input": "name=An&age=20\ncity", "expected_output": "NOT_FOUND", "is_sample": false, "note": "Key không tồn tại" }
+      ],
+      "hints": [
+        "Tách query string theo ký tự '&' để được các cặp key=value.",
+        "Với mỗi cặp, tách theo '=' để lấy key và value.",
+        "So sánh key với tên cần tìm; nếu khớp thì in value và kết thúc.",
+        "Nếu duyệt hết mà không thấy, in NOT_FOUND."
+      ],
+      "solution": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string query, key;\n    if (!getline(cin, query)) return 0;\n    getline(cin, key);\n\n    size_t pos = 0;\n    while (pos <= query.size()) {\n        size_t amp = query.find('&', pos);\n        string pair = query.substr(pos, amp == string::npos ? string::npos : amp - pos);\n        size_t eq = pair.find('=');\n        if (eq != string::npos && pair.substr(0, eq) == key) {\n            cout << pair.substr(eq + 1);\n            return 0;\n        }\n        if (amp == string::npos) break;\n        pos = amp + 1;\n    }\n    cout << \"NOT_FOUND\";\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

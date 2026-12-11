@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Thư viện NumPy thường được import với bí danh nào?",
+      "code_snippet": null,
+      "options": ["np", "numpy", "num", "pd"],
+      "correct_index": 0,
+      "explanation": "Quy ước phổ biến là import numpy as np; pd thường dành cho pandas.",
+      "difficulty": 1
+    },
+    {
+      "question": "Mảng np.array([1, 2, 3]) có shape là gì?",
+      "code_snippet": null,
+      "options": ["(3,)", "3", "(1, 3)", "[3]"],
+      "correct_index": 0,
+      "explanation": "Mảng 1 chiều 3 phần tử có shape là tuple một phần tử (3,).",
+      "difficulty": 1
+    },
+    {
+      "question": "Mảng tạo bởi np.array([[1, 2, 3], [4, 5, 6]]) có shape là gì?",
+      "code_snippet": null,
+      "options": ["(2, 3)", "(3, 2)", "(6,)", "(2, 3, 1)"],
+      "correct_index": 0,
+      "explanation": "Mảng có 2 hàng và 3 cột nên shape là (2, 3).",
+      "difficulty": 1
+    },
+    {
+      "question": "Kết quả của np.arange(0, 10, 2) là gì?",
+      "code_snippet": null,
+      "options": ["[0 2 4 6 8]", "[0 2 4 6 8 10]", "[2 4 6 8 10]", "[0 1 2 3 4]"],
+      "correct_index": 0,
+      "explanation": "arange bắt đầu từ 0, bước nhảy 2, và không bao gồm điểm cuối 10.",
+      "difficulty": 1
+    },
+    {
+      "question": "np.linspace(0, 1, 5) tạo ra bao nhiêu điểm và có bao gồm điểm cuối không?",
+      "code_snippet": null,
+      "options": ["5 điểm và có bao gồm 1", "5 điểm và không bao gồm 1", "4 điểm và có bao gồm 1", "6 điểm và có bao gồm 1"],
+      "correct_index": 0,
+      "explanation": "linspace với n=5 chia đều thành 5 điểm từ 0 đến 1, luôn bao gồm cả hai đầu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\nprint(np.zeros(3))",
+      "options": ["[0. 0. 0.]", "[0 0 0]", "[0. 0. 0. 0.]", "Lỗi TypeError"],
+      "correct_index": 0,
+      "explanation": "np.zeros(3) tạo mảng 3 phần tử 0 kiểu float, nên in ra dạng [0. 0. 0.].",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([1, 2, 3])\nb = np.array([10, 20, 30])\nprint(a + b)",
+      "options": ["[11 22 33]", "[1 2 3 10 20 30]", "[10 40 90]", "Lỗi shape"],
+      "correct_index": 0,
+      "explanation": "Phép + trên mảng cộng theo từng phần tử: 1+10, 2+20, 3+30.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([2, 4, 6])\nprint(a ** 2)",
+      "options": ["[4 16 36]", "[4 8 12]", "36", "[2 4 6 2 4 6]"],
+      "correct_index": 0,
+      "explanation": "Lũy thừa áp dụng cho từng phần tử: 2 bình phương, 4 bình phương, 6 bình phương.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao phép toán vector hóa trên mảng NumPy nhanh hơn vòng lặp Python?",
+      "code_snippet": null,
+      "options": ["Vì NumPy thực thi vòng lặp bằng mã C đã tối ưu", "Vì NumPy dùng nhiều CPU hơn mặc định", "Vì Python tự tối ưu mọi vòng lặp for", "Vì mảng NumPy nằm trên ổ đĩa"],
+      "correct_index": 0,
+      "explanation": "NumPy chạy vòng lặp ở tầng C thay vì trình thông dịch Python, nên nhanh hơn nhiều lần.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào trả về độ lệch chuẩn của mảng a?",
+      "code_snippet": null,
+      "options": ["a.std()", "a.dev()", "a.sd()", "a.variance()"],
+      "correct_index": 0,
+      "explanation": "a.std() tính độ lệch chuẩn; a.var() mới là phương sai.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\nprint(np.array([1.9, 2.9], dtype=int))",
+      "options": ["[1 2]", "[2 3]", "[1.9 2.9]", "Lỗi ValueError"],
+      "correct_index": 0,
+      "explanation": "Ép sang int cắt bỏ phần thập phân chứ không làm tròn: 1.9 thành 1, 2.9 thành 2.",
+      "difficulty": 3
+    },
+    {
+      "question": "Một mảng có shape (2, 3) chứa bao nhiêu phần tử?",
+      "code_snippet": null,
+      "options": ["6", "5", "2", "3"],
+      "correct_index": 0,
+      "explanation": "Số phần tử bằng tích các chiều: 2 nhân 3 bằng 6.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao np.array([[1, 2], [3]]) báo lỗi?",
+      "code_snippet": null,
+      "options": ["Vì các hàng không cùng độ dài", "Vì thiếu tham số dtype", "Vì mảng chỉ có 2 hàng", "Vì dùng dấu ngoặc vuông"],
+      "correct_index": 0,
+      "explanation": "Mảng NumPy cần các hàng cùng độ dài; hàng [1, 2] dài 2 còn hàng [3] dài 1 nên không hợp lệ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([1, 2, 3])\nprint(a > 2)",
+      "options": ["[False False  True]", "[ True  True False]", "True", "[1 2 3]"],
+      "correct_index": 0,
+      "explanation": "So sánh trả về mảng boolean theo từng phần tử: chỉ 3 lớn hơn 2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\nprint(np.arange(5))",
+      "options": ["[0 1 2 3 4]", "[1 2 3 4 5]", "[0 1 2 3 4 5]", "[5]"],
+      "correct_index": 0,
+      "explanation": "arange(5) tạo các số từ 0 đến 4, không bao gồm 5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([1, 2, 3, 4])\nprint(a.mean())",
+      "options": ["2.5", "2", "10", "2.0"],
+      "correct_index": 0,
+      "explanation": "Trung bình bằng (1+2+3+4) chia 4 bằng 2.5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào chuyển mảng NumPy a thành list Python?",
+      "code_snippet": null,
+      "options": ["a.tolist()", "a.tolist", "a.list()", "a.to_array()"],
+      "correct_index": 0,
+      "explanation": "a.tolist() trả về list Python thông thường.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khác biệt chính giữa np.arange và np.linspace là gì?",
+      "code_snippet": null,
+      "options": ["arange chỉ định bước nhảy, linspace chỉ định số điểm", "arange tạo mảng 2 chiều, linspace tạo 1 chiều", "linspace chỉ dùng cho số nguyên", "arange luôn bao gồm điểm cuối"],
+      "correct_index": 0,
+      "explanation": "arange(a, b, step) theo bước nhảy và không gồm b; linspace(a, b, n) chia n điểm đều nhau và gồm cả hai đầu.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\nprint(np.full(3, 7))",
+      "options": ["[7 7 7]", "[7]", "[0 0 0]", "[3 3 3]"],
+      "correct_index": 0,
+      "explanation": "np.full(3, 7) tạo mảng gồm 3 phần tử đều bằng 7.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kiểu dữ liệu mặc định của mảng tạo bởi np.ones(3) là gì?",
+      "code_snippet": null,
+      "options": ["float64", "int64", "bool", "object"],
+      "correct_index": 0,
+      "explanation": "np.ones và np.zeros mặc định trả về kiểu float64.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tổng và trung bình với NumPy",
+      "description": "Đọc một dòng gồm nhiều số cách nhau bởi dấu cách. Dùng NumPy tính và in ra hai dòng: tổng (không có phần thập phân) và trung bình (2 chữ số thập phân).",
+      "test_cases": [
+        { "input": "1 2 3 4 5", "expected_output": "15\n3.00", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "10 20 30", "expected_output": "60\n20.00", "is_sample": true, "note": "Ví dụ mẫu số tròn chục" },
+        { "input": "1 1 1 1", "expected_output": "4\n1.00", "is_sample": false, "note": "Các số bằng nhau" },
+        { "input": "1.5 2.5", "expected_output": "4\n2.00", "is_sample": false, "note": "Trường hợp có số thập phân" }
+      ],
+      "hints": [
+        "Tách dữ liệu bằng input().split().",
+        "Tạo mảng: np.array(input().split(), dtype=float).",
+        "Dùng a.sum() và a.mean(), in bằng f-string."
+      ],
+      "solution": "import numpy as np\na = np.array(input().split(), dtype=float)\nprint(f'{a.sum():.0f}')\nprint(f'{a.mean():.2f}')",
+      "difficulty": 2
+    }
+  ]
+}

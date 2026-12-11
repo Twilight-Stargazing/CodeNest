@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Vòng lặp game (game loop) thường chạy cho tới khi nào?",
+      "code_snippet": null,
+      "options": ["Chạy đúng một lần rồi thoát", "Khi cửa sổ còn mở, tức window.isOpen() trả về true", "Khi bộ đếm khung hình về 0", "Khi CPU hết tài nguyên"],
+      "correct_index": 1,
+      "explanation": "Vòng lặp game quay liên tục khi cửa sổ còn mở, và dừng khi cửa sổ đóng (isOpen() trả về false).",
+      "difficulty": 1
+    },
+    {
+      "question": "FPS (Frames Per Second) trong game nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Số khung hình vẽ được trong một giây", "Số giây để khởi động game", "Số đối tượng có trên màn hình", "Tốc độ mạng của game"],
+      "correct_index": 0,
+      "explanation": "FPS là số khung hình được vẽ trong một giây; FPS càng cao chuyển động càng mượt.",
+      "difficulty": 1
+    },
+    {
+      "question": "Ba bước chính của một vòng lặp game theo thứ tự đúng là gì?",
+      "code_snippet": null,
+      "options": ["Render, Update, Input", "Input, Update, Render", "Update, Input, Render", "Render, Input, Update"],
+      "correct_index": 1,
+      "explanation": "Mỗi khung hình: đọc input, cập nhật trạng thái, rồi vẽ lại màn hình.",
+      "difficulty": 1
+    },
+    {
+      "question": "Delta time trong game là gì?",
+      "code_snippet": null,
+      "options": ["Khoảng thời gian trôi qua giữa hai khung hình", "Tổng thời gian người chơi đã chơi", "Số khung hình vẽ mỗi giây", "Độ trễ của bàn phím"],
+      "correct_index": 0,
+      "explanation": "Delta time là khoảng thời gian (giây) trôi qua giữa khung hình trước và khung hình hiện tại.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao nên nhân vận tốc với delta time khi cập nhật vị trí?",
+      "code_snippet": null,
+      "options": ["Để vật chuyển động cùng tốc độ bất kể FPS", "Để giảm dung lượng bộ nhớ", "Để tăng độ phân giải màn hình", "Để tránh lỗi biên dịch"],
+      "correct_index": 0,
+      "explanation": "Nhân với delta time giúp quãng đường đi mỗi giây không đổi dù máy chạy FPS cao hay thấp.",
+      "difficulty": 2
+    },
+    {
+      "question": "sf::Clock::restart() trả về giá trị gì?",
+      "code_snippet": null,
+      "options": ["Số nguyên là số khung hình", "Thời gian đã trôi qua kể từ lần restart trước (kiểu sf::Time)", "Màu nền của cửa sổ", "Vị trí chuột hiện tại"],
+      "correct_index": 1,
+      "explanation": "restart() trả về sf::Time đã trôi qua kể từ lần gọi trước, đồng thời đặt lại bộ đếm.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào đổi sf::Time thành số giây dạng float?",
+      "code_snippet": null,
+      "options": ["asMilliseconds()", "asSeconds()", "toSeconds()", "getSeconds()"],
+      "correct_index": 1,
+      "explanation": "sf::Time::asSeconds() trả về số giây dạng float.",
+      "difficulty": 2
+    },
+    {
+      "question": "window.setFramerateLimit(60) có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Giới hạn tối đa 60 khung hình mỗi giây", "Đặt kích thước cửa sổ thành 60x60", "Giới hạn 60 đối tượng được vẽ", "Đặt thời gian chơi là 60 giây"],
+      "correct_index": 0,
+      "explanation": "setFramerateLimit giới hạn số khung hình vẽ ra mỗi giây, giúp đỡ tốn CPU.",
+      "difficulty": 2
+    },
+    {
+      "question": "Một vật có vận tốc 300 pixel/giây. Với dt = 1/30 giây mỗi khung hình, mỗi khung hình vật đi được bao nhiêu pixel?",
+      "code_snippet": null,
+      "options": ["10", "30", "100", "300"],
+      "correct_index": 0,
+      "explanation": "Quãng đường mỗi khung hình = vận tốc * dt = 300 * (1/30) = 10 pixel.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong SFML, sprite là gì?",
+      "code_snippet": null,
+      "options": ["Đối tượng 2D hiển thị một hình ảnh (texture)", "Dữ liệu ảnh thô nằm trong RAM", "Một loại cửa sổ", "Hàm dùng để phát âm thanh"],
+      "correct_index": 0,
+      "explanation": "Sprite là đối tượng vẽ được dùng để hiển thị texture.",
+      "difficulty": 1
+    },
+    {
+      "question": "Collision (va chạm) trong game nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Phát hiện hai đối tượng chạm hoặc đè lên nhau", "Vẽ hai đối tượng cùng lúc", "Tải hai ảnh cùng lúc", "Phát hai âm thanh cùng lúc"],
+      "correct_index": 0,
+      "explanation": "Collision là việc kiểm tra hai đối tượng có chạm/đè lên nhau hay không.",
+      "difficulty": 1
+    },
+    {
+      "question": "Thư viện nào cung cấp sf::RenderWindow khi bạn include <SFML/Graphics.hpp>?",
+      "code_snippet": null,
+      "options": ["sfml-network", "sfml-audio", "sfml-graphics", "Chỉ thư viện chuẩn C++"],
+      "correct_index": 2,
+      "explanation": "sf::RenderWindow thuộc module sfml-graphics (khi include Graphics.hpp) và cần link sfml-graphics.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tiêu đề include chính để dùng đồ họa và vẽ hình của SFML là gì?",
+      "code_snippet": null,
+      "options": ["<SFML/Graphics.hpp>", "<SFML/Render.hpp>", "<graphics.h>", "<sfml.h>"],
+      "correct_index": 0,
+      "explanation": "Để vẽ hình, cửa sổ, texture, ta include <SFML/Graphics.hpp>.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trên Windows với MSVC, thư viện SFML bản debug có hậu tố nào ở tên file?",
+      "code_snippet": null,
+      "options": ["-debug", "-d", "_dbg", "-rel"],
+      "correct_index": 1,
+      "explanation": "Bản debug có hậu tố -d, ví dụ sfml-graphics-d.lib, còn bản release là sfml-graphics.lib.",
+      "difficulty": 3
+    },
+    {
+      "question": "Nếu vòng lặp game không có điều kiện thoát, chuyện gì xảy ra?",
+      "code_snippet": null,
+      "options": ["Game tự tắt sau 1 giây", "Chương trình treo, cửa sổ không đóng được", "Máy tự tăng FPS", "Không ảnh hưởng gì"],
+      "correct_index": 1,
+      "explanation": "Không có điều kiện thoát thì vòng lặp quay mãi, chương trình treo và không đóng được cửa sổ.",
+      "difficulty": 1
+    },
+    {
+      "question": "window.setVerticalSyncEnabled(true) khác setFramerateLimit ở điểm nào?",
+      "code_snippet": null,
+      "options": ["Đồng bộ khung hình với tần số quét của màn hình", "Tắt hoàn toàn việc vẽ", "Đặt lại kích thước cửa sổ", "Bật âm thanh nền"],
+      "correct_index": 0,
+      "explanation": "Vsync khóa số khung hình theo tần số quét màn hình (thường 60Hz), khác với giới hạn FPS cứng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau dùng để làm gì?",
+      "code_snippet": "sf::Clock clock;\nfloat dt = clock.restart().asSeconds();\nif (dt > 1.f) { /* xu ly */ }",
+      "options": ["Phát hiện khung hình bị lag vì dt quá lớn", "Đặt lại FPS về 1", "Tắt game khi dt dương", "Đổi màu nền cửa sổ"],
+      "correct_index": 0,
+      "explanation": "dt quá lớn nghĩa là khung hình trước kéo dài lâu, dấu hiệu game bị lag hoặc tạm dừng.",
+      "difficulty": 3
+    },
+    {
+      "question": "State (trạng thái) trong game thường gồm những gì?",
+      "code_snippet": null,
+      "options": ["Menu, Đang chơi, Kết thúc", "Màu sắc và kích thước cửa sổ", "Tên các file ảnh và âm thanh", "Địa chỉ IP của máy chủ"],
+      "correct_index": 0,
+      "explanation": "Trạng thái game điển hình là Menu, Đang chơi (Playing), Kết thúc (GameOver).",
+      "difficulty": 2
+    },
+    {
+      "question": "Thứ tự đúng khi vẽ trong một khung hình là gì?",
+      "code_snippet": null,
+      "options": ["draw -> clear -> display", "clear -> draw -> display", "display -> clear -> draw", "clear -> display -> draw"],
+      "correct_index": 1,
+      "explanation": "Phải clear màn hình trước, vẽ các đối tượng, rồi display để hiện lên cửa sổ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Một vật có vận tốc 200 pixel/giây. Sau 0.5 giây nó đi được bao nhiêu pixel?",
+      "code_snippet": null,
+      "options": ["100", "200", "400", "50"],
+      "correct_index": 0,
+      "explanation": "Quãng đường = vận tốc * thời gian = 200 * 0.5 = 100 pixel.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tính FPS trung bình",
+      "description": "Đọc số khung hình F (số nguyên) và thời gian T (số thực, đơn vị giây). In ra FPS trung bình = F / T, làm tròn đến 1 chữ số thập phân.",
+      "test_cases": [
+        { "input": "120 2.0", "expected_output": "60.0", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "100 3.0", "expected_output": "33.3", "is_sample": true, "note": "Kết quả có phần thập phân" },
+        { "input": "900 15.0", "expected_output": "60.0", "is_sample": false, "note": "Số khung hình lớn" },
+        { "input": "61 1.0", "expected_output": "61.0", "is_sample": false, "note": "Trường hợp biên" }
+      ],
+      "hints": [
+        "FPS = số khung hình chia cho thời gian: F / T.",
+        "Dùng double để phép chia có phần thập phân.",
+        "In 1 chữ số thập phân: cout << fixed << setprecision(1) << F / T;"
+      ],
+      "solution": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    int frames;\n    double t;\n    if (cin >> frames >> t && t != 0) {\n        cout << fixed << setprecision(1) << frames / t;\n    }\n    return 0;\n}",
+      "difficulty": 1
+    }
+  ]
+}

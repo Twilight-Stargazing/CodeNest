@@ -1,0 +1,184 @@
+{
+  "quizzes": [
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "data = [3, 1, 2]\ndata.sort()\nprint(data[-1])",
+      "options": ["1", "2", "3", "-1"],
+      "correct_index": 2,
+      "explanation": "sort tăng dần cho [1, 2, 3]; phần tử cuối là 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "s = 0\nfor x in [2, 4, 6]:\n    s += x\nprint(s / 3)",
+      "options": ["4.0", "12", "6", "4"],
+      "correct_index": 0,
+      "explanation": "Tổng = 12, chia 3 = 4.0 (phép / cho float).",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "d = {\"a\": 1, \"b\": 2}\nprint(sum(d.values()))",
+      "options": ["3", "ab", "12", "2"],
+      "correct_index": 0,
+      "explanation": "values() trả về 1 và 2, tổng = 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print([x for x in range(6) if x % 2])",
+      "options": ["[0, 2, 4]", "[1, 3, 5]", "[2, 4, 6]", "[0, 1, 2, 3, 4, 5]"],
+      "correct_index": 1,
+      "explanation": "x % 2 là truthy với số lẻ, nên giữ [1, 3, 5].",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm sau trả về gì khi gọi f([1, 2, 3])?",
+      "code_snippet": "def f(a):\n    return sum(a) / len(a)",
+      "options": ["6", "2.0", "3", "1"],
+      "correct_index": 1,
+      "explanation": "sum = 6, len = 3, kết quả 2.0.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "try:\n    print(int(\"12\") + 8)\nexcept ValueError:\n    print(\"loi\")",
+      "options": ["20", "128", "loi", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "int(\"12\") = 12, 12 + 8 = 20.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "words = [\"a\", \"bb\", \"ccc\"]\nprint(max(words, key=len))",
+      "options": ["a", "bb", "ccc", "3"],
+      "correct_index": 2,
+      "explanation": "key=len chọn chuỗi dài nhất là 'ccc'.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "nums = [1, 2, 3]\nnums = nums + [4]\nprint(len(nums))",
+      "options": ["3", "4", "5", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Nối thêm [4] tạo list dài 4.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\",\".join([\"x\", \"y\"]))",
+      "options": ["xy", "x,y", "x y", "['x', 'y']"],
+      "correct_index": 1,
+      "explanation": "join nối bằng dấu phẩy: 'x,y'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [1, 2, 3]\nprint(a[::-1])",
+      "options": ["[1, 2, 3]", "[3, 2, 1]", "[3]", "[2]"],
+      "correct_index": 1,
+      "explanation": "Bước -1 đảo ngược list: [3, 2, 1].",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào kiểm tra n là số chẵn?",
+      "code_snippet": null,
+      "options": ["n % 2 == 0", "n / 2 == 0", "n // 2 == 0", "n % 2 == 1"],
+      "correct_index": 0,
+      "explanation": "Số chẵn chia hết cho 2 nên n % 2 == 0.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "d = {}\nfor i in range(3):\n    d[i] = i * i\nprint(d[2])",
+      "options": ["2", "4", "0", "KeyError"],
+      "correct_index": 1,
+      "explanation": "d[2] = 2 * 2 = 4.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 5\nwhile x > 0:\n    x -= 2\nprint(x)",
+      "options": ["1", "-1", "0", "3"],
+      "correct_index": 1,
+      "explanation": "5 -> 3 -> 1 -> -1; dừng khi -1 <= 0, in -1.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách đếm số phần tử lớn hơn 5 trong list a?",
+      "code_snippet": null,
+      "options": ["len(a > 5)", "sum(1 for x in a if x > 5)", "a.count(5)", "filter(a)"],
+      "correct_index": 1,
+      "explanation": "sum(1 for ...) đếm số phần tử thoả điều kiện.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def f(x=[]):\n    x.append(1)\n    return x\nprint(f(), f())",
+      "options": ["[1] [1]", "[1] [1, 1]", "[1, 1] [1, 1]", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Tham số mặc định mutable được chia sẻ giữa các lần gọi — lỗi kinh điển.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "names = [\"An\", \"Binh\"]\nfor i, n in enumerate(names, start=1):\n    print(i, n)",
+      "options": ["0 An\n1 Binh", "1 An\n2 Binh", "An Binh", "1 2"],
+      "correct_index": 1,
+      "explanation": "enumerate với start=1 đánh số từ 1.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để tìm ước chung lớn nhất của a và b, dùng module nào?",
+      "code_snippet": null,
+      "options": ["math.gcd(a, b)", "math.lcm(a, b)", "math.sqrt(a, b)", "math.avg(a, b)"],
+      "correct_index": 0,
+      "explanation": "math.gcd trả về ước chung lớn nhất.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(1 < 2 < 3)",
+      "options": ["True", "False", "Lỗi", "1"],
+      "correct_index": 0,
+      "explanation": "So sánh chuỗi 1 < 2 < 3 tương đương 1 < 2 and 2 < 3 = True.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "data = {\"a\": 2, \"b\": 1}\nfor k in sorted(data):\n    print(k, end=\"\")",
+      "options": ["ab", "ba", "21", "a2b1"],
+      "correct_index": 0,
+      "explanation": "sorted(data) sắp khóa theo thứ tự: 'a' rồi 'b'.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách an toàn nhất để lấy giá trị khóa 'x' trong dict d?",
+      "code_snippet": null,
+      "options": ["d[\"x\"]", "d.get(\"x\", 0)", "d.fetch(\"x\")", "d.x"],
+      "correct_index": 1,
+      "explanation": "get() trả giá trị mặc định khi khóa không tồn tại, tránh KeyError.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Thống kê điểm và xếp loại",
+      "description": "Đọc số nguyên $n$ là số học sinh. Sau đó đọc $n$ dòng, mỗi dòng gồm tên (không dấu cách) và các điểm số thực cách nhau bởi dấu cách. In ra danh sách học sinh **sắp xếp giảm dần theo điểm trung bình**, mỗi dòng theo định dạng `tên điểm_tb xếp_loại` (điểm trung bình làm tròn 2 chữ số thập phân). Xếp loại: tb ≥ 8 → `Gioi`, ≥ 6.5 → `Kha`, ≥ 5 → `Trung binh`, còn lại `Yeu`.",
+      "test_cases": [
+        { "input": "2\nAn 8 9\nBinh 6 7", "expected_output": "An 8.50 Gioi\nBinh 6.50 Kha", "is_sample": true, "note": "Hai học sinh, sắp theo điểm trung bình" },
+        { "input": "3\nA 5 5\nB 4 4\nC 9 10", "expected_output": "C 9.50 Gioi\nA 5.00 Trung binh\nB 4.00 Yeu", "is_sample": true, "note": "Ba học sinh đủ loại" },
+        { "input": "1\nSolo 10", "expected_output": "Solo 10.00 Gioi", "is_sample": false, "note": "Trường hợp biên: một học sinh, một điểm" },
+        { "input": "1\nX 7 8 6", "expected_output": "X 7.00 Kha", "is_sample": false, "note": "Trường hợp đặc biệt: nhiều điểm, trung bình 7.0" }
+      ],
+      "hints": [
+        "Đọc n = int(input()), lặp n lần để đọc từng dòng.",
+        "Tách dòng bằng split(): phần tử đầu là tên, phần còn lại là điểm (map float).",
+        "Tính trung bình = sum(scores) / len(scores), lưu vào list các tuple (tên, tb).",
+        "Sắp xếp bằng list.sort(key=lambda s: s[1], reverse=True)."
+      ],
+      "solution": "def classify(avg):\n    if avg >= 8:\n        return \"Gioi\"\n    if avg >= 6.5:\n        return \"Kha\"\n    if avg >= 5:\n        return \"Trung binh\"\n    return \"Yeu\"\n\nn = int(input())\nstudents = []\nfor _ in range(n):\n    parts = input().split()\n    name = parts[0]\n    scores = list(map(float, parts[1:]))\n    avg = sum(scores) / len(scores)\n    students.append((name, avg))\n\nstudents.sort(key=lambda s: s[1], reverse=True)\nfor name, avg in students:\n    print(f\"{name} {avg:.2f} {classify(avg)}\")",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "quizzes": [
+    {
+      "question": "Hàm nào được dùng để tạo đối tượng ứng dụng Flask?",
+      "code_snippet": null,
+      "options": ["Flask.create()", "Flask(__name__)", "app = new Flask()", "flask.start()"],
+      "correct_index": 1,
+      "explanation": "Đối tượng ứng dụng được tạo bằng Flask(__name__); __name__ giúp Flask định vị thư mục templates và static.",
+      "difficulty": 1
+    },
+    {
+      "question": "Decorator nào dùng để đăng ký một hàm xử lý cho đường dẫn '/'?",
+      "code_snippet": null,
+      "options": ["@app.route(\"/\")", "@app.get(\"/\")", "@flask.url(\"/\")", "@route.app(\"/\")"],
+      "correct_index": 0,
+      "explanation": "@app.route('/') gắn view function với đường dẫn tương ứng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cổng (port) mặc định mà Flask dùng khi chạy phát triển là bao nhiêu?",
+      "code_snippet": null,
+      "options": ["80", "3000", "5000", "8000"],
+      "correct_index": 2,
+      "explanation": "Flask mặc định chạy trên cổng 5000 với địa chỉ 127.0.0.1.",
+      "difficulty": 1
+    },
+    {
+      "question": "Theo mặc định, một route Flask chỉ chấp nhận phương thức HTTP nào?",
+      "code_snippet": null,
+      "options": ["POST", "GET", "PUT", "Mọi phương thức"],
+      "correct_index": 1,
+      "explanation": "Mặc định route chỉ nhận GET; muốn POST phải khai báo methods=['POST'].",
+      "difficulty": 1
+    },
+    {
+      "question": "Để một route chỉ nhận phương thức POST, khai báo nào đúng?",
+      "code_snippet": null,
+      "options": ["@app.route(\"/x\", method=\"POST\")", "@app.route(\"/x\", methods=[\"POST\"])", "@app.route(\"/x\", POST=True)", "@app.post(\"/x\")"],
+      "correct_index": 1,
+      "explanation": "Tham số đúng là methods (số nhiều) nhận một danh sách các phương thức.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kết quả trả về khi truy cập /post/abc với route @app.route('/post/<int:post_id>')?",
+      "code_snippet": null,
+      "options": ["View chạy với post_id='abc'", "Lỗi 404 Not Found", "Lỗi 500", "Tự động đổi 'abc' thành 0"],
+      "correct_index": 1,
+      "explanation": "'abc' không khớp converter int, nên không route nào khớp và Flask trả về 404.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong route @app.route('/user/<name>'), giá trị <name> đến từ đâu?",
+      "code_snippet": null,
+      "options": ["Query string sau dấu ?", "Phần tương ứng trên đường dẫn URL", "Header của request", "Body của request"],
+      "correct_index": 1,
+      "explanation": "Biến trong cặp <> lấy giá trị từ đoạn tương ứng trên đường dẫn URL.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đối tượng nào dùng để đọc query string trong Flask?",
+      "code_snippet": null,
+      "options": ["request.args", "request.form", "request.json", "request.headers"],
+      "correct_index": 0,
+      "explanation": "request.args chứa các tham số trên URL (sau dấu ?); request.form dùng cho dữ liệu POST.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào biến một dict Python thành phản hồi JSON hợp lệ?",
+      "code_snippet": null,
+      "options": ["json.dumps()", "jsonify()", "to_json()", "dict.json()"],
+      "correct_index": 1,
+      "explanation": "jsonify() của Flask chuyển dict thành JSON và đặt header Content-Type: application/json.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau trả về nội dung gì khi truy cập /search?q=flask?",
+      "code_snippet": "keyword = request.args.get(\"q\", \"\")\nreturn f\"q={keyword}\"",
+      "options": ["q=", "q=flask", "q=None", "Lỗi 400"],
+      "correct_index": 1,
+      "explanation": "request.args.get('q', '') lấy giá trị 'flask' từ query string, nên trả về 'q=flask'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Tham số đầu tiên của Flask() dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Đặt cổng chạy server", "Giúp Flask biết vị trí module để tìm templates/static", "Khai báo tên database", "Bật chế độ debug"],
+      "correct_index": 1,
+      "explanation": "Flask(__name__) dùng __name__ để xác định vị trí module hiện tại, từ đó tìm thư mục templates và static.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào khởi động server phát triển của Flask theo cách khuyến nghị qua dòng lệnh?",
+      "code_snippet": null,
+      "options": ["flask start", "python run.py", "flask run", "flask serve --port 5000"],
+      "correct_index": 2,
+      "explanation": "Lệnh chuẩn là 'flask run' (sau khi đặt biến môi trường FLASK_APP).",
+      "difficulty": 1
+    },
+    {
+      "question": "Converter nào cho phép biến trên đường dẫn chứa dấu '/'?",
+      "code_snippet": null,
+      "options": ["string", "int", "path", "float"],
+      "correct_index": 2,
+      "explanation": "Converter path cho phép chuỗi chứa '/', ví dụ /file/css/style.css.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau làm gì khi truy cập /about?",
+      "code_snippet": "@app.route(\"/\")\n@app.route(\"/home\")\ndef home():\n    return \"Trang chủ\"",
+      "options": ["Chỉ '/' hoạt động", "Cả '/' và '/home' đều gọi cùng hàm home", "Chỉ '/home' hoạt động", "Gây lỗi vì trùng hàm"],
+      "correct_index": 1,
+      "explanation": "Nhiều decorator route có thể gắn nhiều đường dẫn vào cùng một view function.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi truy cập một route chỉ khai báo POST bằng phương thức GET, Flask trả về mã nào?",
+      "code_snippet": null,
+      "options": ["200", "404", "405", "500"],
+      "correct_index": 2,
+      "explanation": "405 Method Not Allowed: đường dẫn tồn tại nhưng không cho phép phương thức GET.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách nào đúng để trả về JSON kèm mã trạng thái 201 trong Flask?",
+      "code_snippet": null,
+      "options": ["return jsonify(data), 201", "return 201, jsonify(data)", "jsonify(data, status=201)", "return data.status(201)"],
+      "correct_index": 0,
+      "explanation": "Flask cho phép trả về một tuple (nội dung, mã trạng thái), ví dụ return jsonify(data), 201.",
+      "difficulty": 2
+    },
+    {
+      "question": "Chế độ debug của Flask (app.run(debug=True)) mang lại lợi ích gì chính?",
+      "code_snippet": null,
+      "options": ["Tăng tốc độ mạng", "Tự nạp lại khi sửa code và hiển thị lỗi chi tiết", "Mã hoá toàn bộ dữ liệu", "Chuyển sang cổng 443"],
+      "correct_index": 1,
+      "explanation": "debug=True bật auto-reload khi sửa code và hiển thị trang lỗi chi tiết để dễ gỡ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau trả về gì khi truy cập /api/cong?a=3&b=4?",
+      "code_snippet": "a = request.args.get(\"a\", type=int)\nb = request.args.get(\"b\", type=int)\nreturn jsonify({\"tong\": a + b})",
+      "options": ["{\"tong\": \"34\"}", "{\"tong\": 7}", "{\"tong\": null}", "Lỗi vì a, b là chuỗi"],
+      "correct_index": 1,
+      "explanation": "type=int ép 'a' và 'b' sang số nguyên 3 và 4, tổng là 7.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao không nên dùng Flask server phát triển để chạy thật trên mạng?",
+      "code_snippet": null,
+      "options": ["Vì nó không hỗ trợ GET", "Vì nó không được thiết kế cho lưu lượng lớn và bảo mật production", "Vì nó chỉ chạy trên Windows", "Vì nó không dùng được decorator"],
+      "correct_index": 1,
+      "explanation": "Server phát triển chỉ dành cho lập trình; production cần WSGI server như gunicorn kết hợp máy chủ thật.",
+      "difficulty": 3
+    },
+    {
+      "question": "Hàm nào của Flask dùng để dừng request và trả về ngay một mã lỗi HTTP như 404?",
+      "code_snippet": null,
+      "options": ["abort(404)", "return 404", "stop(404)", "error(404)"],
+      "correct_index": 0,
+      "explanation": "abort() của Flask dừng xử lý và trả ngay mã trạng thái HTTP được chỉ định, ví dụ abort(404).",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Mô phỏng view hello của Flask",
+      "description": "Đọc một dòng là tên (name) từ input. Mô phỏng hàm view của route '/hello/<name>': trả về chuỗi 'Chao <name>!' và in ra kết quả.",
+      "test_cases": [
+        { "input": "CodeNest", "expected_output": "Chao CodeNest!", "is_sample": true, "note": "Ví dụ mẫu" },
+        { "input": "An", "expected_output": "Chao An!", "is_sample": true, "note": "Tên ngắn" },
+        { "input": "Bình", "expected_output": "Chao Bình!", "is_sample": false, "note": "Tên có dấu tiếng Việt" }
+      ],
+      "hints": [
+        "Định nghĩa hàm view hello(name) và return f\"Chao {name}!\".",
+        "Dùng input() để đọc tên, rồi print(hello(name))."
+      ],
+      "solution": "def hello(name):\n    return f\"Chao {name}!\"\n\nprint(hello(input()))",
+      "difficulty": 1
+    }
+  ]
+}

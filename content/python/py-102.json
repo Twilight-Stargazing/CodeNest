@@ -1,0 +1,184 @@
+{
+  "quizzes": [
+    {
+      "question": "Kết quả của biểu thức type(3.14) trong Python là gì?",
+      "code_snippet": null,
+      "options": ["<class 'int'>", "<class 'float'>", "<class 'double'>", "<class 'number'>"],
+      "correct_index": 1,
+      "explanation": "Trong Python, mọi số thực có dấu chấm động đều thuộc lớp float.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn code sau cho kết quả gì?",
+      "code_snippet": "a = '5'\nb = '10'\nprint(a + b)",
+      "options": ["15", "510", "Lỗi TypeError", "'15'"],
+      "correct_index": 1,
+      "explanation": "Toán tử '+' giữa hai chuỗi string thực hiện phép nối chuỗi, cho ra '510'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Giá trị của biến result sau đoạn mã sau là bao nhiêu?",
+      "code_snippet": "x = 7\ny = 2\nresult = x // y",
+      "options": ["3.5", "3", "4", "1"],
+      "correct_index": 1,
+      "explanation": "Toán tử '//' là phép chia lấy phần nguyên trong Python: 7 // 2 = 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tên biến nào sau đây là KHÔNG hợp lệ trong Python?",
+      "code_snippet": null,
+      "options": ["_user_id", "my_var_2", "2nd_player", "userName"],
+      "correct_index": 2,
+      "explanation": "Tên biến trong Python không được phép bắt đầu bằng một chữ số.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau sẽ in ra gì?",
+      "code_snippet": "val = bool(0)\nprint(val)",
+      "options": ["True", "False", "None", "0"],
+      "correct_index": 1,
+      "explanation": "Trong Python, số 0 khi chuyển sang kiểu bool sẽ mang giá trị False.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(type(True))",
+      "options": ["<class 'int'>", "<class 'bool'>", "<class 'str'>", "<class 'float'>"],
+      "correct_index": 1,
+      "explanation": "True là giá trị logic nên type(True) trả về <class 'bool'>.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kết quả của phép chuyển đổi sau là gì?",
+      "code_snippet": "print(int(3.9))",
+      "options": ["4", "3", "3.9", "Lỗi ValueError"],
+      "correct_index": 1,
+      "explanation": "int() cắt bỏ phần thập phân chứ không làm tròn: int(3.9) = 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(float(\"2.5\"))",
+      "options": ["2.5", "25", "Lỗi ValueError", "2,5"],
+      "correct_index": 0,
+      "explanation": "float() đổi chuỗi \"2.5\" thành số thực 2.5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(str(42) + \"!\")",
+      "options": ["42!", "43", "Lỗi TypeError", "42 !"],
+      "correct_index": 0,
+      "explanation": "str(42) đổi số 42 thành chuỗi, rồi nối với \"!\" cho kết quả 42!.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(bool(\"\"))",
+      "options": ["True", "False", "None", "Lỗi TypeError"],
+      "correct_index": 1,
+      "explanation": "Chuỗi rỗng bị coi là giá trị sai (falsy), nên bool(\"\") trả về False.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(bool(\"abc\"))",
+      "options": ["True", "False", "abc", "None"],
+      "correct_index": 0,
+      "explanation": "Chuỗi không rỗng bị coi là giá trị đúng (truthy), nên bool(\"abc\") trả về True.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(5 == \"5\")",
+      "options": ["True", "False", "Lỗi TypeError", "5"],
+      "correct_index": 1,
+      "explanation": "Số 5 và chuỗi \"5\" khác kiểu dữ liệu nên không bằng nhau, kết quả là False.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"ab\" * 2)",
+      "options": ["abab", "ab2", "ab ab", "Lỗi TypeError"],
+      "correct_index": 0,
+      "explanation": "Nhân một chuỗi với số nguyên sẽ lặp lại chuỗi đó: \"ab\" * 2 = \"abab\".",
+      "difficulty": 1
+    },
+    {
+      "question": "Kết quả của phép chia lấy phần nguyên sau là gì?",
+      "code_snippet": "print(-7 // 2)",
+      "options": ["-3", "-4", "-3.5", "3"],
+      "correct_index": 1,
+      "explanation": "Phép // làm tròn xuống phía âm vô cực: -7 // 2 = -4.",
+      "difficulty": 3
+    },
+    {
+      "question": "Kết quả của phép chia lấy dư sau là gì?",
+      "code_snippet": "print(-7 % 3)",
+      "options": ["-1", "1", "2", "-2"],
+      "correct_index": 2,
+      "explanation": "Trong Python kết quả của % cùng dấu với số chia: -7 % 3 = 2.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a, b = 1, 2\nprint(a, b)",
+      "options": ["1 2", "12", "a b", "Lỗi cú pháp"],
+      "correct_index": 0,
+      "explanation": "Gán đồng thời a = 1 và b = 2; print(a, b) in ra 1 2.",
+      "difficulty": 1
+    },
+    {
+      "question": "Kiểu dữ liệu của biểu thức 10 + 2.0 là gì?",
+      "code_snippet": null,
+      "options": ["int", "float", "str", "bool"],
+      "correct_index": 1,
+      "explanation": "Khi cộng số nguyên với số thực, Python tự nâng kết quả lên kiểu float.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau gây ra lỗi gì?",
+      "code_snippet": "int(\"12a\")",
+      "options": ["TypeError", "ValueError", "NameError", "Không lỗi"],
+      "correct_index": 1,
+      "explanation": "Chuỗi \"12a\" không phải là số hợp lệ nên int() báo ValueError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tên nào sau đây KHÔNG thể dùng làm tên biến vì là từ khóa?",
+      "code_snippet": null,
+      "options": ["total", "name", "class", "value"],
+      "correct_index": 2,
+      "explanation": "class là từ khóa của Python nên không được dùng làm tên biến.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(type(2))",
+      "options": ["<class 'int'>", "<class 'float'>", "<class 'str'>", "<class 'number'>"],
+      "correct_index": 0,
+      "explanation": "Số 2 là số nguyên nên type(2) trả về <class 'int'>.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chuyển đổi nhiệt độ Celsius sang Fahrenheit",
+      "description": "Viết chương trình nhập nhiệt độ Celsius ($C$), hãy tính và in ra nhiệt độ Fahrenheit ($F$) tương ứng theo công thức: $F = C \\times 1.8 + 32$. Kết quả làm tròn đến 1 chữ số thập phân.",
+      "test_cases": [
+        { "input": "0", "expected_output": "32.0", "is_sample": true, "note": "Ví dụ mẫu nhiệt độ đóng băng của nước" },
+        { "input": "25", "expected_output": "77.0", "is_sample": true, "note": "Ví dụ mẫu nhiệt độ phòng" },
+        { "input": "100", "expected_output": "212.0", "is_sample": false, "note": "Trường hợp biên: nhiệt độ nước sôi" },
+        { "input": "-40", "expected_output": "-40.0", "is_sample": false, "note": "Trường hợp đặc biệt: điểm giao thoa giữa 2 thang đo" },
+        { "input": "36.5", "expected_output": "97.7", "is_sample": false, "note": "Trường hợp số thực thập phân" }
+      ],
+      "hints": [
+        "Đọc dữ liệu bằng float(input()).",
+        "Áp dụng công thức F = C * 1.8 + 32.",
+        "In ra với định dạng 1 chữ số thập phân bằng f'{f:.1f}'."
+      ],
+      "solution": "c = float(input())\nf = c * 1.8 + 32\nprint(f\"{f:.1f}\")",
+      "difficulty": 1
+    }
+  ]
+}

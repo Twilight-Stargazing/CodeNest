@@ -1,0 +1,182 @@
+{
+  "quizzes": [
+    {
+      "question": "Thành phần nào của request chứa phần thân (body) client gửi lên?",
+      "code_snippet": null,
+      "options": ["req.body", "req.header", "req.url", "req.status"],
+      "correct_index": 0,
+      "explanation": "req.body là chuỗi thô phần thân của request.",
+      "difficulty": 1
+    },
+    {
+      "question": "Lấy giá trị của header \"Content-Type\" bằng cách nào?",
+      "code_snippet": null,
+      "options": ["req.get_header_value(\"Content-Type\")", "req.header(\"Content-Type\")", "req.headers[0]", "req.body"],
+      "correct_index": 0,
+      "explanation": "req.get_header_value(ten) trả về giá trị header tương ứng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Content-type đúng cho body dạng JSON là gì?",
+      "code_snippet": null,
+      "options": ["application/json", "text/json", "json/plain", "application/text"],
+      "correct_index": 0,
+      "explanation": "JSON dùng MIME type application/json.",
+      "difficulty": 1
+    },
+    {
+      "question": "Thư viện JSON được dùng trong bài này là gì?",
+      "code_snippet": null,
+      "options": ["nlohmann/json", "rapidjson", "boost.json", "jsoncpp"],
+      "correct_index": 0,
+      "explanation": "Bài dùng nlohmann/json, thư viện header-only phổ biến của C++.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu include nào đúng để dùng nlohmann/json?",
+      "code_snippet": null,
+      "options": ["#include <nlohmann/json.hpp>", "#include <json.h>", "#include <nlohmann.h>", "#include <json.hpp>"],
+      "correct_index": 0,
+      "explanation": "Header nằm ở đường dẫn nlohmann/json.hpp; ta thường thêm using json = nlohmann::json.",
+      "difficulty": 2
+    },
+    {
+      "question": "Parse chuỗi JSON s vào biến j viết thế nào?",
+      "code_snippet": null,
+      "options": ["json j = json::parse(s);", "json j = json(s);", "json j = parse(s);", "j.parse(s);"],
+      "correct_index": 0,
+      "explanation": "Hàm tĩnh json::parse nhận chuỗi và trả về đối tượng json.",
+      "difficulty": 2
+    },
+    {
+      "question": "json::parse(s, nullptr, false) khác gì json::parse(s) khi chuỗi không hợp lệ?",
+      "code_snippet": null,
+      "options": ["Trả về giá trị discarded thay vì ném ngoại lệ", "Im lặng trả null", "Trả về chuỗi rỗng", "Vẫn ném ngoại lệ"],
+      "correct_index": 0,
+      "explanation": "Tham số thứ ba false tắt ném ngoại lệ; khi sai, kiểm tra bằng j.is_discarded().",
+      "difficulty": 3
+    },
+    {
+      "question": "Đọc trường \"age\" với giá trị mặc định 0 khi thiếu viết thế nào?",
+      "code_snippet": null,
+      "options": ["j.value(\"age\", 0)", "j[\"age\"]", "j.get(\"age\")", "j[0]"],
+      "correct_index": 0,
+      "explanation": "j.value(key, default) trả default nếu key không tồn tại.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kiểm tra object có trường \"email\" hay không?",
+      "code_snippet": null,
+      "options": ["j.contains(\"email\")", "j.has(\"email\")", "j[email]", "j.find(\"email\")"],
+      "correct_index": 0,
+      "explanation": "j.contains(key) trả true nếu trường tồn tại trong object.",
+      "difficulty": 2
+    },
+    {
+      "question": "Serialize đối tượng json thành chuỗi JSON viết thế nào?",
+      "code_snippet": null,
+      "options": ["j.dump()", "j.str()", "j.stringify()", "j.to_string()"],
+      "correct_index": 0,
+      "explanation": "j.dump() trả về chuỗi JSON của đối tượng.",
+      "difficulty": 2
+    },
+    {
+      "question": "j.dump(2) khác gì so với j.dump()?",
+      "code_snippet": null,
+      "options": ["Thụt lề 2 khoảng trắng cho dễ đọc", "Chỉ lấy 2 phần tử đầu", "Dump hai lần", "Không khác gì"],
+      "correct_index": 0,
+      "explanation": "Tham số của dump là số khoảng trắng thụt lề mỗi mức.",
+      "difficulty": 3
+    },
+    {
+      "question": "Tạo một mảng JSON rỗng viết thế nào?",
+      "code_snippet": null,
+      "options": ["json::array()", "json[]", "new json()", "json::list()"],
+      "correct_index": 0,
+      "explanation": "json::array() tạo một giá trị kiểu mảng rỗng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Ngoại lệ nào được ném khi parse chuỗi JSON sai (chế độ mặc định)?",
+      "code_snippet": null,
+      "options": ["json::parse_error", "json::type_error", "std::bad_alloc", "json::out_of_range"],
+      "correct_index": 0,
+      "explanation": "Chuỗi JSON không hợp lệ ném json::parse_error.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "json j = json::parse(\"{\\\"a\\\":1}\");\nstd::cout << j[\"a\"].get<int>();",
+      "options": ["1", "\"1\"", "null", "Lỗi biên dịch"],
+      "correct_index": 0,
+      "explanation": "Trường a có giá trị số 1, get<int>() chuyển thành số nguyên 1.",
+      "difficulty": 2
+    },
+    {
+      "question": "Lệnh out[\"items\"] = json::array({1, 2, 3}); làm gì?",
+      "code_snippet": null,
+      "options": ["Gán mảng [1,2,3] vào trường items", "Xóa trường items", "Tạo biến C++ mới", "Tạo lỗi"],
+      "correct_index": 0,
+      "explanation": "Gán một mảng json gồm ba phần tử vào khóa items của object.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đặt mã trạng thái 400 cho response viết thế nào?",
+      "code_snippet": null,
+      "options": ["res.status = 400;", "res.code = 400;", "res.set_status(400);", "res.status(400);"],
+      "correct_index": 0,
+      "explanation": "res.status là trường công khai, gán trực tiếp.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đặt một header tùy chỉnh cho response viết thế nào?",
+      "code_snippet": null,
+      "options": ["res.set_header(\"X-A\", \"1\")", "res.header(\"X-A\", \"1\")", "res.add(\"X-A\")", "res.headers[\"X-A\"]"],
+      "correct_index": 0,
+      "explanation": "res.set_header(ten, giaTri) thêm header vào response.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao nên bọc parse JSON trong try/catch (hoặc dùng cờ false)?",
+      "code_snippet": null,
+      "options": ["Để server không sập khi client gửi JSON sai", "Để chương trình chạy nhanh hơn", "Không cần thiết", "Để nén dữ liệu"],
+      "correct_index": 0,
+      "explanation": "JSON sai làm ném ngoại lệ; không xử lý sẽ khiến handler lỗi và trả 500.",
+      "difficulty": 2
+    },
+    {
+      "question": "j.value(\"name\", \"\") trả gì khi object thiếu trường name?",
+      "code_snippet": null,
+      "options": ["Chuỗi rỗng", "null", "Ném ngoại lệ", "Số 0"],
+      "correct_index": 0,
+      "explanation": "value trả về giá trị mặc định (ở đây là chuỗi rỗng) khi trường không tồn tại.",
+      "difficulty": 2
+    },
+    {
+      "question": "Lấy giá trị query param \"q\" từ request viết thế nào?",
+      "code_snippet": null,
+      "options": ["req.get_param_value(\"q\")", "req.body.q", "req.header(\"q\")", "req.params.q"],
+      "correct_index": 0,
+      "explanation": "Query param đọc qua req.get_param_value.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chuyển các cặp key=value thành JSON object",
+      "description": "Mô phỏng việc serialize JSON từ dữ liệu. Dòng đầu là số nguyên n. Tiếp theo là n dòng, mỗi dòng dạng `key=value` (key và value không chứa dấu cách). In ra một object JSON một dòng theo đúng thứ tự dữ liệu, các giá trị đều là chuỗi: `{\"key1\":\"value1\",\"key2\":\"value2\"}` (không có dấu cách).",
+      "test_cases": [
+        { "input": "2\nname=An\ncity=HN", "expected_output": "{\"name\":\"An\",\"city\":\"HN\"}", "is_sample": true, "note": "Hai cặp key=value" },
+        { "input": "1\nid=42", "expected_output": "{\"id\":\"42\"}", "is_sample": true, "note": "Một cặp duy nhất" },
+        { "input": "3\na=1\nb=2\nc=3", "expected_output": "{\"a\":\"1\",\"b\":\"2\",\"c\":\"3\"}", "is_sample": false, "note": "Ba cặp" }
+      ],
+      "hints": [
+        "Với mỗi dòng, cắt tại dấu '=' đầu tiên: phần trước là key, phần sau là value.",
+        "In dấu { trước, dấu } sau; giữa các cặp phân tách bằng dấu phẩy.",
+        "Mỗi cặp in theo dạng \"key\":\"value\" (có dấu nháy kép)."
+      ],
+      "solution": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    int n;\n    if (!(cin >> n)) return 0;\n    string line;\n    getline(cin, line); // bo qua phan con lai cua dong dau\n    cout << \"{\";\n    for (int i = 0; i < n; ++i) {\n        getline(cin, line);\n        size_t eq = line.find('=');\n        string key = line.substr(0, eq);\n        string value = line.substr(eq + 1);\n        if (i > 0) cout << \",\";\n        cout << \"\\\"\" << key << \"\\\":\\\"\" << value << \"\\\"\";\n    }\n    cout << \"}\";\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

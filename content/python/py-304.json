@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Lớp cơ sở để tạo một sprite trong pygame là gì?",
+      "code_snippet": null,
+      "options": ["pygame.sprite.Sprite", "pygame.Sprite", "pygame.sprite.Base", "pygame.Object"],
+      "correct_index": 0,
+      "explanation": "Mọi sprite kế thừa từ pygame.sprite.Sprite và thường định nghĩa image cùng rect.",
+      "difficulty": 1
+    },
+    {
+      "question": "Một sprite cần hai thuộc tính nào để Group vẽ và đặt vị trí?",
+      "code_snippet": null,
+      "options": ["image và rect", "color và size", "x và y", "surface và clock"],
+      "correct_index": 0,
+      "explanation": "image là Surface để vẽ, rect là vị trí và kích thước mà Group dùng khi draw và kiểm tra va chạm.",
+      "difficulty": 1
+    },
+    {
+      "question": "pygame.image.load(\"player.png\") trả về gì?",
+      "code_snippet": null,
+      "options": ["Một Surface chứa ảnh", "Một Rect", "Một tuple (rộng, cao)", "Đường dẫn tuyệt đối"],
+      "correct_index": 0,
+      "explanation": "image.load() đọc file ảnh và trả về một Surface để vẽ hoặc xử lý tiếp.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi nào nên gọi convert_alpha() sau image.load()?",
+      "code_snippet": null,
+      "options": ["Với ảnh có nền trong suốt (alpha)", "Với ảnh JPG không trong suốt", "Chỉ khi ảnh rất nhỏ", "Không bao giờ cần gọi"],
+      "correct_index": 0,
+      "explanation": "convert_alpha() giữ kênh trong suốt và tối ưu hiển thị, phù hợp nhất với ảnh PNG/alpha.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh self.rect = self.image.get_rect() dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Tạo Rect có kích thước bằng ảnh, gốc tại (0, 0)", "Xóa ảnh", "Đặt màu cho ảnh", "Phát âm thanh"],
+      "correct_index": 0,
+      "explanation": "get_rect() tạo Rect khớp kích thước Surface để dùng làm vị trí sprite.",
+      "difficulty": 2
+    },
+    {
+      "question": "pygame.sprite.Group dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Quản lý nhiều sprite và gọi update/draw chung một lượt", "Vẽ một hình chữ nhật", "Phát nhạc nền", "Đọc bàn phím"],
+      "correct_index": 0,
+      "explanation": "Group là container các sprite, giúp update() và draw() cả nhóm chỉ với một lệnh.",
+      "difficulty": 2
+    },
+    {
+      "question": "group.update() thực hiện điều gì?",
+      "code_snippet": null,
+      "options": ["Gọi phương thức update() của từng sprite trong group", "Cập nhật phiên bản pygame", "Vẽ lại toàn bộ màn hình", "Xóa mọi sprite"],
+      "correct_index": 0,
+      "explanation": "Group.update() duyệt qua các sprite và gọi update() của mỗi sprite, kèm mọi tham số truyền vào.",
+      "difficulty": 3
+    },
+    {
+      "question": "group.draw(screen) làm gì?",
+      "code_snippet": null,
+      "options": ["Vẽ (blit) từng sprite lên screen theo rect của nó", "Chỉ vẽ sprite đầu tiên", "Đổi màu tất cả sprite", "Lưu screen thành file ảnh"],
+      "correct_index": 0,
+      "explanation": "Group.draw() blit image của mỗi sprite vào đúng rect của sprite đó trên Surface đích.",
+      "difficulty": 2
+    },
+    {
+      "question": "pygame.transform.rotate(surf, 90) xoay ảnh theo chiều nào?",
+      "code_snippet": null,
+      "options": ["Ngược chiều kim đồng hồ", "Theo chiều kim đồng hồ", "Luôn xoay ngang", "Không xoay, chỉ đổi kích thước"],
+      "correct_index": 0,
+      "explanation": "Trong pygame, góc dương của transform.rotate là ngược chiều kim đồng hồ.",
+      "difficulty": 3
+    },
+    {
+      "question": "pygame.transform.flip(surf, True, False) làm gì?",
+      "code_snippet": null,
+      "options": ["Lật ngang ảnh", "Lật dọc ảnh", "Xoay 90 độ", "Phóng to gấp đôi"],
+      "correct_index": 0,
+      "explanation": "flip(surf, x, y): x=True lật ngang, y=True lật dọc. Ở đây chỉ lật ngang.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh pygame.mixer.Sound(\"hit.wav\").play() làm gì?",
+      "code_snippet": null,
+      "options": ["Tải file âm thanh và phát ngay", "Tải ảnh và hiển thị", "Đặt âm lượng", "Dừng mọi âm thanh"],
+      "correct_index": 0,
+      "explanation": "mixer.Sound() nạp file âm thanh thành đối tượng Sound, rồi .play() phát nó.",
+      "difficulty": 1
+    },
+    {
+      "question": "sound.set_volume(0.5) có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Đặt âm lượng phát ở mức 50%", "Tắt hẳn âm thanh", "Tăng gấp đôi tốc độ phát", "Lặp âm thanh 0.5 lần"],
+      "correct_index": 0,
+      "explanation": "set_volume() nhận giá trị 0.0 (im lặng) tới 1.0 (to nhất); 0.5 là một nửa âm lượng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi nào nên dùng pygame.mixer.music thay vì mixer.Sound?",
+      "code_snippet": null,
+      "options": ["Khi phát nhạc nền dài", "Khi phát tiếng va chạm ngắn", "Khi cần phát nhiều hiệu ứng cùng lúc", "Khi không có loa"],
+      "correct_index": 0,
+      "explanation": "mixer.music phát theo luồng, tiết kiệm bộ nhớ, phù hợp nhạc nền dài; Sound hợp với hiệu ứng ngắn.",
+      "difficulty": 3
+    },
+    {
+      "question": "pygame.sprite.spritecollide(player, enemies, False) trả về gì?",
+      "code_snippet": null,
+      "options": ["Danh sách các sprite trong enemies va chạm với player", "True hoặc False", "Tọa độ điểm va chạm", "Số lượng sprite còn lại"],
+      "correct_index": 0,
+      "explanation": "spritecollide() trả về danh sách các sprite trong group va chạm với sprite đã cho.",
+      "difficulty": 2
+    },
+    {
+      "question": "pygame.sprite.Group() tạo ra gì?",
+      "code_snippet": null,
+      "options": ["Một nhóm (container) để chứa và quản lý nhiều sprite", "Một sprite đơn lẻ", "Một cửa sổ mới", "Một đối tượng âm thanh"],
+      "correct_index": 0,
+      "explanation": "Group là container chứa các sprite, hỗ trợ add, remove, update, draw, spritecollide.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để thêm một sprite vào group có tên all_sprites, viết thế nào?",
+      "code_snippet": null,
+      "options": ["all_sprites.add(sprite)", "sprite.add(all_sprites)", "all_sprites += sprite", "all_sprites.push(sprite)"],
+      "correct_index": 0,
+      "explanation": "Group.add() nhận một hoặc nhiều sprite và thêm chúng vào group.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cấu trúc của một lớp sprite tối thiểu cần gì trong __init__?",
+      "code_snippet": "class Player(pygame.sprite.Sprite):\n    def __init__(self):\n        # ???",
+      "options": ["super().__init__() rồi gán self.image và self.rect", "Chỉ gán self.x và self.y", "Không cần gì", "Gọi pygame.quit()"],
+      "correct_index": 0,
+      "explanation": "Sprite phải gọi super().__init__() trước, sau đó gán image và rect để Group hoạt động đúng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao nên gọi convert_alpha() (hoặc convert()) sau khi load ảnh?",
+      "code_snippet": null,
+      "options": ["Để tối ưu định dạng pixel giúp vẽ nhanh hơn", "Để xoay ảnh tự động", "Để tăng độ phân giải ảnh", "Để ảnh có âm thanh"],
+      "correct_index": 0,
+      "explanation": "convert/convert_alpha chuyển Surface sang định dạng pixel của màn hình, giúp blit nhanh hơn nhiều.",
+      "difficulty": 2
+    },
+    {
+      "question": "self.rect = self.image.get_rect(center=(320, 240)) có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Tạo Rect khớp ảnh và đặt tâm của nó tại (320, 240)", "Đặt góc trên bên trái tại (320, 240)", "Cắt ảnh còn 320x240", "Phóng ảnh tới 320x240"],
+      "correct_index": 0,
+      "explanation": "get_rect() nhận các thuộc tính như center, topleft... để đặt Rect ngay khi tạo; center=(320,240) đặt tâm sprite.",
+      "difficulty": 3
+    },
+    {
+      "question": "Muốn phát tiếng \"bắp\" mỗi khi nhân vật va chạm với vật, nên gọi gì?",
+      "code_snippet": null,
+      "options": ["sound.play() khi phát hiện va chạm", "sound.load() mỗi khung hình", "pygame.quit()", "screen.fill(sound)"],
+      "correct_index": 0,
+      "explanation": "Nạp Sound một lần, rồi gọi play() đúng lúc phát hiện va chạm (ví dụ trong spritecollide).",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Đếm số cặp sprite va chạm",
+      "description": "Cho n hình chữ nhật đại diện cho n sprite. Đọc vào: dòng 1 là số nguyên n, tiếp theo là n dòng, mỗi dòng bốn số nguyên x y w h. Một cặp sprite (i, j) với i < j được tính là va chạm nếu hai hình chữ nhật chồng lên nhau thật sự (dùng quy tắc colliderect: chỉ chạm mép thì KHÔNG tính). In ra một số nguyên là số cặp va chạm.",
+      "test_cases": [
+        { "input": "3\n0 0 10 10\n5 5 10 10\n20 20 10 10", "expected_output": "1", "is_sample": true, "note": "Chỉ một cặp chồng nhau" },
+        { "input": "2\n5 5 5 5\n0 0 20 20", "expected_output": "1", "is_sample": true, "note": "Một hình nằm trong hình kia" },
+        { "input": "4\n0 0 5 5\n10 0 5 5\n0 10 5 5\n10 10 5 5", "expected_output": "0", "is_sample": false, "note": "Bốn hình tách rời hoàn toàn" },
+        { "input": "3\n0 0 10 10\n5 5 10 10\n12 12 10 10", "expected_output": "2", "is_sample": false, "note": "Cặp (0,1) và (1,2) chồng nhau, còn (0,2) thì không" }
+      ],
+      "hints": [
+        "Đọc n = int(input()) rồi dùng vòng lặp để đọc n bộ (x, y, w, h) vào một danh sách.",
+        "Hai Rect chồng nhau khi: a.left < b.right and a.right > b.left and a.top < b.bottom and a.bottom > b.top.",
+        "Dùng hai vòng lặp lồng nhau i < j để đếm mọi cặp, tăng biến đếm khi phát hiện chồng nhau."
+      ],
+      "solution": "n = int(input())\nrects = []\nfor _ in range(n):\n    x, y, w, h = map(int, input().split())\n    rects.append((x, y, w, h))\ncount = 0\nfor i in range(n):\n    ax, ay, aw, ah = rects[i]\n    for j in range(i + 1, n):\n        bx, by, bw, bh = rects[j]\n        if ax < bx + bw and ax + aw > bx and ay < by + bh and ay + ah > by:\n            count += 1\nprint(count)",
+      "difficulty": 2
+    }
+  ]
+}

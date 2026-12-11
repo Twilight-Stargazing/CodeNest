@@ -1,0 +1,182 @@
+{
+  "quizzes": [
+    {
+      "question": "Đặc điểm nổi bật của SQLite so với database client-server là gì?",
+      "code_snippet": null,
+      "options": ["Cần cài server riêng", "Toàn bộ database nằm trong một file duy nhất", "Không hỗ trợ SQL", "Chỉ chạy trên Linux"],
+      "correct_index": 1,
+      "explanation": "SQLite lưu toàn bộ database trong một file, không cần tiến trình server riêng.",
+      "difficulty": 1
+    },
+    {
+      "question": "ORM là viết tắt của gì?",
+      "code_snippet": null,
+      "options": ["Object-Relational Mapping", "Online Record Manager", "Ordered Request Model", "Object Route Method"],
+      "correct_index": 0,
+      "explanation": "ORM = Object-Relational Mapping, ánh xạ bảng/dòng database với lớp/đối tượng Python.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong SQLAlchemy, dòng nào định nghĩa khoá chính tự tăng?",
+      "code_snippet": null,
+      "options": ["id = db.Column(db.Integer, primary_key=True)", "id = db.Column(db.Integer)", "id = db.PrimaryKey()", "id = db.Integer(auto=True)"],
+      "correct_index": 0,
+      "explanation": "Integer + primary_key=True tạo khoá chính tự tăng trong SQLAlchemy.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh nào tạo tất cả bảng từ các model đã định nghĩa?",
+      "code_snippet": null,
+      "options": ["db.create_all()", "db.make_tables()", "db.init()", "db.build()"],
+      "correct_index": 0,
+      "explanation": "db.create_all() tạo bảng cho mọi model chưa có bảng tương ứng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Sau khi thêm đối tượng vào session, phải gọi gì để lưu vào database?",
+      "code_snippet": null,
+      "options": ["db.session.save()", "db.session.commit()", "db.session.flush_all()", "db.session.write()"],
+      "correct_index": 1,
+      "explanation": "db.session.commit() mới thực sự ghi thay đổi xuống database.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau dùng làm gì?",
+      "code_snippet": "p = db.session.get(Post, 1)",
+      "options": ["Xoá Post có id 1", "Lấy Post có khoá chính là 1", "Tạo Post mới", "Đếm số Post"],
+      "correct_index": 1,
+      "explanation": "db.session.get(Model, id) lấy đối tượng theo khoá chính, trả None nếu không có.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để lấy tất cả bản ghi Post, câu lệnh nào đúng?",
+      "code_snippet": null,
+      "options": ["Post.query.all()", "Post.all()", "Post.select_all()", "Post.get_all()"],
+      "correct_index": 0,
+      "explanation": "Post.query.all() trả về danh sách tất cả bản ghi trong bảng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách đúng để cập nhật tiêu đề của một Post trong SQLAlchemy?",
+      "code_snippet": null,
+      "options": ["Sửa thuộc tính rồi db.session.commit()", "Chỉ cần sửa thuộc tính", "Gọi Post.update()", "Khởi động lại server"],
+      "correct_index": 0,
+      "explanation": "ORM theo dõi thay đổi thuộc tính và ghi khi gọi commit().",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong biểu thức Post.query.filter_by(title='X'), filter_by lọc theo gì?",
+      "code_snippet": null,
+      "options": ["Biểu thức SQL thô", "Điều kiện bằng theo tên cột", "Regex", "Chỉ khoá chính"],
+      "correct_index": 1,
+      "explanation": "filter_by nhận điều kiện bằng (equality) theo tên cột, ví dụ title='X'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào lấy 10 bản ghi đầu tiên rồi bỏ qua 10 bản ghi (phân trang)?",
+      "code_snippet": null,
+      "options": ["Post.query.limit(10).offset(10)", "Post.query.top(10).skip(10)", "Post.query.page(1, 10)", "Post.query.take(10)"],
+      "correct_index": 0,
+      "explanation": "limit(10) giới hạn số dòng, offset(10) bỏ qua 10 dòng đầu — dùng cho phân trang.",
+      "difficulty": 3
+    },
+    {
+      "question": "db.ForeignKey('author.id') trong model Post có ý nghĩa gì?",
+      "code_snippet": null,
+      "options": ["Tạo khoá chính cho Post", "Liên kết Post tới bảng author qua cột id", "Đặt tên bảng", "Tạo chỉ mục duy nhất"],
+      "correct_index": 1,
+      "explanation": "ForeignKey tạo khoá ngoại trỏ tới cột id của bảng author, nối hai bảng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với relationship('Post', backref='author') trên Author, biểu thức nào đúng?",
+      "code_snippet": null,
+      "options": ["author.posts là danh sách bài viết, post.author là tác giả", "Chỉ author.posts tồn tại", "Chỉ post.author tồn tại", "Cả hai đều không tồn tại"],
+      "correct_index": 0,
+      "explanation": "relationship cho author.posts; backref tạo ngược lại post.author.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao nên dùng placeholder (?) thay vì ghép chuỗi vào câu SQL?",
+      "code_snippet": null,
+      "options": ["Chạy nhanh hơn", "Tránh SQL injection", "Tiết kiệm bộ nhớ", "Vì SQL không cho phép ghép chuỗi"],
+      "correct_index": 1,
+      "explanation": "Placeholder tham số hoá giá trị, ngăn kẻ tấn công chèn SQL độc hại (SQL injection).",
+      "difficulty": 2
+    },
+    {
+      "question": "Phương thức nào lấy bản ghi theo khoá chính, tự trả về lỗi 404 nếu không thấy?",
+      "code_snippet": null,
+      "options": ["Model.query.get_or_404(id)", "Model.query.get(id)", "Model.query.find(id)", "Model.query.one(id)"],
+      "correct_index": 0,
+      "explanation": "get_or_404 dùng trong view Flask: nếu không có bản ghi sẽ trả HTTP 404 cho client.",
+      "difficulty": 3
+    },
+    {
+      "question": "Lệnh nào xoá một đối tượng khỏi database?",
+      "code_snippet": null,
+      "options": ["db.session.delete(obj); db.session.commit()", "db.session.remove(obj)", "obj.delete()", "db.drop(obj)"],
+      "correct_index": 0,
+      "explanation": "Đánh dấu xoá bằng session.delete rồi commit để thực thi.",
+      "difficulty": 2
+    },
+    {
+      "question": "Giá trị nào của SQLALCHEMY_DATABASE_URI trỏ tới file app.db (đường dẫn tương đối)?",
+      "code_snippet": null,
+      "options": ["sqlite:///app.db", "sqlite:app.db", "sqlite//app.db", "sqlite://app.db"],
+      "correct_index": 0,
+      "explanation": "Với SQLite, ba dấu / (sqlite:///app.db) là đường dẫn tương đối tới file database.",
+      "difficulty": 2
+    },
+    {
+      "question": "Thuộc tính nullable=False trên một cột có nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Cột không được có giá trị NULL", "Cột tự động tăng", "Cột là khoá chính", "Cột chỉ chứa số"],
+      "correct_index": 0,
+      "explanation": "nullable=False bắt buộc cột phải có giá trị, không cho phép NULL.",
+      "difficulty": 1
+    },
+    {
+      "question": "Lợi ích chính của ORM so với viết SQL thủ công là gì?",
+      "code_snippet": null,
+      "options": ["Không cần hiểu dữ liệu", "Làm việc bằng lớp Python và hạn chế SQL injection", "Tự động tạo giao diện", "Không cần commit"],
+      "correct_index": 1,
+      "explanation": "ORM cho phép thao tác bằng đối tượng Python và tham số hoá truy vấn, giảm rủi ro injection.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi đã tạo bảng và thêm model mới, lệnh nào cập nhật cấu trúc bảng một cách đơn giản cho môi trường học tập?",
+      "code_snippet": null,
+      "options": ["db.create_all()", "db.alter_all()", "db.rename()", "db.reload()"],
+      "correct_index": 0,
+      "explanation": "db.create_all() tạo bảng cho các model mới (không sửa bảng cũ); migration phức tạp cần Alembic.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn truy vấn Post.query.order_by(Post.id.desc()) có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Sắp xếp kết quả giảm dần theo id", "Sắp xếp tăng dần theo id", "Xoá các Post theo id", "Đếm số Post"],
+      "correct_index": 0,
+      "explanation": "order_by với desc() sắp xếp kết quả theo id giảm dần, tức bản ghi mới nhất đứng trước.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Lưu ghi chú với SQLite",
+      "description": "Đọc hai dòng, mỗi dòng là một ghi chú. Dùng module sqlite3 với database trong bộ nhớ (':memory:') để tạo bảng note(id INTEGER PRIMARY KEY, text TEXT) và lưu cả hai ghi chú. In ra dòng 1 là tổng số ghi chú, dòng 2 là nội dung ghi chú có id = 1.",
+      "test_cases": [
+        { "input": "Học SQL\nLàm web", "expected_output": "2\nHọc SQL", "is_sample": true, "note": "Hai ghi chú cơ bản" },
+        { "input": "A\nB", "expected_output": "2\nA", "is_sample": true, "note": "Ghi chú ngắn" },
+        { "input": "Xin chào\nTạm biệt", "expected_output": "2\nXin chào", "is_sample": false, "note": "Nội dung có dấu cách" }
+      ],
+      "hints": [
+        "Dùng sqlite3.connect(':memory:') để tạo database tạm trong bộ nhớ.",
+        "Đọc hai dòng bằng input() rồi chèn bằng cur.execute('INSERT INTO note (text) VALUES (?)', (text,)).",
+        "Đếm bằng SELECT COUNT(*) và lấy nội dung id 1 bằng SELECT text FROM note WHERE id = ?."
+      ],
+      "solution": "import sqlite3\n\nconn = sqlite3.connect(':memory:')\ncur = conn.cursor()\ncur.execute('CREATE TABLE note (id INTEGER PRIMARY KEY, text TEXT)')\ntext1 = input()\ntext2 = input()\ncur.execute('INSERT INTO note (text) VALUES (?)', (text1,))\ncur.execute('INSERT INTO note (text) VALUES (?)', (text2,))\nconn.commit()\nprint(cur.execute('SELECT COUNT(*) FROM note').fetchone()[0])\nprint(cur.execute('SELECT text FROM note WHERE id = ?', (1,)).fetchone()[0])\nconn.close()",
+      "difficulty": 2
+    }
+  ]
+}

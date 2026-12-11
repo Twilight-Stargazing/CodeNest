@@ -1,0 +1,182 @@
+{
+  "quizzes": [
+    {
+      "question": "Toán tử nào truy cập thành viên của một struct?",
+      "code_snippet": null,
+      "options": ["->", ".", "::", "[]"],
+      "correct_index": 1,
+      "explanation": "Với biến struct dùng dấu chấm '.' để truy cập thành viên.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khác biệt chính giữa class và struct trong C++ là gì?",
+      "code_snippet": null,
+      "options": ["struct không có phương thức", "class mặc định thành viên private, struct mặc định public", "struct không kế thừa được", "class nhanh hơn"],
+      "correct_index": 1,
+      "explanation": "Mặc định truy cập là public với struct và private với class.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "struct Point { int x, y; };\nPoint p = {3, 4};\ncout << p.x + p.y;",
+      "options": ["34", "7", "12", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "p.x = 3, p.y = 4, tổng = 7.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm khởi tạo (constructor) trong class có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Xóa đối tượng", "Khởi tạo đối tượng khi nó được tạo", "So sánh hai đối tượng", "Sao chép đối tượng"],
+      "correct_index": 1,
+      "explanation": "Constructor chạy khi đối tượng được tạo để khởi tạo dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Thành viên khai báo private trong class có đặc điểm gì?",
+      "code_snippet": null,
+      "options": ["Truy cập từ mọi nơi", "Chỉ truy cập được từ bên trong class", "Không tồn tại", "Tự động thành public"],
+      "correct_index": 1,
+      "explanation": "private chỉ cho phép truy cập trong chính class đó.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "struct S { int a; int b; };\nS s = {2, 5};\ncout << s.b;",
+      "options": ["2", "5", "25", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Khởi tạo {2, 5} gán a = 2, b = 5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách gọi phương thức dienTich() của đối tượng h thuộc class HinhChuNhat?",
+      "code_snippet": null,
+      "options": ["h.dienTich()", "h->dienTich()", "dienTich(h)", "h::dienTich()"],
+      "correct_index": 0,
+      "explanation": "Với đối tượng (không phải con trỏ) dùng dấu chấm: h.dienTich().",
+      "difficulty": 2
+    },
+    {
+      "question": "Nguyên tắc đóng gói (encapsulation) trong OOP là gì?",
+      "code_snippet": null,
+      "options": ["Mọi thứ đều public", "Giấu dữ liệu, chỉ lộ phương thức cần thiết", "Không dùng class", "Tất cả thành viên đều private"],
+      "correct_index": 1,
+      "explanation": "Đóng gói che giấu chi tiết nội bộ, chỉ lộ giao diện công khai cần thiết.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "struct S { int x; };\nS a;\na.x = 10;\ncout << a.x;",
+      "options": ["0", "10", "x", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Gán a.x = 10 rồi in ra 10.",
+      "difficulty": 1
+    },
+    {
+      "question": "Lợi ích chính của việc gom dữ liệu vào struct là gì?",
+      "code_snippet": null,
+      "options": ["Chương trình chạy nhanh hơn", "Nhóm dữ liệu liên quan, code rõ ràng và dễ quản lý", "Tiết kiệm bộ nhớ", "Bắt buộc trong C++"],
+      "correct_index": 1,
+      "explanation": "struct nhóm các dữ liệu liên quan thành một đơn vị logic dễ quản lý.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm khởi tạo HinhChuNhat(double d, double r) : dai(d), rong(r) {} — : dai(d), rong(r) gọi là gì?",
+      "code_snippet": null,
+      "options": ["Kế thừa", "Danh sách khởi tạo thành viên", "Đa hình", "Nạp chồng"],
+      "correct_index": 1,
+      "explanation": "Danh sách khởi tạo thành viên (member initializer list) khởi tạo trực tiếp các thuộc tính.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "class C {\n    int v;\npublic:\n    C(int x) : v(x) {}\n    int get() { return v; }\n};\nC c(7);\ncout << c.get();",
+      "options": ["0", "7", "v", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Constructor khởi tạo v = 7, get() trả về 7.",
+      "difficulty": 3
+    },
+    {
+      "question": "Từ khóa public/protected/private trong class dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Khai báo biến toàn cục", "Quy định mức truy cập thành viên", "Tăng tốc chương trình", "Định nghĩa kiểu dữ liệu"],
+      "correct_index": 1,
+      "explanation": "Các từ khóa này quy định phạm vi truy cập thành viên class.",
+      "difficulty": 1
+    },
+    {
+      "question": "Với con trỏ tới struct (ví dụ S *p), truy cập thành viên x bằng toán tử nào?",
+      "code_snippet": null,
+      "options": ["p.x", "p->x", "p::x", "p[x]"],
+      "correct_index": 1,
+      "explanation": "Con trỏ tới struct dùng toán tử -> để truy cập thành viên: p->x.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tên hàm khởi tạo (constructor) phải như thế nào?",
+      "code_snippet": null,
+      "options": ["Bất kỳ tên nào", "Trùng tên với class", "Luôn là init", "Bắt đầu bằng dấu ~"],
+      "correct_index": 1,
+      "explanation": "Constructor phải cùng tên với class và không có kiểu trả về.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau có vấn đề gì?",
+      "code_snippet": "class C {\n    int v;\n};\nint main() {\n    C c;\n    c.v = 5;\n}",
+      "options": ["Chạy bình thường", "Lỗi biên dịch vì v là private", "In ra 5", "v không tồn tại"],
+      "correct_index": 1,
+      "explanation": "Trong class, thành viên mặc định là private nên không truy cập được từ ngoài.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "struct S { int x; };\nS s;\ncout << s.x;",
+      "options": ["0", "Giá trị rác (chưa khởi tạo)", "Lỗi", "1"],
+      "correct_index": 1,
+      "explanation": "Đối tượng struct chưa khởi tạo nên thành viên x chứa giá trị rác.",
+      "difficulty": 3
+    },
+    {
+      "question": "class Con : public Cha có ý nghĩa gì?",
+      "code_snippet": null,
+      "options": ["Con kế thừa Cha theo kiểu public", "Con chứa một đối tượng Cha", "Cha kế thừa Con", "Con và Cha độc lập"],
+      "correct_index": 0,
+      "explanation": "Dấu : public Cha thể hiện Con kế thừa công khai từ Cha.",
+      "difficulty": 3
+    },
+    {
+      "question": "Mức truy cập protected khác private ở điểm nào?",
+      "code_snippet": null,
+      "options": ["Giống hệt private", "Class con được truy cập, còn private thì không", "Truy cập từ mọi nơi", "Chỉ dùng cho biến toàn cục"],
+      "correct_index": 1,
+      "explanation": "protected cho phép class kế thừa truy cập, private thì không.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao vòng lặp for (const SinhVien &sv : ds) dùng const SinhVien &?",
+      "code_snippet": null,
+      "options": ["Để sửa được phần tử", "Tránh sao chép mỗi phần tử và không cho sửa", "Bắt buộc trong C++", "Để sắp xếp dãy"],
+      "correct_index": 1,
+      "explanation": "Tham chiếu const tránh copy struct mỗi vòng và đảm bảo không sửa phần tử.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Quản lý điểm bằng struct",
+      "description": "Đọc số nguyên $n$ là số sinh viên. Sau đó đọc $n$ dòng, mỗi dòng gồm tên (không dấu cách) và điểm thực. Dùng `struct` để lưu, in ra tên và điểm của sinh viên có điểm cao nhất. Nếu có nhiều sinh viên cùng điểm cao nhất, in ra người xuất hiện đầu tiên.",
+      "test_cases": [
+        { "input": "3\nAn 7.5\nBinh 9.0\nCuong 8.0", "expected_output": "Binh 9.0", "is_sample": true, "note": "Điểm cao nhất là Binh" },
+        { "input": "2\nA 5.0\nB 5.0", "expected_output": "A 5.0", "is_sample": false, "note": "Trường hợp biên: đồng điểm, lấy người đầu tiên" },
+        { "input": "1\nSolo 6.5", "expected_output": "Solo 6.5", "is_sample": false, "note": "Trường hợp biên: một sinh viên" }
+      ],
+      "hints": [
+        "Định nghĩa struct SinhVien { string ten; double diem; };",
+        "Lưu vào vector<SinhVien> khi đọc từng dòng.",
+        "Tìm max chỉ cập nhật khi điểm LỚN HƠN (dùng > chứ không phải >=) để giữ người đầu tiên."
+      ],
+      "solution": "#include <iostream>\n#include <vector>\n#include <string>\n#include <iomanip>\nusing namespace std;\n\nstruct SinhVien {\n    string ten;\n    double diem;\n};\n\nint main() {\n    int n;\n    cin >> n;\n    vector<SinhVien> ds(n);\n    for (int i = 0; i < n; i++) {\n        cin >> ds[i].ten >> ds[i].diem;\n    }\n    int best = 0;\n    for (int i = 1; i < n; i++) {\n        if (ds[i].diem > ds[best].diem) best = i;\n    }\n    cout << ds[best].ten << \" \" << fixed << setprecision(1) << ds[best].diem;\n    return 0;\n}",
+      "difficulty": 3
+    }
+  ]
+}

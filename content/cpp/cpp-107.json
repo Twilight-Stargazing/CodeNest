@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Chỉ số của mảng int a[5] hợp lệ nằm trong khoảng nào?",
+      "code_snippet": null,
+      "options": ["1 đến 5", "0 đến 4", "0 đến 5", "1 đến 4"],
+      "correct_index": 1,
+      "explanation": "Mảng C++ đánh chỉ số từ 0 đến size - 1, tức 0..4.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a[4] = {1, 2, 3, 4};\ncout << a[2];",
+      "options": ["2", "3", "4", "1"],
+      "correct_index": 1,
+      "explanation": "a[2] là phần tử thứ ba = 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Phương thức nào thêm phần tử vào cuối vector?",
+      "code_snippet": null,
+      "options": ["add()", "append()", "push_back()", "insert()"],
+      "correct_index": 2,
+      "explanation": "push_back() thêm vào cuối vector.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v;\nv.push_back(1);\nv.push_back(2);\ncout << v.size();",
+      "options": ["0", "1", "2", "3"],
+      "correct_index": 2,
+      "explanation": "Sau hai lần push_back, vector có 2 phần tử.",
+      "difficulty": 1
+    },
+    {
+      "question": "Điều gì xảy ra khi truy cập a[10] với mảng int a[5]?",
+      "code_snippet": null,
+      "options": ["Lỗi biên dịch", "Tự động mở rộng mảng", "Hành vi không xác định (undefined behavior)", "Trả về 0"],
+      "correct_index": 2,
+      "explanation": "C++ không kiểm tra biên mảng; truy cập ngoài phạm vi là undefined behavior.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách tạo vector có 5 phần tử đều bằng 7?",
+      "code_snippet": null,
+      "options": ["vector<int> v(5, 7);", "vector<int> v(7, 5);", "vector<int> v = 7;", "vector<int> v[5] = 7;"],
+      "correct_index": 0,
+      "explanation": "vector<int> v(n, value) tạo n phần tử giá trị value.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {5, 2, 8, 1};\nsort(v.begin(), v.end());\ncout << v[0] << v[3];",
+      "options": ["51", "18", "58", "15"],
+      "correct_index": 1,
+      "explanation": "Sau sort tăng dần: 1 2 5 8 -> v[0]=1, v[3]=8.",
+      "difficulty": 2
+    },
+    {
+      "question": "v.pop_back() có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Thêm phần tử", "Xóa phần tử cuối", "Xóa toàn bộ", "Đảo vector"],
+      "correct_index": 1,
+      "explanation": "pop_back() xóa phần tử cuối của vector.",
+      "difficulty": 1
+    },
+    {
+      "question": "Ưu điểm chính của vector so với mảng tĩnh là gì?",
+      "code_snippet": null,
+      "options": ["Nhanh hơn mọi trường hợp", "Kích thước động, tự co giãn", "Không cần thư viện", "Không tốn bộ nhớ"],
+      "correct_index": 1,
+      "explanation": "Vector có kích thước động, có thể thêm/bớt phần tử linh hoạt.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a[3] = {0};\ncout << a[0] << a[1] << a[2];",
+      "options": ["000", "012", "321", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "int a[3] = {0} khởi tạo tất cả phần tử bằng 0.",
+      "difficulty": 2
+    },
+    {
+      "question": "Truy cập phần tử đầu và cuối vector v viết thế nào?",
+      "code_snippet": null,
+      "options": ["v.start() và v.end()", "v.front() và v.back()", "v[0] và v[-1]", "v.first() và v.last()"],
+      "correct_index": 1,
+      "explanation": "front() trả phần tử đầu, back() trả phần tử cuối.",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn sắp xếp vector giảm dần, viết thế nào?",
+      "code_snippet": null,
+      "options": ["sort(v.begin(), v.end());", "sort(v.begin(), v.end(), greater<int>());", "v.sort(reverse);", "reverse(v);"],
+      "correct_index": 1,
+      "explanation": "Truyền greater<int>() làm tiêu chí so sánh để sắp giảm dần.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {1, 2, 3};\nv.insert(v.begin(), 0);\ncout << v[0];",
+      "options": ["1", "0", "3", "2"],
+      "correct_index": 1,
+      "explanation": "insert(v.begin(), 0) chèn 0 vào đầu, v[0] = 0.",
+      "difficulty": 3
+    },
+    {
+      "question": "Kích thước mảng tĩnh trong C++ phải là gì?",
+      "code_snippet": null,
+      "options": ["Một biến nhập từ bàn phím", "Một hằng số biết trước lúc biên dịch", "Bất kỳ số nào", "Luôn bằng 100"],
+      "correct_index": 1,
+      "explanation": "Kích thước mảng tĩnh phải là hằng số biết trước; muốn động dùng vector.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a[5] = {1, 2, 3};\ncout << a[3];",
+      "options": ["3", "0", "Giá trị rác", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Các phần tử còn lại không khởi tạo tường minh được gán 0 khi có danh sách khởi tạo.",
+      "difficulty": 3
+    },
+    {
+      "question": "v.empty() trả về true khi nào?",
+      "code_snippet": null,
+      "options": ["Khi vector rỗng", "Khi vector có một phần tử", "Khi vector chưa được khai báo", "Khi mọi phần tử bằng 0"],
+      "correct_index": 0,
+      "explanation": "empty() trả về true khi vector không chứa phần tử nào.",
+      "difficulty": 1
+    },
+    {
+      "question": "v.erase(v.begin()) làm gì với vector?",
+      "code_snippet": null,
+      "options": ["Xóa phần tử cuối", "Xóa phần tử đầu tiên", "Xóa toàn bộ vector", "Chèn phần tử vào đầu"],
+      "correct_index": 1,
+      "explanation": "v.begin() trỏ tới phần tử đầu nên erase xóa phần tử đầu tiên.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v;\nv.push_back(1);\nv.push_back(2);\nv.pop_back();\ncout << v.size();",
+      "options": ["0", "1", "2", "3"],
+      "correct_index": 1,
+      "explanation": "Thêm 2 phần tử rồi bỏ phần tử cuối, còn lại 1 phần tử.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a[] = {4, 8, 15, 16};\ncout << sizeof(a) / sizeof(a[0]);",
+      "options": ["4", "8", "16", "1"],
+      "correct_index": 0,
+      "explanation": "sizeof(a) chia sizeof(a[0]) cho ra số phần tử của mảng, tức 4.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> a = {1, 2};\nvector<int> b = a;\nb.push_back(3);\ncout << a.size();",
+      "options": ["1", "2", "3", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Gán vector tạo bản sao độc lập; thêm vào b không ảnh hưởng a nên a.size() vẫn là 2.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tổng và lớn nhất của dãy",
+      "description": "Đọc số nguyên dương $n$, sau đó đọc $n$ số nguyên. Dùng `vector` để lưu dãy. In ra tổng các phần tử và giá trị lớn nhất, cách nhau bởi một dấu cách.",
+      "test_cases": [
+        { "input": "5\n3 7 2 9 1", "expected_output": "22 9", "is_sample": true, "note": "Tổng 22, max 9" },
+        { "input": "3\n-5 -2 -9", "expected_output": "-16 -2", "is_sample": true, "note": "Toàn số âm" },
+        { "input": "1\n42", "expected_output": "42 42", "is_sample": false, "note": "Trường hợp biên: một phần tử" },
+        { "input": "4\n0 0 0 0", "expected_output": "0 0", "is_sample": false, "note": "Trường hợp đặc biệt: mọi phần tử bằng 0" }
+      ],
+      "hints": [
+        "Khai báo vector<long long> v; đọc n.",
+        "Lặp n lần: đọc x rồi v.push_back(x), đồng thời cộng dồn tổng.",
+        "Khởi tạo max = v[0], cập nhật khi gặp phần tử lớn hơn."
+      ],
+      "solution": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    vector<long long> v(n);\n    long long sum = 0;\n    for (int i = 0; i < n; i++) {\n        cin >> v[i];\n        sum += v[i];\n    }\n    long long mx = v[0];\n    for (int i = 1; i < n; i++) {\n        if (v[i] > mx) mx = v[i];\n    }\n    cout << sum << \" \" << mx;\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

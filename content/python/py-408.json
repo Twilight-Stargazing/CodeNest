@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Bước đầu tiên của một quy trình phân tích dữ liệu là gì?",
+      "code_snippet": null,
+      "options": ["Nạp dữ liệu vào DataFrame", "Vẽ biểu đồ", "Xóa ngoại lệ", "Huấn luyện mô hình"],
+      "correct_index": 0,
+      "explanation": "Phải nạp dữ liệu trước, rồi mới làm sạch, khám phá và trực quan hóa.",
+      "difficulty": 1
+    },
+    {
+      "question": "EDA (Exploratory Data Analysis) nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Khám phá dữ liệu để hiểu cấu trúc và xu hướng", "Huấn luyện mô hình", "Xuất dữ liệu ra Excel", "Xóa dữ liệu trùng"],
+      "correct_index": 0,
+      "explanation": "EDA là giai đoạn khám phá: xem thống kê, phân bố, quan hệ giữa các biến.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào dùng để nạp dữ liệu từ file CSV?",
+      "code_snippet": null,
+      "options": ["pd.read_csv", "pd.load_csv", "pd.import_csv", "pd.from_csv"],
+      "correct_index": 0,
+      "explanation": "pd.read_csv đọc file CSV thành DataFrame.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trước khi phân tích, việc quan trọng cần làm với dữ liệu thiếu là gì?",
+      "code_snippet": null,
+      "options": ["Kiểm tra và xử lý bằng dropna hoặc fillna", "Bỏ qua vì không ảnh hưởng", "Nhân đôi dữ liệu", "Xóa toàn bộ cột"],
+      "correct_index": 0,
+      "explanation": "Cần phát hiện và quyết định xử lý giá trị thiếu trước khi phân tích.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã df.groupby('thang')['doanh_thu'].sum() cho ra gì?",
+      "code_snippet": null,
+      "options": ["Tổng doanh thu của mỗi tháng", "Doanh thu trung bình", "Số dòng mỗi tháng", "Doanh thu lớn nhất"],
+      "correct_index": 0,
+      "explanation": "Nhóm theo tháng rồi lấy tổng doanh thu từng nhóm.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm idxmax trên một Series trả về gì?",
+      "code_snippet": null,
+      "options": ["Nhãn index của giá trị lớn nhất", "Giá trị lớn nhất", "Tổng các giá trị", "Số phần tử"],
+      "correct_index": 0,
+      "explanation": "idxmax cho biết nhãn của phần tử lớn nhất, ví dụ tên sản phẩm bán chạy nhất.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong EDA, df.describe() giúp ích gì?",
+      "code_snippet": null,
+      "options": ["Xem nhanh thống kê cơ bản của các cột số", "Vẽ biểu đồ", "Đổi kiểu dữ liệu", "Xóa dòng trùng"],
+      "correct_index": 0,
+      "explanation": "describe tóm tắt count, mean, std, min, phân vị và max để nắm nhanh dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để thêm cột doanh thu bằng số lượng nhân đơn giá, viết thế nào?",
+      "code_snippet": null,
+      "options": ["df['doanh_thu'] = df['so_luong'] * df['don_gia']", "df.doanh_thu = so_luong * don_gia", "df.add('doanh_thu')", "df['doanh_thu'] = sum(df)"],
+      "correct_index": 0,
+      "explanation": "Gán cột mới bằng tích hai cột; pandas nhân theo từng hàng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Loại biểu đồ nào phù hợp để thể hiện cơ cấu doanh thu theo sản phẩm?",
+      "code_snippet": null,
+      "options": ["Biểu đồ tròn (plt.pie)", "Biểu đồ tần suất", "Đồ thị phân tán", "Boxplot"],
+      "correct_index": 0,
+      "explanation": "Biểu đồ tròn thể hiện tỉ trọng từng phần trong tổng thể.",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn xem mối liên hệ giữa các cột số trong EDA, dùng gì?",
+      "code_snippet": null,
+      "options": ["df[['a', 'b']].corr()", "df.head()", "df.info()", "df.dropna()"],
+      "correct_index": 0,
+      "explanation": "corr tính hệ số tương quan giữa các cột số.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao biểu đồ cần có xlabel và ylabel?",
+      "code_snippet": null,
+      "options": ["Để người đọc biết mỗi trục biểu diễn đại lượng gì và đơn vị nào", "Để tăng tốc vẽ", "Để đồ thị nhiều màu hơn", "Để giảm dung lượng file"],
+      "correct_index": 0,
+      "explanation": "Thiếu tên trục thì đồ thị không diễn giải được, người đọc không hiểu số liệu.",
+      "difficulty": 1
+    },
+    {
+      "question": "df.drop_duplicates() làm gì?",
+      "code_snippet": null,
+      "options": ["Xóa các hàng trùng lặp", "Xóa giá trị thiếu", "Xóa cột trùng tên", "Sắp xếp dữ liệu"],
+      "correct_index": 0,
+      "explanation": "drop_duplicates loại bỏ các hàng có nội dung giống hệt nhau.",
+      "difficulty": 2
+    },
+    {
+      "question": "df['san_pham'].value_counts() cho biết gì?",
+      "code_snippet": null,
+      "options": ["Số lần xuất hiện của mỗi giá trị", "Trung bình cột", "Giá trị lớn nhất", "Số giá trị thiếu"],
+      "correct_index": 0,
+      "explanation": "value_counts đếm tần suất từng giá trị, hữu ích khi khám phá dữ liệu phân loại.",
+      "difficulty": 1
+    },
+    {
+      "question": "df.isna().sum().sum() trả về gì?",
+      "code_snippet": null,
+      "options": ["Tổng số ô thiếu trong toàn bộ DataFrame", "Số cột", "Số hàng", "Giá trị trung bình"],
+      "correct_index": 0,
+      "explanation": "sum lần đầu đếm theo cột, sum lần hai cộng lại thành tổng số ô thiếu.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách điền giá trị thiếu bằng trung bình CỦA TỪNG NHÓM là gì?",
+      "code_snippet": null,
+      "options": ["df['x'].fillna(df.groupby('nhom')['x'].transform('mean'))", "df['x'].fillna(df['x'].mean())", "df['x'].dropna()", "df.fillna(0)"],
+      "correct_index": 0,
+      "explanation": "transform('mean') trả về giá trị trung bình theo nhóm cho từng hàng, nên điền đúng theo nhóm.",
+      "difficulty": 3
+    },
+    {
+      "question": "Câu nào đúng về việc xử lý ngoại lệ trong dự án?",
+      "code_snippet": null,
+      "options": ["Cần xem xét trước khi loại vì ngoại lệ có thể là giá trị thật", "Luôn xóa mọi ngoại lệ", "Luôn giữ mọi ngoại lệ", "Đổi ngoại lệ thành 0"],
+      "correct_index": 0,
+      "explanation": "Ngoại lệ có thể do lỗi nhập liệu cần sửa, hoặc là giá trị thật nên giữ lại.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao nên chia code phân tích thành các hàm nhỏ theo từng bước?",
+      "code_snippet": null,
+      "options": ["Dễ chạy lại từng bước, dễ tìm lỗi và tái sử dụng", "Để chạy nhanh hơn", "Để giảm số dòng", "Để tránh dùng pandas"],
+      "correct_index": 0,
+      "explanation": "Tách hàm theo bước giúp bảo trì, gỡ lỗi và áp dụng lại cho bộ dữ liệu khác.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách sắp xếp DataFrame theo doanh_thu GIẢM dần là gì?",
+      "code_snippet": null,
+      "options": ["df.sort_values('doanh_thu', ascending=False)", "df.sort('doanh_thu')", "df.order('doanh_thu')", "df.sort_values('doanh_thu', ascending=True)"],
+      "correct_index": 0,
+      "explanation": "ascending=False cho thứ tự giảm dần.",
+      "difficulty": 2
+    },
+    {
+      "question": "Thứ tự hợp lý của quy trình end-to-end là gì?",
+      "code_snippet": null,
+      "options": ["Nạp dữ liệu, làm sạch, EDA, trực quan hóa, kết luận", "Trực quan hóa, nạp dữ liệu, kết luận", "Kết luận, làm sạch, nạp dữ liệu", "Làm sạch, kết luận, nạp dữ liệu"],
+      "correct_index": 0,
+      "explanation": "Quy trình chuẩn đi từ nạp, làm sạch, khám phá, trực quan hóa rồi mới kết luận.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kết luận trong một dự án phân tích nên dựa trên gì?",
+      "code_snippet": null,
+      "options": ["Số liệu và biểu đồ đã tính từ dữ liệu", "Cảm nhận cá nhân", "Giả định không kiểm chứng", "Kết quả của dự án khác"],
+      "correct_index": 0,
+      "explanation": "Kết luận phải bám vào bằng chứng số liệu cụ thể để đáng tin cậy.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tổng doanh thu theo sản phẩm",
+      "description": "Dòng đầu là số nguyên n. Tiếp theo là n dòng, mỗi dòng gồm tên sản phẩm, số lượng và đơn giá (số nguyên) cách nhau bởi dấu cách. Dùng pandas tính doanh thu mỗi sản phẩm (số lượng nhân đơn giá) rồi in theo thứ tự tên sản phẩm tăng dần, mỗi dòng dạng 'sanpham doanhthu'.",
+      "test_cases": [
+        { "input": "3\nAo 10 100\nQuan 5 200\nAo 2 100", "expected_output": "Ao 1200\nQuan 1000", "is_sample": true, "note": "Ví dụ mẫu, một sản phẩm xuất hiện hai lần" },
+        { "input": "2\nX 3 10\nY 1 50", "expected_output": "X 30\nY 50", "is_sample": true, "note": "Hai sản phẩm khác nhau" },
+        { "input": "1\nZ 4 25", "expected_output": "Z 100", "is_sample": false, "note": "Chỉ một dòng dữ liệu" },
+        { "input": "4\nB 2 5\nA 3 10\nB 1 5\nA 1 10", "expected_output": "A 40\nB 15", "is_sample": false, "note": "Dữ liệu xen kẽ, cần nhóm theo sản phẩm" }
+      ],
+      "hints": [
+        "Đọc n rồi vòng lặp đọc từng dòng bằng input().split().",
+        "Tạo DataFrame với ba cột, rồi thêm cột doanh thu bằng số lượng nhân đơn giá.",
+        "Dùng df.groupby('sanpham')['doanh_thu'].sum().sort_index() và in từng dòng."
+      ],
+      "solution": "import pandas as pd\nn = int(input())\nsp = []\nsl = []\ndg = []\nfor _ in range(n):\n    s, q, p = input().split()\n    sp.append(s)\n    sl.append(int(q))\n    dg.append(int(p))\ndf = pd.DataFrame({'sanpham': sp, 'so_luong': sl, 'don_gia': dg})\ndf['doanh_thu'] = df['so_luong'] * df['don_gia']\nres = df.groupby('sanpham')['doanh_thu'].sum().sort_index()\nfor s, v in res.items():\n    print(f'{s} {v}')",
+      "difficulty": 2
+    }
+  ]
+}

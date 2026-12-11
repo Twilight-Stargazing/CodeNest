@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Matplotlib thường được import cho phần vẽ đồ thị như thế nào?",
+      "code_snippet": null,
+      "options": ["import matplotlib.pyplot as plt", "import matplotlib as plt", "import plot as plt", "from matplotlib import chart"],
+      "correct_index": 0,
+      "explanation": "Module vẽ đồ thị là matplotlib.pyplot, quy ước đặt bí danh plt.",
+      "difficulty": 1
+    },
+    {
+      "question": "plt.plot(x, y) thường dùng để vẽ loại đồ thị nào?",
+      "code_snippet": null,
+      "options": ["Đồ thị đường", "Biểu đồ cột", "Biểu đồ tần suất", "Biểu đồ tròn"],
+      "correct_index": 0,
+      "explanation": "plot vẽ đường nối các điểm; các loại khác dùng bar, hist, pie.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để xem mối quan hệ giữa hai biến số dạng các điểm rời rạc, dùng hàm nào?",
+      "code_snippet": null,
+      "options": ["plt.scatter", "plt.plot", "plt.bar", "plt.hist"],
+      "correct_index": 0,
+      "explanation": "scatter vẽ các điểm, rất trực quan để xem tương quan giữa hai biến.",
+      "difficulty": 1
+    },
+    {
+      "question": "Biểu đồ nào phù hợp để so sánh giá trị giữa vài nhóm?",
+      "code_snippet": null,
+      "options": ["plt.bar", "plt.hist", "plt.scatter", "plt.plot"],
+      "correct_index": 0,
+      "explanation": "bar (cột) so sánh giá trị giữa các nhóm rõ ràng nhất.",
+      "difficulty": 1
+    },
+    {
+      "question": "Biểu đồ nào dùng để xem phân bố của một biến số?",
+      "code_snippet": null,
+      "options": ["plt.hist", "plt.bar", "plt.plot", "plt.pie"],
+      "correct_index": 0,
+      "explanation": "hist (tần suất) chia dữ liệu thành các khoảng và đếm số lượng mỗi khoảng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Tham số bins trong plt.hist có ý nghĩa gì?",
+      "code_snippet": null,
+      "options": ["Số khoảng chia dữ liệu", "Màu của cột", "Độ trong suốt", "Kích thước hình"],
+      "correct_index": 0,
+      "explanation": "bins quyết định chia dữ liệu thành bao nhiêu khoảng (cột).",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào đặt tiêu đề cho đồ thị?",
+      "code_snippet": null,
+      "options": ["plt.title", "plt.name", "plt.header", "plt.label"],
+      "correct_index": 0,
+      "explanation": "plt.title đặt tiêu đề; plt.xlabel và plt.ylabel đặt tên trục.",
+      "difficulty": 1
+    },
+    {
+      "question": "plt.legend() lấy nội dung chú thích từ đâu?",
+      "code_snippet": null,
+      "options": ["Từ tham số label của từng lệnh vẽ", "Từ plt.title", "Từ tên biến", "Từ plt.xlabel"],
+      "correct_index": 0,
+      "explanation": "Mỗi lệnh vẽ cần tham số label, sau đó plt.legend() mới hiện chú thích.",
+      "difficulty": 2
+    },
+    {
+      "question": "plt.subplots(1, 2) trả về gì?",
+      "code_snippet": null,
+      "options": ["Đối tượng figure và mảng các axes", "Chỉ một axes", "Danh sách dữ liệu", "Một hình ảnh"],
+      "correct_index": 0,
+      "explanation": "subplots trả về fig (cả hình) và axes (các ô đồ thị) để vẽ từng ô.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào dùng để lưu đồ thị ra file?",
+      "code_snippet": null,
+      "options": ["plt.savefig", "plt.save", "plt.write", "plt.export"],
+      "correct_index": 0,
+      "explanation": "plt.savefig lưu hình ra file; định dạng lấy theo đuôi file như .png, .pdf.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao nên gọi plt.savefig trước plt.show?",
+      "code_snippet": null,
+      "options": ["Vì sau show hình có thể bị xóa và file lưu ra trắng", "Vì savefig không chạy sau show", "Vì show xóa file cũ", "Không có khác biệt"],
+      "correct_index": 0,
+      "explanation": "Một số backend giải phóng hình sau show, nên lưu trước để chắc chắn có nội dung.",
+      "difficulty": 3
+    },
+    {
+      "question": "Tham số bbox_inches='tight' khi lưu hình có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Cắt bớt khoảng trắng thừa quanh hình", "Tăng độ phân giải", "Đổi màu nền", "Xoay hình"],
+      "correct_index": 0,
+      "explanation": "bbox_inches='tight' vừa khít nội dung, loại bỏ viền trắng không cần thiết.",
+      "difficulty": 3
+    },
+    {
+      "question": "Chuỗi định dạng 'ro--' trong plt.plot(x, y, 'ro--') nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Màu đỏ, điểm tròn, nét đứt", "Màu đỏ, nét liền", "Màu xanh, điểm tròn", "Nét đứt màu đen"],
+      "correct_index": 0,
+      "explanation": "r là đỏ, o là điểm tròn (marker), -- là nét đứt (linestyle).",
+      "difficulty": 3
+    },
+    {
+      "question": "Tham số alpha trong plt.scatter có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Điều chỉnh độ trong suốt của điểm", "Đổi kích thước hình", "Chọn số điểm", "Đặt tiêu đề"],
+      "correct_index": 0,
+      "explanation": "alpha từ 0 đến 1; giá trị nhỏ giúp thấy các điểm chồng lên nhau.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách vẽ biểu đồ cột từ DataFrame bằng pandas là gì?",
+      "code_snippet": null,
+      "options": ["df.plot(x='thang', y='doanh_thu', kind='bar')", "df.bar('thang', 'doanh_thu')", "df.chart('bar')", "df.plot.bar('thang')"],
+      "correct_index": 0,
+      "explanation": "DataFrame.plot nhận tham số kind để chọn loại đồ thị, ví dụ kind='bar'.",
+      "difficulty": 2
+    },
+    {
+      "question": "df['ban_hang'].plot(kind='hist', bins=5) vẽ gì?",
+      "code_snippet": null,
+      "options": ["Phân bố tần suất của cột ban_hang", "Đồ thị đường theo thời gian", "Biểu đồ tròn", "Biểu đồ hộp"],
+      "correct_index": 0,
+      "explanation": "kind='hist' cho biểu đồ tần suất giống plt.hist.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào vẽ biểu đồ tròn thể hiện cơ cấu?",
+      "code_snippet": null,
+      "options": ["plt.pie", "plt.bar", "plt.hist", "plt.scatter"],
+      "correct_index": 0,
+      "explanation": "plt.pie vẽ biểu đồ tròn; thường dùng autopct để hiện phần trăm.",
+      "difficulty": 3
+    },
+    {
+      "question": "plt.grid(True) làm gì?",
+      "code_snippet": null,
+      "options": ["Bật lưới nền cho đồ thị", "Vẽ thêm đường", "Đặt tiêu đề", "Đổi màu trục"],
+      "correct_index": 0,
+      "explanation": "grid(True) hiện các đường lưới giúp đọc giá trị dễ hơn.",
+      "difficulty": 2
+    },
+    {
+      "question": "plt.xlim(0, 10) làm gì?",
+      "code_snippet": null,
+      "options": ["Giới hạn trục x trong khoảng 0 đến 10", "Đặt 10 điểm trên trục x", "Xóa trục x", "Đặt nhãn trục x"],
+      "correct_index": 0,
+      "explanation": "xlim đặt giới hạn hiển thị cho trục x; ylim tương tự cho trục y.",
+      "difficulty": 2
+    },
+    {
+      "question": "plt.subplots(figsize=(10, 4)) có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Đặt kích thước hình là 10 x 4 inch", "Tạo 10 hình nhỏ", "Chia trục thành 10 phần", "Giới hạn dữ liệu"],
+      "correct_index": 0,
+      "explanation": "figsize chỉ định chiều rộng và chiều cao của hình theo inch.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chuẩn bị dữ liệu cho biểu đồ cột",
+      "description": "Dòng đầu là số nguyên n. Tiếp theo là n dòng, mỗi dòng là tên một loại sản phẩm. Đếm số lần xuất hiện của mỗi loại, rồi in ra theo thứ tự tên tăng dần, mỗi dòng dạng 'loai soluong'.",
+      "test_cases": [
+        { "input": "5\nAo\nQuan\nAo\nGiay\nAo", "expected_output": "Ao 3\nGiay 1\nQuan 1", "is_sample": true, "note": "Ví dụ mẫu ba loại" },
+        { "input": "3\nx\nx\nx", "expected_output": "x 3", "is_sample": true, "note": "Chỉ một loại" },
+        { "input": "4\nb\na\nb\na", "expected_output": "a 2\nb 2", "is_sample": false, "note": "Hai loại bằng số lượng" },
+        { "input": "6\nGiay\nAo\nGiay\nQuan\nAo\nGiay", "expected_output": "Ao 2\nGiay 3\nQuan 1", "is_sample": false, "note": "Tần suất khác nhau" }
+      ],
+      "hints": [
+        "Đọc n bằng int(input()), sau đó đọc n dòng sản phẩm vào list.",
+        "Dùng pandas: pd.Series(ds).value_counts().",
+        "Gọi sort_index() để sắp theo tên tăng dần rồi in từng dòng."
+      ],
+      "solution": "import pandas as pd\nn = int(input())\nds = []\nfor _ in range(n):\n    ds.append(input().strip())\ncounts = pd.Series(ds).value_counts().sort_index()\nfor loai, so in counts.items():\n    print(f'{loai} {so}')",
+      "difficulty": 2
+    }
+  ]
+}

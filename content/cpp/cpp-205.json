@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "SQLite là gì?",
+      "code_snippet": null,
+      "options": ["Cơ sở dữ liệu quan hệ nhúng, lưu trong một file", "Hệ quản trị CSDL client-server", "Thư viện xử lý JSON", "Web framework"],
+      "correct_index": 0,
+      "explanation": "SQLite là CSDL quan hệ nhúng, dữ liệu nằm gọn trong một file, không cần tiến trình server riêng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào dùng để mở kết nối tới SQLite?",
+      "code_snippet": null,
+      "options": ["sqlite3_open", "sqlite3_connect", "sqlite3_init", "sqlite3_new"],
+      "correct_index": 0,
+      "explanation": "sqlite3_open nhận đường dẫn file và trả về con trỏ sqlite3*.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào đóng kết nối SQLite?",
+      "code_snippet": null,
+      "options": ["sqlite3_close", "sqlite3_end", "sqlite3_free", "sqlite3_stop"],
+      "correct_index": 0,
+      "explanation": "sqlite3_close giải phóng kết nối khi dùng xong.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nếu file cơ sở dữ liệu chưa tồn tại, sqlite3_open làm gì?",
+      "code_snippet": null,
+      "options": ["Tạo file mới", "Báo lỗi", "Không làm gì", "Xóa file cũ"],
+      "correct_index": 0,
+      "explanation": "SQLite tự tạo file nếu chưa có.",
+      "difficulty": 3
+    },
+    {
+      "question": "Hàm nào chạy câu lệnh SQL đơn giản mà không cần đọc kết quả?",
+      "code_snippet": null,
+      "options": ["sqlite3_exec", "sqlite3_run", "sqlite3_query", "sqlite3_do"],
+      "correct_index": 0,
+      "explanation": "sqlite3_exec phù hợp cho DDL và các lệnh không cần đọc từng dòng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào biên dịch câu lệnh thành prepared statement?",
+      "code_snippet": null,
+      "options": ["sqlite3_prepare_v2", "sqlite3_compile", "sqlite3_parse", "sqlite3_build"],
+      "correct_index": 0,
+      "explanation": "sqlite3_prepare_v2 tạo đối tượng sqlite3_stmt từ chuỗi SQL.",
+      "difficulty": 3
+    },
+    {
+      "question": "Gán giá trị chuỗi cho dấu ? thứ nhất trong prepared statement viết thế nào?",
+      "code_snippet": null,
+      "options": ["sqlite3_bind_text(stmt, 1, s, -1, SQLITE_TRANSIENT)", "sqlite3_set(stmt, 1, s)", "sqlite3_value(1, s)", "sqlite3_put(stmt, \"?\", s)"],
+      "correct_index": 0,
+      "explanation": "sqlite3_bind_* gán giá trị cho tham số theo vị trí (bắt đầu từ 1).",
+      "difficulty": 3
+    },
+    {
+      "question": "sqlite3_step trả về giá trị nào khi còn một dòng dữ liệu để đọc?",
+      "code_snippet": null,
+      "options": ["SQLITE_ROW", "SQLITE_OK", "SQLITE_DONE", "SQLITE_BUSY"],
+      "correct_index": 0,
+      "explanation": "SQLITE_ROW báo có một dòng kết quả; SQLITE_DONE báo đã hết dữ liệu.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đọc một cột kiểu số nguyên bằng hàm nào?",
+      "code_snippet": null,
+      "options": ["sqlite3_column_int", "sqlite3_get_int", "sqlite3_int", "sqlite3_read_int"],
+      "correct_index": 0,
+      "explanation": "sqlite3_column_int(stmt, i) đọc cột thứ i của dòng hiện tại dưới dạng int.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào giải phóng một prepared statement?",
+      "code_snippet": null,
+      "options": ["sqlite3_finalize", "sqlite3_close", "sqlite3_free", "sqlite3_delete"],
+      "correct_index": 0,
+      "explanation": "sqlite3_finalize giải phóng sqlite3_stmt sau khi dùng xong.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao không nên ghép chuỗi dữ liệu người dùng trực tiếp vào câu SQL?",
+      "code_snippet": null,
+      "options": ["Vì có thể bị SQL injection", "Vì chương trình chạy chậm", "Vì sai cú pháp C++", "Vì tốn RAM"],
+      "correct_index": 0,
+      "explanation": "Ghép chuỗi cho phép kẻ tấn công chèn SQL độc hại vào câu lệnh.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nếu ô nhập liệu chứa `' OR '1'='1` và bị ghép thẳng vào câu SELECT, hậu quả là gì?",
+      "code_snippet": null,
+      "options": ["Trả về toàn bộ bảng", "Báo lỗi cú pháp", "Không ảnh hưởng", "Xóa toàn bộ bảng"],
+      "correct_index": 0,
+      "explanation": "Điều kiện luôn đúng khiến truy vấn trả về mọi dòng — điển hình của SQL injection.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách đúng để chống SQL injection là gì?",
+      "code_snippet": null,
+      "options": ["Dùng prepared statement và bind tham số", "Ghép chuỗi thật cẩn thận", "Thêm dấu nháy đơn bao quanh", "Giới hạn độ dài nhập liệu"],
+      "correct_index": 0,
+      "explanation": "Tham số hóa khiến dữ liệu người dùng không bao giờ bị hiểu là SQL.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trên Linux, biên dịch chương trình dùng SQLite cần thêm cờ nào?",
+      "code_snippet": null,
+      "options": ["-lsqlite3", "-lsql", "-ldb", "-lsqlite"],
+      "correct_index": 0,
+      "explanation": "Cần liên kết thư viện sqlite3: -lsqlite3.",
+      "difficulty": 3
+    },
+    {
+      "question": "Câu DDL nào tạo bảng users mà không báo lỗi nếu bảng đã tồn tại?",
+      "code_snippet": null,
+      "options": ["CREATE TABLE IF NOT EXISTS users (...)", "CREATE TABLE users (...)", "NEW TABLE users (...)", "MAKE TABLE users (...)"],
+      "correct_index": 0,
+      "explanation": "IF NOT EXISTS khiến lệnh bỏ qua nếu bảng đã có.",
+      "difficulty": 2
+    },
+    {
+      "question": "SQLite lưu trữ dữ liệu ở đâu?",
+      "code_snippet": null,
+      "options": ["Trong một file duy nhất", "Trong RAM của một server CSDL riêng", "Trên cloud mặc định", "Trong registry hệ thống"],
+      "correct_index": 0,
+      "explanation": "Toàn bộ cơ sở dữ liệu SQLite là một file trên đĩa.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hạn chế chính của SQLite khi web có tải ghi cao là gì?",
+      "code_snippet": null,
+      "options": ["Chỉ cho một tiến trình ghi tại một thời điểm", "Không hỗ trợ SELECT", "Không lưu được chuỗi", "Bắt buộc phải cài server riêng"],
+      "correct_index": 0,
+      "explanation": "Ghi trong SQLite bị tuần tự hóa, nên tải ghi rất cao cần hệ CSDL khác.",
+      "difficulty": 3
+    },
+    {
+      "question": "sqlite3_bind_text(..., SQLITE_TRANSIENT) nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["SQLite tự sao chép chuỗi trước khi hết hạn", "Không sao chép chuỗi", "Xóa chuỗi sau khi bind", "Nén chuỗi trước khi lưu"],
+      "correct_index": 0,
+      "explanation": "SQLITE_TRANSIENT báo SQLite tự tạo bản sao của chuỗi, an toàn khi biến gốc thay đổi sau đó.",
+      "difficulty": 3
+    },
+    {
+      "question": "Bọc nhiều thao tác trong một transaction để làm gì?",
+      "code_snippet": null,
+      "options": ["Nhanh hơn và đảm bảo toàn vẹn dữ liệu", "Chỉ để code đẹp hơn", "Giảm dung lượng RAM", "Tự động sao lưu"],
+      "correct_index": 0,
+      "explanation": "Transaction gộp nhiều thao tác thành một đơn vị, giảm chi phí ghi và đảm bảo all-or-nothing.",
+      "difficulty": 3
+    },
+    {
+      "question": "Giá trị trả về SQLITE_OK của một hàm SQLite biểu thị điều gì?",
+      "code_snippet": null,
+      "options": ["Thao tác thành công", "Có lỗi xảy ra", "Hết bộ nhớ", "Không có dữ liệu"],
+      "correct_index": 0,
+      "explanation": "SQLITE_OK (0) nghĩa là hàm thực hiện thành công.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Truy vấn có tham số trên bảng trong bộ nhớ",
+      "description": "Mô phỏng truy vấn SQLite có tham số. Dòng đầu là số nguyên n (số dòng dữ liệu). Tiếp theo là n dòng, mỗi dòng gồm `id name`. Sau đó là một dòng chứa id cần truy vấn. In ra `name` tương ứng với id đó, hoặc `NULL` nếu không có id nào khớp (bao gồm cả khi bảng rỗng).",
+      "test_cases": [
+        { "input": "3\n1 An\n2 Binh\n3 Chi\n2", "expected_output": "Binh", "is_sample": true, "note": "Tìm thấy ở giữa bảng" },
+        { "input": "1\n7 Nam\n7", "expected_output": "Nam", "is_sample": true, "note": "Bảng một dòng" },
+        { "input": "2\n1 A\n2 B\n9", "expected_output": "NULL", "is_sample": false, "note": "Không khớp id nào" },
+        { "input": "0\n5", "expected_output": "NULL", "is_sample": false, "note": "Bảng rỗng" }
+      ],
+      "hints": [
+        "Dùng std::map<int, std::string> để lưu id -> name.",
+        "Sau khi đọc n dòng, đọc thêm id cần truy vấn.",
+        "Nếu map.find(q) == map.end() thì in NULL, ngược lại in it->second."
+      ],
+      "solution": "#include <iostream>\n#include <map>\n#include <string>\nusing namespace std;\n\nint main() {\n    int n;\n    if (!(cin >> n)) return 0;\n    map<int, string> table;\n    for (int i = 0; i < n; ++i) {\n        int id; string name;\n        cin >> id >> name;\n        table[id] = name;\n    }\n    int q;\n    if (cin >> q) {\n        auto it = table.find(q);\n        if (it != table.end()) cout << it->second;\n        else cout << \"NULL\";\n    }\n    return 0;\n}",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Từ khóa nào dùng để định nghĩa hàm trong Python?",
+      "code_snippet": null,
+      "options": ["function", "func", "def", "lambda"],
+      "correct_index": 2,
+      "explanation": "Hàm được định nghĩa bằng từ khóa def.",
+      "difficulty": 1
+    },
+    {
+      "question": "Giá trị trả về của một hàm không có lệnh return là gì?",
+      "code_snippet": null,
+      "options": ["0", "None", "Chuỗi rỗng", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Hàm không return sẽ trả về None.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def add(a, b):\n    return a + b\nprint(add(2, 3))",
+      "options": ["23", "5", "a + b", "None"],
+      "correct_index": 1,
+      "explanation": "add(2, 3) trả về 2 + 3 = 5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def f(x):\n    if x > 0:\n        return \"duong\"\n    return \"khong duong\"\nprint(f(-5))",
+      "options": ["duong", "khong duong", "None", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "x = -5 không lớn hơn 0 nên trả về 'khong duong'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def power(base, exp=2):\n    return base ** exp\nprint(power(3))",
+      "options": ["6", "9", "3", "Lỗi thiếu tham số"],
+      "correct_index": 1,
+      "explanation": "exp mặc định là 2 nên 3 ** 2 = 9.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def total(*args):\n    return sum(args)\nprint(total(1, 2, 3, 4))",
+      "options": ["10", "(1, 2, 3, 4)", "4", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "*args gom các tham số thành tuple, sum = 10.",
+      "difficulty": 2
+    },
+    {
+      "question": "Ký hiệu **kwargs trong định nghĩa hàm nhận được gì?",
+      "code_snippet": null,
+      "options": ["Một tuple", "Một list", "Một dict", "Một set"],
+      "correct_index": 2,
+      "explanation": "**kwargs gom các tham số có tên thành dict.",
+      "difficulty": 2
+    },
+    {
+      "question": "Biến được gán bên trong hàm nhưng không khai báo global có phạm vi thế nào?",
+      "code_snippet": null,
+      "options": ["Toàn cục", "Cục bộ, chỉ tồn tại trong hàm", "Không tồn tại", "Là hằng số"],
+      "correct_index": 1,
+      "explanation": "Mặc định biến gán trong hàm là cục bộ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def f():\n    return\n    print(\"hello\")\nprint(f())",
+      "options": ["hello", "None", "Lỗi", "f"],
+      "correct_index": 1,
+      "explanation": "return dừng hàm ngay, print không chạy; hàm trả về None.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao nên dùng hàm thay vì lặp lại code?",
+      "code_snippet": null,
+      "options": ["Chương trình chạy chậm hơn", "Tái sử dụng, dễ đọc, dễ sửa một chỗ", "Bắt buộc trong Python", "Giảm số dòng lệnh bằng mọi giá"],
+      "correct_index": 1,
+      "explanation": "Hàm giúp tái sử dụng, dễ bảo trì, sửa lỗi một nơi.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def f(a, b):\n    return a, b\nx, y = f(1, 2)\nprint(x + y)",
+      "options": ["12", "3", "(1, 2)", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Hàm trả về tuple (1, 2), giải nén được x=1, y=2, tổng = 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tham số mặc định trong định nghĩa hàm phải đặt ở đâu?",
+      "code_snippet": null,
+      "options": ["Trước tham số thường", "Sau tham số không có mặc định", "Bất kỳ vị trí nào", "Chỉ được có một tham số mặc định"],
+      "correct_index": 1,
+      "explanation": "Tham số có mặc định phải nằm sau các tham số không mặc định.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 10\ndef f():\n    x = 20\n    return x\nprint(f(), x)",
+      "options": ["20 10", "20 20", "10 10", "10 20"],
+      "correct_index": 0,
+      "explanation": "x = 20 bên trong f là biến cục bộ, không ảnh hưởng biến toàn cục x = 10.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách viết hàm lambda nhân đôi giá trị là gì?",
+      "code_snippet": null,
+      "options": ["lambda x: x * 2", "def lambda(x): return x * 2", "lambda x => x * 2", "lambda(x) { x * 2 }"],
+      "correct_index": 0,
+      "explanation": "Cú pháp lambda: lambda tham_số: biểu_thức.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def greet(name, greeting=\"Xin chao\"):\n    return f\"{greeting} {name}\"\nprint(greet(\"An\", greeting=\"Hello\"))",
+      "options": ["Xin chao An", "Hello An", "Hello", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Tham số có tên ghi đè giá trị mặc định, kết quả 'Hello An'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Docstring của hàm là gì?",
+      "code_snippet": null,
+      "options": ["Dòng đầu trong hàm bắt đầu bằng #", "Chuỗi đầu tiên trong thân hàm mô tả công dụng", "Tên hàm viết hoa", "Chú thích cuối hàm"],
+      "correct_index": 1,
+      "explanation": "Docstring là chuỗi đầu tiên trong thân hàm, dùng để tài liệu hoá.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def apply(fn, v):\n    return fn(v)\nprint(apply(lambda x: x + 1, 4))",
+      "options": ["5", "4", "x + 1", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "Truyền lambda làm tham số: fn(4) = 4 + 1 = 5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm sau trả về gì với f(4, 6)?",
+      "code_snippet": "def f(a, b):\n    if a > b:\n        return a\n    else:\n        return b",
+      "options": ["4", "6", "10", "None"],
+      "correct_index": 1,
+      "explanation": "a = 4 không lớn hơn b = 6, trả về b = 6.",
+      "difficulty": 1
+    },
+    {
+      "question": "Muốn sửa một biến toàn cục từ bên trong hàm, phải làm gì?",
+      "code_snippet": null,
+      "options": ["Không thể sửa", "Khai báo global tên_biến trong hàm", "Dùng return rồi bỏ qua", "Đặt tên biến viết hoa"],
+      "correct_index": 1,
+      "explanation": "Khai báo global cho phép hàm gán lại biến toàn cục.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "def f(n):\n    if n <= 1:\n        return 1\n    return n * f(n - 1)\nprint(f(4))",
+      "options": ["4", "10", "24", "16"],
+      "correct_index": 2,
+      "explanation": "Đệ quy tính 4! = 4 × 3 × 2 × 1 = 24.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Hàm kiểm tra số nguyên tố",
+      "description": "Viết chương trình đọc số nguyên dương $N$, in ra `YES` nếu $N$ là số nguyên tố, ngược lại in `NO`. Yêu cầu viết một hàm `is_prime(n)` rồi gọi hàm để kiểm tra.",
+      "test_cases": [
+        { "input": "7", "expected_output": "YES", "is_sample": true, "note": "7 là số nguyên tố" },
+        { "input": "10", "expected_output": "NO", "is_sample": true, "note": "10 không nguyên tố" },
+        { "input": "1", "expected_output": "NO", "is_sample": false, "note": "Trường hợp biên: 1 không nguyên tố" },
+        { "input": "2", "expected_output": "YES", "is_sample": false, "note": "Trường hợp biên: 2 là số nguyên tố nhỏ nhất" }
+      ],
+      "hints": [
+        "Hàm is_prime(n) trả về False nếu n < 2.",
+        "Chỉ cần kiểm tra ước từ 2 đến căn bậc hai của n.",
+        "Dùng int(n ** 0.5) + 1 làm giới hạn vòng lặp."
+      ],
+      "solution": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nn = int(input())\nprint(\"YES\" if is_prime(n) else \"NO\")",
+      "difficulty": 2
+    }
+  ]
+}

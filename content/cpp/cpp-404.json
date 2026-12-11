@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Công thức tính trung bình cộng (mean) của một dãy là gì?",
+      "code_snippet": null,
+      "options": ["Tổng chia cho số phần tử", "Phần tử giữa sau khi sắp xếp", "Giá trị xuất hiện nhiều nhất", "Giá trị lớn nhất"],
+      "correct_index": 0,
+      "explanation": "mean = tổng các giá trị / số lượng phần tử.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trước khi tính trung vị (median) cần làm gì với dãy?",
+      "code_snippet": null,
+      "options": ["Sắp xếp dãy", "Đảo ngược dãy", "Nhân đôi mỗi phần tử", "Bỏ giá trị lớn nhất"],
+      "correct_index": 0,
+      "explanation": "Trung vị là phần tử ở giữa nên phải sắp xếp trước.",
+      "difficulty": 1
+    },
+    {
+      "question": "Với dãy có số phần tử n chẵn, trung vị được tính thế nào?",
+      "code_snippet": null,
+      "options": ["Lấy phần tử đầu", "Lấy phần tử cuối", "Trung bình cộng hai phần tử ở giữa", "Lấy phần tử lớn nhất"],
+      "correct_index": 2,
+      "explanation": "n chẵn không có phần tử giữa nên lấy trung bình hai giá trị giữa.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trung vị của dãy {1, 2, 3, 4} là bao nhiêu?",
+      "code_snippet": null,
+      "options": ["2", "3", "2.5", "2.0"],
+      "correct_index": 2,
+      "explanation": "Hai phần tử giữa là 2 và 3, trung bình cộng là 2.5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phương sai (variance) đo điều gì?",
+      "code_snippet": null,
+      "options": ["Giá trị lớn nhất", "Mức phân tán của dữ liệu quanh trung bình", "Trung bình cộng", "Số phần tử"],
+      "correct_index": 1,
+      "explanation": "Phương sai đo độ phân tán của các giá trị so với trung bình.",
+      "difficulty": 2
+    },
+    {
+      "question": "Công thức phương sai tổng thể là gì?",
+      "code_snippet": null,
+      "options": ["Tổng (x - mean) chia n", "Tổng (x - mean)^2 chia n", "Tổng (x - mean)^2 chia (n-1)", "Tổng x chia n"],
+      "correct_index": 1,
+      "explanation": "Phương sai tổng thể là trung bình của bình phương độ lệch: tổng (x-mean)^2 / n.",
+      "difficulty": 3
+    },
+    {
+      "question": "Sự khác nhau chính giữa map và unordered_map là gì?",
+      "code_snippet": null,
+      "options": ["map lưu theo thứ tự khóa, unordered_map thì không", "map chỉ chứa số", "unordered_map không cho truy cập bằng []", "Cả hai giống hệt nhau"],
+      "correct_index": 0,
+      "explanation": "map sắp xếp khóa tăng dần (cây); unordered_map dùng bảng băm, không đảm bảo thứ tự.",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn đếm tần suất xuất hiện của các giá trị nên dùng cấu trúc nào?",
+      "code_snippet": null,
+      "options": ["vector", "map hoặc unordered_map", "string", "array cố định"],
+      "correct_index": 1,
+      "explanation": "map/unordered_map ánh xạ giá trị sang số lần xuất hiện, rất tiện để đếm tần suất.",
+      "difficulty": 2
+    },
+    {
+      "question": "Sau đoạn mã đếm tần suất cho dãy {1, 1, 2}, giá trị dem[1] bằng bao nhiêu?",
+      "code_snippet": "map<int,int> dem;\nfor (int x : {1, 1, 2}) dem[x]++;",
+      "options": ["1", "2", "3", "0"],
+      "correct_index": 1,
+      "explanation": "Giá trị 1 xuất hiện hai lần nên dem[1] = 2.",
+      "difficulty": 1
+    },
+    {
+      "question": "Giá trị xuất hiện nhiều nhất trong dãy gọi là gì?",
+      "code_snippet": null,
+      "options": ["median", "mode", "mean", "variance"],
+      "correct_index": 1,
+      "explanation": "mode là giá trị có tần suất xuất hiện cao nhất.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trung vị của dãy {5, 1, 3} sau khi sắp xếp là bao nhiêu?",
+      "code_snippet": null,
+      "options": ["1", "3", "5", "9"],
+      "correct_index": 1,
+      "explanation": "Sau khi sắp xếp thành {1, 3, 5}, phần tử giữa là 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong vòng lặp for(auto &p : m) trên một map, p.first và p.second là gì?",
+      "code_snippet": null,
+      "options": ["Chỉ số và giá trị", "Khóa và giá trị", "Giá trị và khóa", "Hai giá trị như nhau"],
+      "correct_index": 1,
+      "explanation": "Mỗi phần tử map là pair, p.first là khóa, p.second là giá trị.",
+      "difficulty": 3
+    },
+    {
+      "question": "Phương sai mẫu (sample variance) chia cho bao nhiêu?",
+      "code_snippet": null,
+      "options": ["n", "n - 1", "n + 1", "2n"],
+      "correct_index": 1,
+      "explanation": "Phương sai mẫu chia cho n-1 (hiệu chỉnh Bessel) để ước lượng khách quan hơn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Khi tính tổng các số double bằng accumulate, nên truyền giá trị khởi tạo nào?",
+      "code_snippet": null,
+      "options": ["0", "0.0", "1", "\"\""],
+      "correct_index": 1,
+      "explanation": "Khởi tạo 0.0 giữ kết quả là double, tránh mất phần thập phân.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trung bình cộng của dãy {2, 4, 6} là bao nhiêu?",
+      "code_snippet": null,
+      "options": ["2", "4", "6", "12"],
+      "correct_index": 1,
+      "explanation": "Tổng là 12, chia 3 được 4.",
+      "difficulty": 1
+    },
+    {
+      "question": "Truy cập map bằng [] với một khóa chưa tồn tại sẽ làm gì?",
+      "code_snippet": null,
+      "options": ["Ném lỗi", "Tạo mới khóa với giá trị 0", "Trả về -1", "Xóa cả map"],
+      "correct_index": 1,
+      "explanation": "toán tử [] của map tự tạo khóa mới với giá trị mặc định (0) nếu chưa có.",
+      "difficulty": 3
+    },
+    {
+      "question": "Độ lệch chuẩn có quan hệ thế nào với phương sai?",
+      "code_snippet": null,
+      "options": ["Bằng phương sai", "Là căn bậc hai của phương sai", "Là bình phương của phương sai", "Là phương sai chia n"],
+      "correct_index": 1,
+      "explanation": "Độ lệch chuẩn = sqrt(phương sai).",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn đếm số giá trị KHÁC NHAU trong dãy, cách nào tiện nhất?",
+      "code_snippet": null,
+      "options": ["Dùng set hoặc kích thước của map tần suất", "Đếm bằng mắt", "Dùng max_element", "Dùng accumulate"],
+      "correct_index": 0,
+      "explanation": "set lưu giá trị duy nhất; hoặc map tần suất có số khóa bằng số giá trị khác nhau.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đối với map tần suất, m.size() cho biết điều gì?",
+      "code_snippet": null,
+      "options": ["Tần suất lớn nhất", "Số lượng khóa khác nhau", "Tổng các giá trị", "Giá trị nhỏ nhất"],
+      "correct_index": 1,
+      "explanation": "Mỗi khóa là một giá trị khác nhau nên size() là số giá trị phân biệt.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi nào trung vị phản ánh dữ liệu tốt hơn trung bình cộng?",
+      "code_snippet": null,
+      "options": ["Khi dữ liệu có giá trị ngoại lai (outlier)", "Khi mọi giá trị bằng nhau", "Khi dãy rất ngắn", "Trung vị luôn kém hơn"],
+      "correct_index": 0,
+      "explanation": "Outlier kéo lệch trung bình nhưng ít ảnh hưởng tới trung vị, nên trung vị ổn định hơn.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Trung bình và trung vị của dãy số",
+      "description": "Dòng đầu là số nguyên n (1 <= n <= 100000). Dòng tiếp theo chứa n số nguyên. In ra trung bình cộng và trung vị của dãy, mỗi giá trị với đúng 1 chữ số thập phân, cách nhau bởi một dấu cách.",
+      "test_cases": [
+        { "input": "3\n1 2 3", "expected_output": "2.0 2.0", "is_sample": true, "note": "n lẻ" },
+        { "input": "4\n1 2 3 4", "expected_output": "2.5 2.5", "is_sample": true, "note": "n chẵn" },
+        { "input": "1\n5", "expected_output": "5.0 5.0", "is_sample": false, "note": "Một phần tử" },
+        { "input": "5\n10 20 30 40 50", "expected_output": "30.0 30.0", "is_sample": false, "note": "Dãy đều" }
+      ],
+      "hints": [
+        "Trung bình = accumulate với 0.0 rồi chia cho n.",
+        "Sắp xếp dãy bằng sort trước khi tìm trung vị.",
+        "In 1 chữ số thập phân bằng cout << fixed << setprecision(1)."
+      ],
+      "solution": "#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <numeric>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    int n;\n    if (!(cin >> n)) return 0;\n    vector<double> v(n);\n    for (double &x : v) cin >> x;\n\n    double mean = accumulate(v.begin(), v.end(), 0.0) / n;\n\n    sort(v.begin(), v.end());\n    double median;\n    if (n % 2 == 1) median = v[n / 2];\n    else median = (v[n / 2 - 1] + v[n / 2]) / 2.0;\n\n    cout << fixed << setprecision(1) << mean << \" \" << median << endl;\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

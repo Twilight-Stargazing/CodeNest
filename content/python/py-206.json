@@ -1,0 +1,182 @@
+{
+  "quizzes": [
+    {
+      "question": "FastAPI tự động sinh giao diện tài liệu tương tác tại đường dẫn nào mặc định?",
+      "code_snippet": null,
+      "options": ["/api", "/docs", "/help", "/swagger"],
+      "correct_index": 1,
+      "explanation": "/docs hiển thị Swagger UI; /redoc và /openapi.json cũng được sinh tự động.",
+      "difficulty": 1
+    },
+    {
+      "question": "Lớp nào của Pydantic được dùng để định nghĩa mô hình dữ liệu đầu vào?",
+      "code_snippet": null,
+      "options": ["BaseModel", "DataClass", "Schema", "ModelBase"],
+      "correct_index": 0,
+      "explanation": "Các model kế thừa pydantic.BaseModel để định nghĩa và kiểm tra dữ liệu.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong FastAPI, decorator nào đăng ký endpoint nhận POST?",
+      "code_snippet": null,
+      "options": ["@app.route(\"/x\", methods=[\"POST\"])", "@app.post(\"/x\")", "@app.submit(\"/x\")", "@app.create(\"/x\")"],
+      "correct_index": 1,
+      "explanation": "FastAPI tách decorator theo phương thức: @app.get, @app.post, @app.put, @app.delete.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi client gửi JSON thiếu một trường bắt buộc của model Pydantic, FastAPI trả mã nào?",
+      "code_snippet": null,
+      "options": ["400", "401", "422", "500"],
+      "correct_index": 2,
+      "explanation": "Lỗi kiểm tra dữ liệu trả về 422 Unprocessable Entity kèm chi tiết.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tham số nào của hàm view FastAPI tự động trở thành query parameter?",
+      "code_snippet": null,
+      "options": ["Tham số có kiểu BaseModel", "Tham số không nằm trong đường dẫn và không phải kiểu model", "Tham số tên bắt đầu bằng q_", "Tham số trong dấu {} trên route"],
+      "correct_index": 1,
+      "explanation": "Tham số hàm không phải path variable (không có trong {}) và không phải model sẽ thành query string.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách nào trả về lỗi 404 kèm thông báo JSON trong FastAPI?",
+      "code_snippet": null,
+      "options": ["return {\"error\": 404}", "raise HTTPException(status_code=404, detail=\"...\")", "raise NotFoundError()", "return None, 404"],
+      "correct_index": 1,
+      "explanation": "HTTPException trả response lỗi chuẩn dạng {json} với trường detail.",
+      "difficulty": 2
+    },
+    {
+      "question": "Mã trạng thái HTTP 201 thường biểu thị điều gì?",
+      "code_snippet": null,
+      "options": ["Xoá thành công", "Tạo mới thành công", "Lỗi server", "Chuyển hướng"],
+      "correct_index": 1,
+      "explanation": "201 Created báo tài nguyên mới đã được tạo thành công.",
+      "difficulty": 1
+    },
+    {
+      "question": "Mã 204 No Content có đặc điểm gì?",
+      "code_snippet": null,
+      "options": ["Thành công nhưng không trả body", "Lỗi phía client", "Chuyển hướng tạm thời", "Yêu cầu xác thực"],
+      "correct_index": 0,
+      "explanation": "204 báo thành công nhưng response không có body; hay dùng cho DELETE.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong đoạn code sau, giá trị nào được trả về khi truy cập /items?limit=2?",
+      "code_snippet": "@app.get(\"/items\")\ndef list_items(limit: int = 10):\n    return list(range(limit))",
+      "options": ["[0, 1]", "[0, 1, 2]", "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "limit được truyền qua query string thành 2, nên trả [0, 1].",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách nào để khai báo path parameter item_id là số nguyên trên route /items/{item_id}?",
+      "code_snippet": null,
+      "options": ["def get_item(item_id)", "def get_item(item_id: int)", "def get_item(int item_id)", "def get_item(item_id=<int>)"],
+      "correct_index": 1,
+      "explanation": "Khai báo kiểu int trong chữ ký hàm cho path parameter; FastAPI tự ép và kiểm tra.",
+      "difficulty": 2
+    },
+    {
+      "question": "Điểm khác biệt chính giữa FastAPI và Flask về tài liệu API là gì?",
+      "code_snippet": null,
+      "options": ["Flask tự sinh, FastAPI phải viết", "FastAPI tự sinh tài liệu, Flask phải viết thêm", "Cả hai đều không sinh tài liệu", "Cả hai đều cần plugin bên thứ ba"],
+      "correct_index": 1,
+      "explanation": "FastAPI sinh tài liệu /docs tự động từ type hints; Flask cần thư viện phụ hoặc viết tay.",
+      "difficulty": 2
+    },
+    {
+      "question": "FastAPI chạy trên loại giao diện server nào?",
+      "code_snippet": null,
+      "options": ["WSGI", "ASGI (ví dụ uvicorn)", "CGI", "FTP"],
+      "correct_index": 1,
+      "explanation": "FastAPI là ứng dụng ASGI, chạy bằng uvicorn, hỗ trợ bất đồng bộ tốt.",
+      "difficulty": 3
+    },
+    {
+      "question": "Việc trả về một dict từ hàm view FastAPI cho kết quả gì?",
+      "code_snippet": null,
+      "options": ["Lỗi vì phải trả chuỗi", "Tự động chuyển thành JSON", "Tự động thành HTML", "Không có gì trả về"],
+      "correct_index": 1,
+      "explanation": "FastAPI tự serialize dict (và model Pydantic) thành JSON.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong model Pydantic, dòng 'quantity: int = 1' nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Trường bắt buộc", "Trường tuỳ chọn có giá trị mặc định 1", "Trường bị bỏ qua", "Trường khoá chính"],
+      "correct_index": 1,
+      "explanation": "Gán giá trị mặc định khiến trường trở nên tuỳ chọn, dùng giá trị mặc định nếu thiếu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào đặt mã trạng thái mặc định 201 cho endpoint tạo mới?",
+      "code_snippet": null,
+      "options": ["@app.post(\"/items\", status_code=201)", "@app.post(\"/items\", code=201)", "@app.post(201, \"/items\")", "@app.status(201).post(\"/items\")"],
+      "correct_index": 0,
+      "explanation": "status_code là tham số của decorator endpoint, ví dụ @app.post('/items', status_code=201).",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao FastAPI có thể kiểm tra dữ liệu đầu vào mà không cần code thủ công?",
+      "code_snippet": null,
+      "options": ["Vì nó dò file cấu hình", "Vì nó dựa vào type hints và model Pydantic", "Vì nó đọc database", "Vì nó dùng regex có sẵn"],
+      "correct_index": 1,
+      "explanation": "FastAPI phân tích chú thích kiểu và model Pydantic để tự động kiểm tra, chuyển đổi dữ liệu.",
+      "difficulty": 3
+    },
+    {
+      "question": "Endpoint GET /items/{item_id} nhận path parameter item_id kiểu int; khi truy cập /items/abc FastAPI làm gì?",
+      "code_snippet": null,
+      "options": ["Trả về 404 vì không có item 'abc'", "Trả 422 vì 'abc' không phải số nguyên", "Tự đổi 'abc' thành 0", "Lỗi 500"],
+      "correct_index": 1,
+      "explanation": "Path parameter khai báo int nhưng nhận 'abc' gây lỗi kiểm tra kiểu → 422.",
+      "difficulty": 3
+    },
+    {
+      "question": "Tên giao diện tài liệu thay thế của FastAPI (bên cạnh /docs) là gì?",
+      "code_snippet": null,
+      "options": ["/redoc", "/api-doc", "/manual", "/help"],
+      "correct_index": 0,
+      "explanation": "/redoc là giao diện ReDoc; /openapi.json là đặc tả máy đọc.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi client gửi trường dữ liệu thừa không có trong model Pydantic, FastAPI xử lý thế nào?",
+      "code_snippet": null,
+      "options": ["Báo lỗi 400", "Bỏ qua trường thừa", "Lưu tất cả vào database", "Chuyển thành attribute ngẫu nhiên"],
+      "correct_index": 1,
+      "explanation": "Mặc định Pydantic bỏ qua các trường không được khai báo trong model.",
+      "difficulty": 3
+    },
+    {
+      "question": "So với Flask, ưu điểm mạnh nhất của FastAPI cho REST API là gì?",
+      "code_snippet": null,
+      "options": ["Chạy được trên Python 2", "Kiểm tra kiểu tự động và tài liệu /docs sẵn có", "Không cần viết hàm view", "Không cần server"],
+      "correct_index": 1,
+      "explanation": "FastAPI nổi bật với kiểm tra/convert dữ liệu tự động từ type hints và tài liệu tương tác tự sinh.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Kiểm tra dữ liệu theo model",
+      "description": "Đọc một dòng là JSON mô tả một item. Kiểm tra dữ liệu theo quy tắc của model Item(name: str, price: float, quantity: int = 1) (mô phỏng kiểm tra của Pydantic): nếu 'name' là chuỗi và 'price' là số thì in 'OK:<name>:<price>:<quantity>' (quantity lấy từ JSON, mặc định 1, price in dạng số thực); ngược lại (thiếu trường, sai kiểu, JSON sai) in 'INVALID'.",
+      "test_cases": [
+        { "input": "{\"name\": \"Bút\", \"price\": 2.5}", "expected_output": "OK:Bút:2.5:1", "is_sample": true, "note": "Hợp lệ, dùng quantity mặc định" },
+        { "input": "{\"name\": \"Vở\", \"price\": 10, \"quantity\": 3}", "expected_output": "OK:Vở:10.0:3", "is_sample": true, "note": "price int được in dạng float" },
+        { "input": "{\"name\": \"Tẩy\"}", "expected_output": "INVALID", "is_sample": false, "note": "Thiếu trường bắt buộc price" }
+      ],
+      "hints": [
+        "Dùng json.loads(line) để phân tích input, bắt json.JSONDecodeError khi JSON sai.",
+        "Kiểm tra isinstance(name, str) và isinstance(price, (int, float)) (loại trừ bool).",
+        "Dùng f'OK:{name}:{float(price)}:{quantity}' với quantity = data.get('quantity', 1)."
+      ],
+      "solution": "import json\n\ntry:\n    data = json.loads(input())\n    name = data.get('name')\n    price = data.get('price')\n    if not isinstance(name, str):\n        raise ValueError\n    if isinstance(price, bool) or not isinstance(price, (int, float)):\n        raise ValueError\n    quantity = data.get('quantity', 1)\n    print(f'OK:{name}:{float(price)}:{quantity}')\nexcept (json.JSONDecodeError, ValueError, AttributeError, TypeError):\n    print('INVALID')",
+      "difficulty": 3
+    }
+  ]
+}

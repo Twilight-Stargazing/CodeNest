@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Khối nào dùng để bắt một ngoại lệ trong Python?",
+      "code_snippet": null,
+      "options": ["catch", "except", "rescue", "handle"],
+      "correct_index": 1,
+      "explanation": "Python dùng try/except; không có catch như nhiều ngôn ngữ khác.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "try:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"loi\")",
+      "options": ["10", "0", "loi", "Chương trình dừng"],
+      "correct_index": 2,
+      "explanation": "Chia cho 0 gây ZeroDivisionError, được bắt và in 'loi'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Ngoại lệ nào xảy ra khi gọi int(\"abc\")?",
+      "code_snippet": null,
+      "options": ["TypeError", "ValueError", "NameError", "KeyError"],
+      "correct_index": 1,
+      "explanation": "\"abc\" đúng là chuỗi nhưng không chuyển được thành số — ValueError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khối finally có đặc điểm gì?",
+      "code_snippet": null,
+      "options": ["Chỉ chạy khi có lỗi", "Chỉ chạy khi không có lỗi", "Luôn chạy dù có lỗi hay không", "Không bao giờ chạy"],
+      "correct_index": 2,
+      "explanation": "finally luôn được thực thi, thường dùng để dọn dẹp tài nguyên.",
+      "difficulty": 2
+    },
+    {
+      "question": "Ngoại lệ nào xảy ra khi truy cập khóa không có trong dict?",
+      "code_snippet": null,
+      "options": ["IndexError", "KeyError", "ValueError", "AttributeError"],
+      "correct_index": 1,
+      "explanation": "Truy cập khóa không tồn tại trong dict gây KeyError.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khối else của try/except chạy khi nào?",
+      "code_snippet": null,
+      "options": ["Khi có ngoại lệ", "Khi try không gây ngoại lệ", "Luôn luôn", "Không bao giờ"],
+      "correct_index": 1,
+      "explanation": "else chỉ chạy khi khối try hoàn thành mà không có lỗi.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "try:\n    x = int(\"5\")\n    print(x + 1)\nexcept ValueError:\n    print(\"loi\")",
+      "options": ["5", "6", "loi", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "int(\"5\") = 5, không lỗi, in 6.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách mở tệp để ghi ĐÈ nội dung cũ là gì?",
+      "code_snippet": null,
+      "options": ["open(\"f.txt\", \"r\")", "open(\"f.txt\", \"w\")", "open(\"f.txt\", \"a\")", "open(\"f.txt\", \"x\")"],
+      "correct_index": 1,
+      "explanation": "Chế độ 'w' xoá nội dung cũ và ghi mới.",
+      "difficulty": 2
+    },
+    {
+      "question": "Chế độ mở tệp 'a' có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Đọc tệp", "Ghi đè tệp", "Ghi nối tiếp vào cuối tệp", "Xóa tệp"],
+      "correct_index": 2,
+      "explanation": "'a' (append) thêm nội dung vào cuối tệp mà không xoá dữ liệu cũ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao nên mở tệp bằng 'with open(...) as f'?",
+      "code_snippet": null,
+      "options": ["Nhanh hơn", "Tự động đóng tệp kể cả khi có lỗi", "Bắt buộc phải có", "Cho phép sửa tệp"],
+      "correct_index": 1,
+      "explanation": "with đảm bảo tệp được đóng đúng cách ngay cả khi xảy ra ngoại lệ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Ngoại lệ nào khi mở tệp không tồn tại ở chế độ đọc?",
+      "code_snippet": null,
+      "options": ["FileNotFoundError", "IndexError", "KeyError", "IOError"],
+      "correct_index": 0,
+      "explanation": "Mở tệp không có ở chế độ 'r' gây FileNotFoundError.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "try:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print(\"A\")\nfinally:\n    print(\"B\")",
+      "options": ["A", "B", "A\\\\nB", "Lỗi"],
+      "correct_index": 2,
+      "explanation": "Bắt lỗi in A, rồi finally luôn chạy in B.",
+      "difficulty": 3
+    },
+    {
+      "question": "Lệnh raise dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Bắt ngoại lệ", "Chủ động ném (báo) một ngoại lệ", "Bỏ qua ngoại lệ", "In thông báo lỗi"],
+      "correct_index": 1,
+      "explanation": "raise chủ động phát sinh ngoại lệ khi phát hiện tình huống sai.",
+      "difficulty": 1
+    },
+    {
+      "question": "Ngoại lệ nào khi truy cập list[10] với list chỉ có 3 phần tử?",
+      "code_snippet": null,
+      "options": ["KeyError", "IndexError", "ValueError", "TypeError"],
+      "correct_index": 1,
+      "explanation": "Chỉ số ngoài phạm vi của list gây IndexError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "try:\n    x = \"a\" + 1\nexcept TypeError:\n    print(\"sai kieu\")",
+      "options": ["a1", "sai kieu", "Lỗi vẫn nổi lên", "None"],
+      "correct_index": 1,
+      "explanation": "Cộng chuỗi với số gây TypeError, được bắt và in 'sai kieu'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách đọc toàn bộ nội dung tệp vào một chuỗi?",
+      "code_snippet": null,
+      "options": ["f.read()", "f.readline()", "f.readlines()", "f.load()"],
+      "correct_index": 0,
+      "explanation": "read() đọc toàn bộ; readline() đọc một dòng; readlines() trả về list các dòng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "try:\n    print(\"A\")\n    raise ValueError(\"x\")\n    print(\"B\")\nexcept ValueError:\n    print(\"C\")",
+      "options": ["A\\nB\\nC", "A\\nC", "C", "A"],
+      "correct_index": 1,
+      "explanation": "In A, rồi raise nên B bị bỏ qua; except bắt lỗi in C.",
+      "difficulty": 3
+    },
+    {
+      "question": "Bắt nhiều loại ngoại lệ bằng một except viết thế nào?",
+      "code_snippet": null,
+      "options": ["except ValueError, TypeError:", "except (ValueError, TypeError):", "except ValueError|TypeError:", "except [ValueError, TypeError]:"],
+      "correct_index": 1,
+      "explanation": "Gom các loại ngoại lệ vào một tuple trong ngoặc đơn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Bắt ngoại lệ quá rộng bằng except Exception có nhược điểm gì?",
+      "code_snippet": null,
+      "options": ["Chương trình chạy chậm", "Che giấu lỗi thật, khó gỡ lỗi", "Không bắt được lỗi nào", "Bắt buộc phải có finally"],
+      "correct_index": 1,
+      "explanation": "Bắt quá rộng nuốt mọi lỗi, khiến lỗi thật bị ẩn và khó phát hiện.",
+      "difficulty": 3
+    },
+    {
+      "question": "Muốn bắt ngoại lệ đồng thời lấy được đối tượng lỗi để xem thông báo, cú pháp nào đúng?",
+      "code_snippet": null,
+      "options": ["except ValueError as e:", "except ValueError e:", "except ValueError -> e:", "except as ValueError e:"],
+      "correct_index": 0,
+      "explanation": "Dùng 'except TenLoi as e:' để gán ngoại lệ cho biến e, sau đó có thể đọc thông báo qua str(e).",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chia an toàn",
+      "description": "Đọc hai số nguyên $a$ và $b$ trên cùng một dòng. In ra `a / b` với 2 chữ số thập phân nếu $b \\neq 0$. Nếu $b = 0$, in ra `Khong chia duoc cho 0` thay vì để chương trình bị lỗi.",
+      "test_cases": [
+        { "input": "10 4", "expected_output": "2.50", "is_sample": true, "note": "Chia bình thường" },
+        { "input": "7 2", "expected_output": "3.50", "is_sample": true, "note": "Kết quả thập phân" },
+        { "input": "5 0", "expected_output": "Khong chia duoc cho 0", "is_sample": false, "note": "Trường hợp biên: chia cho 0" },
+        { "input": "-6 3", "expected_output": "-2.00", "is_sample": false, "note": "Trường hợp đặc biệt: số âm" }
+      ],
+      "hints": [
+        "Đọc a, b = map(int, input().split()).",
+        "Dùng try/except ZeroDivisionError hoặc if b == 0.",
+        "In bằng f\"{a / b:.2f}\" khi b khác 0."
+      ],
+      "solution": "a, b = map(int, input().split())\ntry:\n    print(f\"{a / b:.2f}\")\nexcept ZeroDivisionError:\n    print(\"Khong chia duoc cho 0\")",
+      "difficulty": 2
+    }
+  ]
+}

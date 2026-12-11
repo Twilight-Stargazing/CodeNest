@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Pandas thường được import với bí danh nào?",
+      "code_snippet": null,
+      "options": ["pd", "pandas", "np", "pds"],
+      "correct_index": 0,
+      "explanation": "Quy ước phổ biến là import pandas as pd; np dành cho NumPy.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cấu trúc nào trong pandas dùng để biểu diễn một bảng nhiều cột?",
+      "code_snippet": null,
+      "options": ["DataFrame", "Series", "ndarray", "dict"],
+      "correct_index": 0,
+      "explanation": "DataFrame là bảng 2 chiều gồm nhiều cột; Series chỉ là một cột.",
+      "difficulty": 1
+    },
+    {
+      "question": "pd.Series([10, 20, 30]) có index mặc định là gì?",
+      "code_snippet": null,
+      "options": ["0, 1, 2", "1, 2, 3", "[10, 20, 30]", "Không có index"],
+      "correct_index": 0,
+      "explanation": "Khi không chỉ định, Series nhận index số nguyên bắt đầu từ 0.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi tạo Series từ dict, key của dict trở thành gì?",
+      "code_snippet": null,
+      "options": ["Index của Series", "Tên cột", "Giá trị", "Kiểu dữ liệu"],
+      "correct_index": 0,
+      "explanation": "pd.Series(dict) lấy key làm nhãn index, value làm dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "pd.DataFrame({'a': [1, 2], 'b': [3, 4]}) sẽ có gì?",
+      "code_snippet": null,
+      "options": ["Hai cột tên a và b, hai hàng", "Hai hàng tên a và b", "Một cột tên a", "Báo lỗi"],
+      "correct_index": 0,
+      "explanation": "Với dict of list, key là tên cột và mỗi list là một cột dữ liệu.",
+      "difficulty": 1
+    },
+    {
+      "question": "df.head() mặc định hiển thị bao nhiêu hàng?",
+      "code_snippet": null,
+      "options": ["5 hàng đầu", "10 hàng đầu", "1 hàng đầu", "Toàn bộ"],
+      "correct_index": 0,
+      "explanation": "head() mặc định lấy 5 hàng đầu; có thể truyền số khác như head(2).",
+      "difficulty": 1
+    },
+    {
+      "question": "Một DataFrame có 100 hàng và 4 cột. df.shape là gì?",
+      "code_snippet": null,
+      "options": ["(100, 4)", "(4, 100)", "(400,)", "(100,)"],
+      "correct_index": 0,
+      "explanation": "shape trả về (số hàng, số cột) là (100, 4).",
+      "difficulty": 1
+    },
+    {
+      "question": "df.info() cho biết thông tin gì?",
+      "code_snippet": null,
+      "options": ["Kiểu dữ liệu từng cột và số giá trị thiếu", "Giá trị trung bình các cột", "10 hàng đầu", "Hệ số tương quan"],
+      "correct_index": 0,
+      "explanation": "info() tóm tắt số hàng, tên cột, kiểu dữ liệu và số giá trị không thiếu.",
+      "difficulty": 2
+    },
+    {
+      "question": "df.describe() mặc định tính thống kê cho nhóm cột nào?",
+      "code_snippet": null,
+      "options": ["Cột số", "Cột chuỗi", "Tất cả các cột", "Cột ngày tháng"],
+      "correct_index": 0,
+      "explanation": "describe() mặc định chỉ tính cho cột số; muốn cột chữ dùng include='object'.",
+      "difficulty": 2
+    },
+    {
+      "question": "df['diem'] trả về kiểu gì?",
+      "code_snippet": null,
+      "options": ["Series", "DataFrame", "list", "ndarray"],
+      "correct_index": 0,
+      "explanation": "Chọn một cột bằng ngoặc đơn trả về Series; chọn nhiều cột mới ra DataFrame.",
+      "difficulty": 2
+    },
+    {
+      "question": "df[['ten', 'diem']] trả về kiểu gì?",
+      "code_snippet": null,
+      "options": ["DataFrame", "Series", "list", "tuple"],
+      "correct_index": 0,
+      "explanation": "Truyền list tên cột trả về DataFrame gồm các cột đó.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khác biệt chính giữa loc và iloc là gì?",
+      "code_snippet": null,
+      "options": ["loc theo nhãn, iloc theo vị trí số", "loc theo vị trí số, iloc theo nhãn", "Cả hai giống hệt nhau", "loc chỉ dùng cho cột"],
+      "correct_index": 0,
+      "explanation": "loc truy cập theo nhãn index, còn iloc truy cập theo vị trí nguyên bắt đầu từ 0.",
+      "difficulty": 2
+    },
+    {
+      "question": "df.loc[0:2] lấy các hàng nào (index là số nguyên 0,1,2,3)?",
+      "code_snippet": null,
+      "options": ["Hàng 0, 1, 2", "Hàng 0, 1", "Hàng 1, 2", "Chỉ hàng 0"],
+      "correct_index": 0,
+      "explanation": "loc bao gồm cả điểm cuối nên lấy hàng 0, 1 và 2.",
+      "difficulty": 3
+    },
+    {
+      "question": "df.iloc[0:2] lấy các hàng nào?",
+      "code_snippet": null,
+      "options": ["Hai hàng đầu tiên", "Ba hàng đầu tiên", "Hai hàng cuối", "Chỉ hàng 0"],
+      "correct_index": 0,
+      "explanation": "iloc không gồm điểm cuối, nên 0:2 lấy vị trí 0 và 1.",
+      "difficulty": 3
+    },
+    {
+      "question": "df.iloc[:, 0] trả về gì?",
+      "code_snippet": null,
+      "options": ["Cột đầu tiên với tất cả hàng", "Hàng đầu tiên", "Cột thứ hai", "Báo lỗi"],
+      "correct_index": 0,
+      "explanation": "Dấu hai chấm là tất cả hàng, 0 là vị trí cột đầu tiên.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách viết nào lọc các hàng có diem lớn hơn hoặc bằng 8?",
+      "code_snippet": null,
+      "options": ["df[df['diem'] >= 8]", "df[df['diem'] = 8]", "df.loc[8]", "df.filter('diem', 8)"],
+      "correct_index": 0,
+      "explanation": "Tạo mặt nạ boolean df['diem'] >= 8 rồi đưa vào df[...] để lọc.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi kết hợp điều kiện trong pandas, cần dùng toán tử nào và có cần ngoặc không?",
+      "code_snippet": null,
+      "options": ["Dùng & và |, mỗi điều kiện bọc trong ngoặc", "Dùng and và or, không cần ngoặc", "Dùng && và ||", "Dùng dấu phẩy giữa các điều kiện"],
+      "correct_index": 0,
+      "explanation": "pandas dùng & và | theo từng phần tử; and/or của Python sẽ gây lỗi trên Series.",
+      "difficulty": 2
+    },
+    {
+      "question": "df[df['ten'].isin(['An', 'Cường'])] làm gì?",
+      "code_snippet": null,
+      "options": ["Lọc các hàng có ten nằm trong danh sách", "Đổi tên cột ten", "Kiểm tra ten có thiếu không", "Sắp xếp theo ten"],
+      "correct_index": 0,
+      "explanation": "isin kiểm tra giá trị có nằm trong danh sách và trả về mặt nạ boolean để lọc.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau tạo ra gì?",
+      "code_snippet": "import pandas as pd\ndf = pd.DataFrame({'diem': [7, 9]})\ndf['qua'] = df['diem'] >= 8\nprint(df['qua'].tolist())",
+      "options": ["[False, True]", "[True, False]", "[7, 9]", "[8, 9]"],
+      "correct_index": 0,
+      "explanation": "Gán cột mới bằng biểu thức boolean: 7 >= 8 là False, 9 >= 8 là True.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách sắp xếp DataFrame theo cột diem GIẢM dần là gì?",
+      "code_snippet": null,
+      "options": ["df.sort_values('diem', ascending=False)", "df.sort('diem')", "df.order_by('diem')", "df.sort_values('diem', descending=True)"],
+      "correct_index": 0,
+      "explanation": "sort_values với ascending=False sắp xếp giảm dần theo cột chỉ định.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Điểm trên trung bình với DataFrame",
+      "description": "Dòng đầu là số nguyên n. Tiếp theo là n dòng, mỗi dòng gồm tên và điểm cách nhau bởi dấu cách. Tạo DataFrame từ dữ liệu này, in ra điểm trung bình (2 chữ số thập phân) rồi đến danh sách tên có điểm lớn hơn hoặc bằng trung bình, cách nhau bởi dấu cách.",
+      "test_cases": [
+        { "input": "4\nAn 8.5\nBinh 9\nCuong 7.5\nDung 8", "expected_output": "8.25\nAn Binh", "is_sample": true, "note": "Ví dụ mẫu bốn học sinh" },
+        { "input": "3\nX 10\nY 10\nZ 10", "expected_output": "10.00\nX Y Z", "is_sample": true, "note": "Mọi điểm bằng nhau" },
+        { "input": "2\nA 1\nB 3", "expected_output": "2.00\nB", "is_sample": false, "note": "Chỉ một tên vượt mức" },
+        { "input": "5\nP 6\nQ 7\nR 8\nS 9\nT 10", "expected_output": "8.00\nR S T", "is_sample": false, "note": "Điểm trung bình trùng một giá trị" }
+      ],
+      "hints": [
+        "Đọc n bằng int(input()), rồi vòng lặp đọc từng dòng bằng input().split().",
+        "Tạo DataFrame: pd.DataFrame({'ten': ten, 'diem': diem}).",
+        "Lọc bằng df.loc[df['diem'] >= m, 'ten'] rồi nối chuỗi bằng ' '.join(...)."
+      ],
+      "solution": "import pandas as pd\nn = int(input())\nten = []\ndiem = []\nfor _ in range(n):\n    t, d = input().split()\n    ten.append(t)\n    diem.append(float(d))\ndf = pd.DataFrame({'ten': ten, 'diem': diem})\nm = df['diem'].mean()\nprint(f'{m:.2f}')\nprint(' '.join(df.loc[df['diem'] >= m, 'ten']))",
+      "difficulty": 2
+    }
+  ]
+}

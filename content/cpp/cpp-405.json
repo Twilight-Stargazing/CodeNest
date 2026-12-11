@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Cần include thư viện nào để dùng std::thread?",
+      "code_snippet": null,
+      "options": ["<mutex>", "<thread>", "<future>", "<atomic>"],
+      "correct_index": 1,
+      "explanation": "std::thread nằm trong <thread>.",
+      "difficulty": 1
+    },
+    {
+      "question": "Phải gọi hàm gì trên một std::thread đang chạy trước khi hủy nó?",
+      "code_snippet": null,
+      "options": ["join() hoặc detach()", "close()", "wait()", "free()"],
+      "correct_index": 0,
+      "explanation": "Thread phải được join() (chờ) hoặc detach(); nếu không, chương trình gọi terminate.",
+      "difficulty": 1
+    },
+    {
+      "question": "Race condition xảy ra khi nào?",
+      "code_snippet": null,
+      "options": ["Khi nhiều luồng truy cập và ghi dữ liệu chia sẻ mà không đồng bộ", "Khi chỉ có một luồng", "Khi tệp quá lớn", "Khi dùng vector"],
+      "correct_index": 0,
+      "explanation": "Nhiều luồng đọc/ghi cùng dữ liệu chia sẻ không đồng bộ gây kết quả sai.",
+      "difficulty": 2
+    },
+    {
+      "question": "std::atomic dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Tạo luồng mới", "Đảm bảo thao tác trên biến đơn là nguyên tử", "Khóa toàn bộ chương trình", "Đọc tệp"],
+      "correct_index": 1,
+      "explanation": "atomic cho phép các phép toán trên một biến được thực hiện nguyên tử, an toàn giữa các luồng.",
+      "difficulty": 2
+    },
+    {
+      "question": "lock_guard<mutex> dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Khóa mutex theo RAII, tự mở khi ra khỏi scope", "Đếm số luồng", "Tạo future", "Đọc tệp"],
+      "correct_index": 0,
+      "explanation": "lock_guard khóa mutex khi tạo và tự động mở khóa khi hủy (ra khỏi scope).",
+      "difficulty": 2
+    },
+    {
+      "question": "thread::hardware_concurrency() trả về gì?",
+      "code_snippet": null,
+      "options": ["Số nhân logic của máy", "Dung lượng RAM", "Số luồng đang chạy", "Số tệp mở"],
+      "correct_index": 0,
+      "explanation": "hardware_concurrency() ước lượng số luồng phần cứng, thường là số nhân logic.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao KHÔNG nên tạo một luồng cho mỗi phần tử dữ liệu?",
+      "code_snippet": null,
+      "options": ["Chi phí tạo/hủy luồng lớn hơn ích lợi", "Vì C++ giới hạn 2 luồng", "Vì atomic không dùng được", "Vì luồng không đọc được mảng"],
+      "correct_index": 0,
+      "explanation": "Tạo luồng tốn kém; quá nhiều luồng nhỏ làm chương trình chậm hơn do overhead.",
+      "difficulty": 3
+    },
+    {
+      "question": "Điều gì xảy ra nếu hủy đối tượng std::thread khi luồng vẫn chạy mà chưa join/detach?",
+      "code_snippet": null,
+      "options": ["Chương trình gọi std::terminate", "Luồng tự dừng", "Không có gì xảy ra", "Tự động join"],
+      "correct_index": 0,
+      "explanation": "Đây là lỗi lập trình; thư viện gọi std::terminate để kết thúc chương trình.",
+      "difficulty": 3
+    },
+    {
+      "question": "std::async trả về đối tượng gì?",
+      "code_snippet": null,
+      "options": ["thread", "future", "mutex", "atomic"],
+      "correct_index": 1,
+      "explanation": "async trả về std::future để lấy kết quả sau này.",
+      "difficulty": 3
+    },
+    {
+      "question": "future.get() làm gì?",
+      "code_snippet": null,
+      "options": ["Chờ tác vụ xong và trả kết quả", "Tạo luồng mới", "Hủy tác vụ", "Khóa mutex"],
+      "correct_index": 0,
+      "explanation": "get() chờ tác vụ hoàn thành rồi trả về giá trị (hoặc ném ngoại lệ nếu có lỗi).",
+      "difficulty": 2
+    },
+    {
+      "question": "Mutex ngăn chặn điều gì?",
+      "code_snippet": null,
+      "options": ["Nhiều luồng vào vùng tới hạn cùng lúc", "Tràn số nguyên", "Mở tệp nhiều lần", "Tạo future"],
+      "correct_index": 0,
+      "explanation": "Mutex đảm bảo tại một thời điểm chỉ một luồng vào vùng được bảo vệ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã dùng biến tong kiểu long long thường thay vì atomic có thể gây ra lỗi gì?",
+      "code_snippet": "long long tong = 0;\nauto cv = [&](){ for (int i=0;i<1000000;++i) tong += 1; };\nthread a(cv), b(cv); a.join(); b.join();",
+      "options": ["Race condition, tổng có thể sai", "Lỗi biên dịch", "Không in được kết quả", "Luôn bằng 2000000"],
+      "correct_index": 0,
+      "explanation": "Phép += gồm đọc-cộng-ghi; hai luồng đan xen khiến tổng thường nhỏ hơn 2000000.",
+      "difficulty": 2
+    },
+    {
+      "question": "atomic<long long> giúp phép += an toàn vì lý do gì?",
+      "code_snippet": null,
+      "options": ["Vì mỗi phép toán là một thao tác nguyên tử", "Vì nó chậm hơn", "Vì nó lưu trên đĩa", "Vì nó khóa toàn chương trình"],
+      "correct_index": 0,
+      "explanation": "Các phép toán trên atomic không bị xen ngang bởi luồng khác.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách chia dữ liệu phổ biến cho k luồng là gì?",
+      "code_snippet": null,
+      "options": ["Chia mảng thành k đoạn chỉ số liên tiếp", "Mỗi luồng xử lý ngẫu nhiên", "Chia theo kiểu dữ liệu", "Chỉ dùng một luồng"],
+      "correct_index": 0,
+      "explanation": "Chia thành các đoạn chỉ số liên tiếp giúp mỗi luồng xử lý một phần độc lập.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với tác vụ rất nhỏ, đa luồng thường cho kết quả thế nào?",
+      "code_snippet": null,
+      "options": ["Có thể chậm hơn do chi phí tạo luồng", "Luôn nhanh gấp đôi", "Luôn sai kết quả", "Không biên dịch được"],
+      "correct_index": 0,
+      "explanation": "Overhead tạo/đồng bộ luồng có thể lớn hơn thời gian tính toán tiết kiệm được.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn lock_guard<mutex> lock(m); có tác dụng gì trong scope?",
+      "code_snippet": "lock_guard<mutex> lock(m);\ntong += 1;",
+      "options": ["Khóa m, tự mở khi ra khỏi scope", "Tạo bản sao m", "Chỉ khóa nếu cần", "Không làm gì"],
+      "correct_index": 0,
+      "explanation": "lock_guard khóa mutex khi tạo và mở khóa khi hủy, bảo vệ đoạn tong += 1.",
+      "difficulty": 2
+    },
+    {
+      "question": "Thư viện nào cung cấp std::atomic?",
+      "code_snippet": null,
+      "options": ["<thread>", "<atomic>", "<mutex>", "<future>"],
+      "correct_index": 1,
+      "explanation": "std::atomic nằm trong <atomic>.",
+      "difficulty": 1
+    },
+    {
+      "question": "Thư viện nào cung cấp async và future?",
+      "code_snippet": null,
+      "options": ["<future>", "<thread>", "<atomic>", "<chrono>"],
+      "correct_index": 0,
+      "explanation": "std::async và std::future nằm trong <future>.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đa luồng có luôn nhanh hơn đơn luồng không?",
+      "code_snippet": null,
+      "options": ["Không, tùy bài toán và chi phí đồng bộ", "Có, luôn nhanh hơn", "Có, nhanh gấp số nhân", "Không bao giờ nhanh hơn"],
+      "correct_index": 0,
+      "explanation": "Lợi ích phụ thuộc mức độ song song được, chi phí đồng bộ và cả giới hạn bộ nhớ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Có thể truyền lambda làm công việc cho std::thread bằng cách nào?",
+      "code_snippet": null,
+      "options": ["thread t(lambda);", "thread t.new(lambda);", "thread::run(lambda);", "new thread(lambda);"],
+      "correct_index": 0,
+      "explanation": "std::thread nhận callable (hàm, lambda, functor) trong hàm tạo.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tổng dãy song song với nhiều luồng",
+      "description": "Dòng đầu là số nguyên n (1 <= n <= 1000000). Dòng tiếp theo chứa n số nguyên. Dùng nhiều luồng để tính tổng dãy rồi in ra tổng đó.",
+      "test_cases": [
+        { "input": "5\n1 2 3 4 5", "expected_output": "15", "is_sample": true, "note": "Dãy nhỏ" },
+        { "input": "1\n100", "expected_output": "100", "is_sample": true, "note": "Một phần tử" },
+        { "input": "4\n1000000000 1000000000 1000000000 1000000000", "expected_output": "4000000000", "is_sample": false, "note": "Tổng vượt int" },
+        { "input": "3\n-1 -2 -3", "expected_output": "-6", "is_sample": false, "note": "Số âm" }
+      ],
+      "hints": [
+        "Chia mảng thành các đoạn chỉ số liên tiếp cho từng luồng.",
+        "Mỗi luồng tính tổng cục bộ rồi cộng vào biến atomic<long long>.",
+        "Nhớ join() tất cả luồng trước khi in kết quả."
+      ],
+      "solution": "#include <iostream>\n#include <vector>\n#include <thread>\n#include <atomic>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    if (!(cin >> n)) return 0;\n    vector<long long> a(n);\n    for (long long &x : a) cin >> x;\n\n    atomic<long long> tong{0};\n    auto worker = [&](int lo, int hi) {\n        long long local = 0;\n        for (int i = lo; i < hi; ++i) local += a[i];\n        tong += local;\n    };\n\n    unsigned c = thread::hardware_concurrency();\n    int k = (int)(c == 0 ? 1 : min<unsigned>(c, (unsigned)n));\n    int chunk = (n + k - 1) / k;\n\n    vector<thread> ds;\n    for (int t = 0; t < k; ++t) {\n        int lo = t * chunk;\n        int hi = min(n, lo + chunk);\n        if (lo >= n) break;\n        ds.emplace_back(worker, lo, hi);\n    }\n    for (thread &th : ds) th.join();\n\n    cout << tong.load() << endl;\n    return 0;\n}",
+      "difficulty": 3
+    }
+  ]
+}

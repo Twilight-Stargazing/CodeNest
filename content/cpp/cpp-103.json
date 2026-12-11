@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Kết quả của 7 / 2 khi cả hai là biến int trong C++ là gì?",
+      "code_snippet": null,
+      "options": ["3.5", "3", "4", "3.0"],
+      "correct_index": 1,
+      "explanation": "Chia hai số nguyên là phép chia nguyên, phần thập phân bị cắt: 7 / 2 = 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 7, b = 2;\ncout << (double)a / b;",
+      "options": ["3", "3.5", "3.0", "4"],
+      "correct_index": 1,
+      "explanation": "Ép a sang double trước khi chia nên kết quả là 3.5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 5;\ncout << x++ << \" \" << x;",
+      "options": ["5 5", "6 6", "5 6", "6 5"],
+      "correct_index": 2,
+      "explanation": "x++ trả về giá trị cũ (5) rồi mới tăng, nên in 5 rồi 6.",
+      "difficulty": 2
+    },
+    {
+      "question": "Toán tử nào dùng để nối hai điều kiện kiểu AND trong C++?",
+      "code_snippet": null,
+      "options": ["and", "&", "&&", "AND"],
+      "correct_index": 2,
+      "explanation": "Toán tử logic AND là &&.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 10;\na += 5;\na *= 2;\ncout << a;",
+      "options": ["20", "30", "25", "15"],
+      "correct_index": 1,
+      "explanation": "a = 10 + 5 = 15, rồi 15 * 2 = 30.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kết quả của bool z = (5 == 5.0); là gì?",
+      "code_snippet": null,
+      "options": ["true", "false", "Lỗi biên dịch", "1.0"],
+      "correct_index": 0,
+      "explanation": "Khi so sánh int với double, int được nâng thành double: 5.0 == 5.0 = true.",
+      "difficulty": 2
+    },
+    {
+      "question": "Toán tử % trong C++ dùng được với kiểu dữ liệu nào?",
+      "code_snippet": null,
+      "options": ["Chỉ double", "Chỉ số nguyên (int, long long)", "Cả int và double", "Chỉ char"],
+      "correct_index": 1,
+      "explanation": "Toán tử % (modulo) chỉ áp dụng cho kiểu số nguyên.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "cout << 2 + 3 * 4;",
+      "options": ["20", "14", "24", "9"],
+      "correct_index": 1,
+      "explanation": "Nhân trước cộng: 3 * 4 = 12, rồi 2 + 12 = 14.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách ép kiểu nào được C++ hiện đại khuyên dùng?",
+      "code_snippet": null,
+      "options": ["(double)x", "static_cast<double>(x)", "double(x)", "cast<double>(x)"],
+      "correct_index": 1,
+      "explanation": "static_cast tường minh và an toàn hơn ép kiểu kiểu C.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int i = 5;\nint j = i--;\ncout << i << \" \" << j;",
+      "options": ["4 5", "5 4", "4 4", "5 5"],
+      "correct_index": 0,
+      "explanation": "i-- trả về 5 cho j rồi giảm i xuống 4.",
+      "difficulty": 2
+    },
+    {
+      "question": "Toán tử && có tính chất gì đặc biệt?",
+      "code_snippet": null,
+      "options": ["Luôn đánh giá cả hai vế", "Đánh giá ngắn mạch: bỏ vế phải nếu vế trái sai", "Chỉ dùng cho số", "Trả về int"],
+      "correct_index": 1,
+      "explanation": "Short-circuit: a && b không đánh giá b nếu a là false.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 15;\ncout << x % 4;",
+      "options": ["3", "3.75", "4", "0"],
+      "correct_index": 0,
+      "explanation": "15 chia 4 được 3 dư 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Biểu thức nào kiểm tra 'n là số chẵn'?",
+      "code_snippet": null,
+      "options": ["n % 2 == 0", "n / 2 == 0", "n % 2 == 1", "n * 2 == 0"],
+      "correct_index": 0,
+      "explanation": "Số chẵn chia hết cho 2 nên n % 2 == 0.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 3, b = 4;\ncout << (a > b ? a : b);",
+      "options": ["3", "4", "1", "7"],
+      "correct_index": 1,
+      "explanation": "Toán tử ba ngôi: a > b sai nên chọn b = 4.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phép toán nào cho kết quả 1.5 với a = 3, b = 2?",
+      "code_snippet": null,
+      "options": ["a / b", "a % b", "(double)a / b", "b / a"],
+      "correct_index": 2,
+      "explanation": "Chỉ khi ép a sang double mới có kết quả thực 1.5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 0;\nif (x = 5) cout << \"A\";\nelse cout << \"B\";",
+      "options": ["A", "B", "Lỗi biên dịch", "Không in gì"],
+      "correct_index": 0,
+      "explanation": "x = 5 là phép GÁN, giá trị 5 là true nên in A (lỗi kinh điển, nên dùng == ).",
+      "difficulty": 3
+    },
+    {
+      "question": "Độ ưu tiên của phép nhân so với phép cộng là gì?",
+      "code_snippet": null,
+      "options": ["Thấp hơn", "Cao hơn", "Bằng nhau", "Không xác định"],
+      "correct_index": 1,
+      "explanation": "Nhân/chia có độ ưu tiên cao hơn cộng/trừ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 7;\ncout << x / 2 * 2;",
+      "options": ["7", "6", "8", "3"],
+      "correct_index": 1,
+      "explanation": "x / 2 = 3 (chia nguyên), 3 * 2 = 6.",
+      "difficulty": 3
+    },
+    {
+      "question": "Kết quả của !(3 > 5) là gì?",
+      "code_snippet": null,
+      "options": ["true", "false", "0", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "3 > 5 là false, phủ định thành true.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để tính 2 mũ 10 trong C++ (không dùng <cmath>), viết thế nào?",
+      "code_snippet": null,
+      "options": ["2 ^ 10", "2 ** 10", "pow(2, 10) hoặc nhân lặp", "2 pow 10"],
+      "correct_index": 2,
+      "explanation": "C++ không có ** ; dùng pow() từ <cmath> hoặc vòng lặp nhân. Dấu ^ là XOR bit.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tách chữ số hàng chục và hàng đơn vị",
+      "description": "Đọc một số nguyên dương $n$ ($10 \\le n \\le 99$). In ra chữ số hàng chục và chữ số hàng đơn vị của $n$, cách nhau bởi một dấu cách.",
+      "test_cases": [
+        { "input": "47", "expected_output": "4 7", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "90", "expected_output": "9 0", "is_sample": true, "note": "Hàng đơn vị bằng 0" },
+        { "input": "10", "expected_output": "1 0", "is_sample": false, "note": "Trường hợp biên nhỏ nhất" },
+        { "input": "99", "expected_output": "9 9", "is_sample": false, "note": "Trường hợp biên lớn nhất" }
+      ],
+      "hints": [
+        "Chữ số hàng chục = n / 10 (chia nguyên).",
+        "Chữ số hàng đơn vị = n % 10.",
+        "In ra: cout << n / 10 << ' ' << n % 10;"
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    if (cin >> n) {\n        cout << n / 10 << \" \" << n % 10;\n    }\n    return 0;\n}",
+      "difficulty": 1
+    }
+  ]
+}

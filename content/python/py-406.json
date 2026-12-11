@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Chỉ số mean (trung bình cộng) được tính như thế nào?",
+      "code_snippet": null,
+      "options": ["Tổng các giá trị chia cho số lượng giá trị", "Giá trị đứng giữa dãy đã sắp xếp", "Giá trị xuất hiện nhiều nhất", "Giá trị lớn nhất trừ nhỏ nhất"],
+      "correct_index": 0,
+      "explanation": "mean bằng tổng tất cả giá trị chia cho số phần tử.",
+      "difficulty": 1
+    },
+    {
+      "question": "Chỉ số median (trung vị) là gì?",
+      "code_snippet": null,
+      "options": ["Giá trị đứng giữa dãy đã sắp xếp", "Tổng chia số lượng", "Giá trị phổ biến nhất", "Căn bậc hai của phương sai"],
+      "correct_index": 0,
+      "explanation": "median là giá trị ở giữa sau khi sắp xếp; nếu số phần tử chẵn thì lấy trung bình hai giá trị giữa.",
+      "difficulty": 1
+    },
+    {
+      "question": "Chỉ số mode là gì?",
+      "code_snippet": null,
+      "options": ["Giá trị xuất hiện nhiều nhất", "Giá trị lớn nhất", "Giá trị ở giữa", "Độ lệch chuẩn"],
+      "correct_index": 0,
+      "explanation": "mode là giá trị có tần suất cao nhất, dùng được cho cả dữ liệu chữ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với dữ liệu [1, 2, 3, 4, 100], vì sao nên dùng median thay mean?",
+      "code_snippet": null,
+      "options": ["Vì median ít bị giá trị ngoại lệ 100 kéo lệch", "Vì median luôn lớn hơn mean", "Vì mean không tính được", "Vì median chính xác tuyệt đối"],
+      "correct_index": 0,
+      "explanation": "mean bị ngoại lệ kéo lên cao, còn median vẫn phản ánh vị trí giữa của dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Độ lệch chuẩn (standard deviation) liên hệ với phương sai thế nào?",
+      "code_snippet": null,
+      "options": ["Là căn bậc hai của phương sai", "Là bình phương của phương sai", "Bằng phương sai chia 2", "Không liên quan"],
+      "correct_index": 0,
+      "explanation": "std bằng căn bậc hai của var, nên có cùng đơn vị với dữ liệu gốc.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao độ lệch chuẩn dễ diễn giải hơn phương sai?",
+      "code_snippet": null,
+      "options": ["Vì nó cùng đơn vị với dữ liệu gốc", "Vì nó luôn nhỏ hơn", "Vì nó không bị ngoại lệ", "Vì nó luôn dương"],
+      "correct_index": 0,
+      "explanation": "Phương sai có đơn vị bình phương, còn độ lệch chuẩn cùng đơn vị với dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Điểm khác nhau về ddof mặc định giữa np.std và pd.Series.std là gì?",
+      "code_snippet": null,
+      "options": ["NumPy mặc định ddof=0, pandas mặc định ddof=1", "NumPy mặc định ddof=1, pandas mặc định ddof=0", "Cả hai đều ddof=1", "Cả hai đều ddof=0"],
+      "correct_index": 0,
+      "explanation": "NumPy tính theo quần thể (ddof=0), pandas tính theo mẫu (ddof=1), nên kết quả hơi khác nhau.",
+      "difficulty": 3
+    },
+    {
+      "question": "s.quantile(0.5) tương đương với chỉ số nào?",
+      "code_snippet": null,
+      "options": ["Trung vị (median)", "Trung bình (mean)", "Mode", "Giá trị lớn nhất"],
+      "correct_index": 0,
+      "explanation": "Phân vị 0.5 chính là trung vị Q2.",
+      "difficulty": 2
+    },
+    {
+      "question": "IQR (khoảng tứ phân vị) được tính thế nào?",
+      "code_snippet": null,
+      "options": ["Q3 trừ Q1", "Q2 trừ Q1", "max trừ min", "mean trừ median"],
+      "correct_index": 0,
+      "explanation": "IQR bằng phân vị thứ ba trừ phân vị thứ nhất, đo độ trải giữa của dữ liệu.",
+      "difficulty": 3
+    },
+    {
+      "question": "df.corr() đo điều gì?",
+      "code_snippet": null,
+      "options": ["Mức liên hệ tuyến tính giữa các cặp biến", "Số giá trị thiếu", "Giá trị trung bình", "Tần suất xuất hiện"],
+      "correct_index": 0,
+      "explanation": "corr tính hệ số tương quan, đánh giá mức liên hệ tuyến tính giữa các biến.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hệ số tương quan r có miền giá trị nào?",
+      "code_snippet": null,
+      "options": ["Từ -1 đến 1", "Từ 0 đến 1", "Từ 0 đến 100", "Không giới hạn"],
+      "correct_index": 0,
+      "explanation": "r nằm trong khoảng -1 đến 1; gần 1 là tương quan dương mạnh, gần -1 là âm mạnh.",
+      "difficulty": 1
+    },
+    {
+      "question": "Nếu hệ số tương quan giữa hai biến xấp xỉ 0 thì kết luận gì?",
+      "code_snippet": null,
+      "options": ["Không có quan hệ TUYẾN TÍNH rõ ràng", "Chắc chắn hai biến không liên quan gì", "Hai biến tỉ lệ nghịch", "Có lỗi dữ liệu"],
+      "correct_index": 0,
+      "explanation": "r gần 0 chỉ nói không có quan hệ tuyến tính, vẫn có thể có quan hệ phi tuyến.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu nào đúng về tương quan và nhân quả?",
+      "code_snippet": null,
+      "options": ["Tương quan không chứng minh được nhân quả", "Tương quan mạnh luôn là nhân quả", "Nhân quả luôn tạo tương quan bằng 0", "Hai khái niệm giống hệt nhau"],
+      "correct_index": 0,
+      "explanation": "Hai biến cùng biến đổi có thể do một biến thứ ba chi phối, nên tương quan không phải nhân quả.",
+      "difficulty": 2
+    },
+    {
+      "question": "df.describe() trả về những chỉ số nào cho cột số?",
+      "code_snippet": null,
+      "options": ["count, mean, std, min, 25%, 50%, 75%, max", "Chỉ mean và std", "Chỉ min và max", "Chỉ tổng và đếm"],
+      "correct_index": 0,
+      "explanation": "describe() tóm tắt count, mean, std, các phân vị và min/max.",
+      "difficulty": 2
+    },
+    {
+      "question": "Theo quy tắc 1.5 nhân IQR, một giá trị bị coi là ngoại lệ khi nào?",
+      "code_snippet": null,
+      "options": ["Nhỏ hơn Q1 - 1.5*IQR hoặc lớn hơn Q3 + 1.5*IQR", "Lớn hơn mean", "Nằm giữa Q1 và Q3", "Lớn hơn 2 lần IQR"],
+      "correct_index": 0,
+      "explanation": "Ngưỡng dưới là Q1 - 1.5*IQR, ngưỡng trên là Q3 + 1.5*IQR; nằm ngoài hai ngưỡng là ngoại lệ.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nprint(round(np.median(a), 1))",
+      "options": ["4.5", "5.0", "4.0", "5.5"],
+      "correct_index": 0,
+      "explanation": "Dãy đã sắp xếp, hai giá trị giữa là 4 và 5, trung bình bằng 4.5.",
+      "difficulty": 3
+    },
+    {
+      "question": "Hàm nào trả về chỉ số (index) của giá trị lớn nhất trong một Series?",
+      "code_snippet": null,
+      "options": ["s.idxmax()", "s.max()", "s.argmax", "s.index"],
+      "correct_index": 0,
+      "explanation": "idxmax trả về nhãn index của giá trị lớn nhất; max chỉ trả về giá trị.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách tính phân vị 25, 50, 75 của dãy a bằng NumPy là gì?",
+      "code_snippet": null,
+      "options": ["np.percentile(a, [25, 50, 75])", "np.quantile(a)", "np.median(a, 3)", "np.percent(a, 25)"],
+      "correct_index": 0,
+      "explanation": "np.percentile nhận mảng và list các mức phần trăm cần tính.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với dữ liệu có nhiều ngoại lệ, chỉ số nào mô tả trung tâm tốt hơn?",
+      "code_snippet": null,
+      "options": ["Median", "Mean", "Range", "Variance"],
+      "correct_index": 0,
+      "explanation": "Median ít bị ảnh hưởng bởi ngoại lệ nên đại diện trung tâm ổn định hơn mean.",
+      "difficulty": 2
+    },
+    {
+      "question": "Ma trận từ df.corr() có đặc điểm gì?",
+      "code_snippet": null,
+      "options": ["Đối xứng và đường chéo bằng 1", "Chỉ có giá trị dương", "Đường chéo bằng 0", "Không đối xứng"],
+      "correct_index": 0,
+      "explanation": "Tương quan của một biến với chính nó bằng 1 nên đường chéo bằng 1 và ma trận đối xứng.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Thống kê mô tả bằng NumPy",
+      "description": "Đọc một dòng gồm nhiều số cách nhau bởi dấu cách. In ra lần lượt trên ba dòng: trung bình, trung vị và độ lệch chuẩn quần thể (ddof=0), mỗi giá trị 2 chữ số thập phân.",
+      "test_cases": [
+        { "input": "1 2 3 4 5", "expected_output": "3.00\n3.00\n1.41", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "2 4 4 4 5 5 7 9", "expected_output": "5.00\n4.50\n2.00", "is_sample": true, "note": "Trung vị khác trung bình" },
+        { "input": "1 1 1", "expected_output": "1.00\n1.00\n0.00", "is_sample": false, "note": "Dữ liệu không phân tán" },
+        { "input": "10", "expected_output": "10.00\n10.00\n0.00", "is_sample": false, "note": "Trường hợp một phần tử" }
+      ],
+      "hints": [
+        "Tạo mảng: np.array(input().split(), dtype=float).",
+        "Dùng a.mean() và np.median(a).",
+        "Độ lệch chuẩn quần thể là a.std() (mặc định ddof=0 trong NumPy)."
+      ],
+      "solution": "import numpy as np\na = np.array(input().split(), dtype=float)\nprint(f'{a.mean():.2f}')\nprint(f'{np.median(a):.2f}')\nprint(f'{a.std():.2f}')",
+      "difficulty": 2
+    }
+  ]
+}

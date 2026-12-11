@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Cách truy cập giá trị của khóa 'name' trong dict d = {\"name\": \"An\"}?",
+      "code_snippet": null,
+      "options": ["d.name", "d[\"name\"]", "d(0)", "d->name"],
+      "correct_index": 1,
+      "explanation": "Dict truy cập giá trị qua khóa trong ngoặc vuông: d[\"name\"].",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "d = {\"a\": 1, \"b\": 2}\nprint(d.get(\"c\", 0))",
+      "options": ["KeyError", "None", "0", "c"],
+      "correct_index": 2,
+      "explanation": "get() trả về giá trị mặc định 0 khi khóa không tồn tại, không báo lỗi.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "d = {\"a\": 1}\nprint(d[\"b\"])",
+      "options": ["None", "0", "KeyError", "False"],
+      "correct_index": 2,
+      "explanation": "Truy cập bằng [] với khóa không tồn tại sẽ báo lỗi KeyError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "s = {1, 2, 2, 3, 3, 3}\nprint(len(s))",
+      "options": ["6", "3", "1", "2"],
+      "correct_index": 1,
+      "explanation": "Set tự loại trùng, còn {1, 2, 3} nên len = 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách tạo một set RỖNG đúng cú pháp?",
+      "code_snippet": null,
+      "options": ["s = {}", "s = set()", "s = []", "s = ()"],
+      "correct_index": 1,
+      "explanation": "{} tạo dict rỗng; muốn set rỗng phải dùng set().",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a & b)",
+      "options": ["{1, 2, 3, 4}", "{2, 3}", "{1, 4}", "{1}"],
+      "correct_index": 1,
+      "explanation": "Toán tử & là giao hai tập hợp: {2, 3}.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "d = {\"x\": 1, \"y\": 2}\nprint(list(d.keys()))",
+      "options": ["['x', 'y']", "[1, 2]", "{'x', 'y'}", "(1, 2)"],
+      "correct_index": 0,
+      "explanation": "keys() trả về các khóa; list() chuyển thành ['x', 'y'].",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "d = {\"a\": 1}\nd[\"b\"] = 2\nprint(len(d))",
+      "options": ["1", "2", "3", "KeyError"],
+      "correct_index": 1,
+      "explanation": "Gán khóa mới sẽ thêm cặp mới, dict có 2 phần tử.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cấu trúc nào phù hợp nhất để đếm số lần xuất hiện của từng từ trong câu?",
+      "code_snippet": null,
+      "options": ["tuple", "set", "dict", "int"],
+      "correct_index": 2,
+      "explanation": "Dict ánh xạ từ -> số lần đếm, phù hợp nhất cho việc đếm tần suất.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "d = {\"a\": 1, \"b\": 2}\nfor k, v in d.items():\n    print(k, v)",
+      "options": ["a b", "1 2", "a 1\nb 2", "a 1, b 2"],
+      "correct_index": 2,
+      "explanation": "items() trả về từng cặp (khóa, giá trị), in ra hai dòng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "s = {1, 2, 3}\ns.add(2)\nprint(len(s))",
+      "options": ["4", "3", "2", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "2 đã tồn tại nên add không thay đổi, len vẫn là 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kiểm tra khóa 'age' có trong dict d hay không, viết thế nào?",
+      "code_snippet": null,
+      "options": ["\"age\" in d", "d.has(\"age\")", "d.exists(\"age\")", "d.contains(\"age\")"],
+      "correct_index": 0,
+      "explanation": "Toán tử in kiểm tra khóa có tồn tại trong dict.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "count = {}\nfor ch in \"aab\":\n    count[ch] = count.get(ch, 0) + 1\nprint(count[\"a\"])",
+      "options": ["1", "2", "3", "KeyError"],
+      "correct_index": 1,
+      "explanation": "'a' xuất hiện 2 lần nên count[\"a\"] = 2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = {1, 2, 3}\nb = {3, 4}\nprint(a | b)",
+      "options": ["{3}", "{1, 2, 3, 4}", "{1, 2, 4}", "{1, 2}"],
+      "correct_index": 1,
+      "explanation": "Toán tử | là hợp hai tập hợp: {1, 2, 3, 4}.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khác biệt giữa list và dict khi tìm kiếm phần tử là gì?",
+      "code_snippet": null,
+      "options": ["List tìm nhanh hơn dict", "Dict tra theo khóa nhanh hơn (trung bình O(1))", "Cả hai đều O(n) như nhau", "Dict không tìm kiếm được"],
+      "correct_index": 1,
+      "explanation": "Dict dùng bảng băm, tra theo khóa trung bình O(1), nhanh hơn tìm tuyến tính trong list.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print({x: x + 1 for x in range(3)})",
+      "options": ["{0: 1, 1: 2, 2: 3}", "{1, 2, 3}", "[1, 2, 3]", "{0, 1, 2}"],
+      "correct_index": 0,
+      "explanation": "Dict comprehension tạo {0:1, 1:2, 2:3}.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "s = {1, 2, 3}\ns.remove(5)\nprint(s)",
+      "options": ["{1, 2, 3}", "KeyError", "{1, 2, 3, 5}", "None"],
+      "correct_index": 1,
+      "explanation": "remove() với phần tử không tồn tại báo lỗi KeyError; dùng discard() để an toàn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Chuyển list [1, 1, 2, 3, 3] thành set sẽ được gì?",
+      "code_snippet": null,
+      "options": ["{1, 2, 3}", "[1, 2, 3]", "{1, 1, 2, 3, 3}", "(1, 2, 3)"],
+      "correct_index": 0,
+      "explanation": "set() loại bỏ các giá trị trùng, còn {1, 2, 3}.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "d = {\"a\": 1, \"b\": 2}\nprint(\"a\" in d)",
+      "options": ["True", "False", "1", "KeyError"],
+      "correct_index": 0,
+      "explanation": "Kiểm tra 'a' có phải là khóa của d — đúng nên True.",
+      "difficulty": 1
+    },
+    {
+      "question": "Set có cho phép truy cập phần tử bằng chỉ số s[0] không?",
+      "code_snippet": null,
+      "options": ["Có, chỉ số từ 0", "Không, set không có thứ tự và không đánh chỉ số", "Có nếu set chỉ có 1 phần tử", "Có, nhưng tính từ 1"],
+      "correct_index": 1,
+      "explanation": "Set là tập hợp không có thứ tự nên không truy cập bằng chỉ số được.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Đếm tần suất ký tự",
+      "description": "Đọc một chuỗi không chứa dấu cách. In ra các ký tự xuất hiện trong chuỗi theo thứ tự xuất hiện lần đầu, mỗi ký tự kèm số lần xuất hiện theo định dạng `ký_tự số_lần`, cách nhau bởi dấu cách.",
+      "test_cases": [
+        { "input": "hello", "expected_output": "h 1 e 1 l 2 o 1", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "aabbb", "expected_output": "a 2 b 3", "is_sample": true, "note": "Ký tự lặp liền nhau" },
+        { "input": "z", "expected_output": "z 1", "is_sample": false, "note": "Trường hợp biên: một ký tự" },
+        { "input": "abcabc", "expected_output": "a 2 b 2 c 2", "is_sample": false, "note": "Trường hợp đặc biệt: chuỗi tuần hoàn" }
+      ],
+      "hints": [
+        "Đọc s = input().",
+        "Dùng dict đếm: count[ch] = count.get(ch, 0) + 1.",
+        "Để giữ thứ tự xuất hiện, in theo thứ tự khóa của dict (dict giữ thứ tự chèn từ Python 3.7+)."
+      ],
+      "solution": "s = input()\ncount = {}\nfor ch in s:\n    count[ch] = count.get(ch, 0) + 1\nparts = [f\"{k} {v}\" for k, v in count.items()]\nprint(\" \".join(parts))",
+      "difficulty": 2
+    }
+  ]
+}

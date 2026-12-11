@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Thư viện nào cung cấp hàm accumulate?",
+      "code_snippet": null,
+      "options": ["<algorithm>", "<numeric>", "<vector>", "<cmath>"],
+      "correct_index": 1,
+      "explanation": "accumulate, iota và partial_sum nằm trong <numeric>.",
+      "difficulty": 1
+    },
+    {
+      "question": "sort(v.begin(), v.end()) mặc định sắp xếp theo thứ tự nào?",
+      "code_snippet": null,
+      "options": ["Giảm dần", "Tăng dần", "Ngẫu nhiên", "Theo độ dài"],
+      "correct_index": 1,
+      "explanation": "sort mặc định dùng toán tử < nên sắp xếp tăng dần.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<double> d = {1.5, 2.5, 3.0};\ncout << accumulate(d.begin(), d.end(), 0);",
+      "options": ["7.0", "7", "6", "Lỗi biên dịch"],
+      "correct_index": 1,
+      "explanation": "Giá trị khởi tạo 0 là int nên tổng bị ép về int và thành 7.",
+      "difficulty": 3
+    },
+    {
+      "question": "Hàm iota dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Sắp xếp dãy", "Điền dãy các giá trị tăng dần liên tiếp", "Tính tổng", "Đảo dãy"],
+      "correct_index": 1,
+      "explanation": "iota điền các giá trị tăng dần bắt đầu từ tham số cho trước.",
+      "difficulty": 2
+    },
+    {
+      "question": "min_element trả về điều gì?",
+      "code_snippet": null,
+      "options": ["Giá trị nhỏ nhất", "Iterator tới phần tử nhỏ nhất", "Chỉ số int", "Kích thước dãy"],
+      "correct_index": 1,
+      "explanation": "min_element trả về iterator; phải giải tham chiếu (*) để lấy giá trị.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {3, 1, 2};\nsort(v.begin(), v.end());\ncout << v.front();",
+      "options": ["3", "1", "2", "0"],
+      "correct_index": 1,
+      "explanation": "Sau khi sắp xếp tăng dần, dãy là {1, 2, 3} nên phần tử đầu là 1.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm count(b, e, x) đếm gì?",
+      "code_snippet": null,
+      "options": ["Số phần tử bằng x", "Số phần tử lớn hơn x", "Tổng các phần tử", "Số phần tử khác x"],
+      "correct_index": 0,
+      "explanation": "count đếm số lần giá trị x xuất hiện trong dãy.",
+      "difficulty": 1
+    },
+    {
+      "question": "partial_sum tính toán gì?",
+      "code_snippet": null,
+      "options": ["Tổng toàn dãy", "Tổng tích lũy (tiền tố)", "Tích toàn dãy", "Giá trị lớn nhất"],
+      "correct_index": 1,
+      "explanation": "partial_sum cho ra dãy tổng tiền tố: mỗi vị trí là tổng từ đầu tới đó.",
+      "difficulty": 3
+    },
+    {
+      "question": "transform dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Sắp xếp dãy", "Áp dụng một hàm lên từng phần tử", "Đếm phần tử", "Tìm phần tử"],
+      "correct_index": 1,
+      "explanation": "transform biến đổi mỗi phần tử bằng một hàm hoặc lambda.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {1, 2, 3};\ncout << accumulate(v.begin(), v.end(), 0);",
+      "options": ["6", "3", "123", "0"],
+      "correct_index": 0,
+      "explanation": "accumulate tính tổng: 1 + 2 + 3 = 6.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách sắp xếp vector v theo thứ tự giảm dần là gì?",
+      "code_snippet": null,
+      "options": ["sort(v.begin(), v.end())", "sort(v.begin(), v.end(), greater<int>())", "reverse(v)", "v.sort(desc)"],
+      "correct_index": 1,
+      "explanation": "Truyền greater<int>() làm tiêu chí so sánh để sắp xếp giảm dần.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {4, 9, 2};\ncout << *max_element(v.begin(), v.end());",
+      "options": ["4", "9", "2", "15"],
+      "correct_index": 1,
+      "explanation": "max_element trả iterator tới 9, giải tham chiếu cho ra 9.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách đếm số phần tử chẵn trong vector v là gì?",
+      "code_snippet": null,
+      "options": ["count(v.begin(), v.end(), 0)", "count_if(v.begin(), v.end(), [](int x){ return x % 2 == 0; })", "find(v.begin(), v.end(), 2)", "accumulate(v.begin(), v.end(), 0)"],
+      "correct_index": 1,
+      "explanation": "count_if đếm phần tử thỏa điều kiện; lambda kiểm tra chia hết cho 2.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cần include thư viện nào cho sort, min_element và count?",
+      "code_snippet": null,
+      "options": ["<vector>", "<algorithm>", "<numeric>", "<iostream>"],
+      "correct_index": 1,
+      "explanation": "sort, min_element, max_element, count, count_if đều nằm trong <algorithm>.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {5, 3, 8};\nsort(v.begin(), v.end());\ncout << v.back();",
+      "options": ["5", "3", "8", "0"],
+      "correct_index": 2,
+      "explanation": "Sau khi sắp xếp tăng dần dãy là {3, 5, 8}, phần tử cuối là 8.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<double> d = {1.5, 2.5};\ncout << accumulate(d.begin(), d.end(), 0.0);",
+      "options": ["4", "4.0", "3", "Lỗi biên dịch"],
+      "correct_index": 1,
+      "explanation": "Khởi tạo 0.0 là double nên kết quả giữ phần thập phân: 4.0.",
+      "difficulty": 3
+    },
+    {
+      "question": "Sự khác nhau giữa count và count_if là gì?",
+      "code_snippet": null,
+      "options": ["count theo giá trị, count_if theo điều kiện", "count nhanh hơn", "count_if chỉ dùng cho double", "Không khác gì"],
+      "correct_index": 0,
+      "explanation": "count đếm theo một giá trị cụ thể; count_if đếm phần tử thỏa một điều kiện.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau cho dãy v bằng gì?",
+      "code_snippet": "vector<int> v(4);\niota(v.begin(), v.end(), 1);",
+      "options": ["{0, 0, 0, 0}", "{1, 2, 3, 4}", "{1, 1, 1, 1}", "{4, 3, 2, 1}"],
+      "correct_index": 1,
+      "explanation": "iota điền giá trị tăng dần từ 1: 1, 2, 3, 4.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau làm gì với v?",
+      "code_snippet": "transform(v.begin(), v.end(), v.begin(),\n          [](int x) { return x * x; });",
+      "options": ["Bình phương từng phần tử tại chỗ", "Sắp xếp v", "Nhân đôi v", "Tính tổng"],
+      "correct_index": 0,
+      "explanation": "Ghi kết quả trở lại chính v nên mỗi phần tử được bình phương tại chỗ.",
+      "difficulty": 3
+    },
+    {
+      "question": "Để dùng std::vector cần include thư viện nào?",
+      "code_snippet": null,
+      "options": ["<array>", "<vector>", "<list>", "<algorithm>"],
+      "correct_index": 1,
+      "explanation": "std::vector nằm trong <vector>.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tổng, nhỏ nhất, lớn nhất của dãy",
+      "description": "Dòng đầu là số nguyên n (1 <= n <= 100000). Dòng tiếp theo chứa n số nguyên. In ra ba giá trị cách nhau bởi dấu cách: tổng, giá trị nhỏ nhất và giá trị lớn nhất của dãy.",
+      "test_cases": [
+        { "input": "5\n1 2 3 4 5", "expected_output": "15 1 5", "is_sample": true, "note": "Dãy tăng đơn giản" },
+        { "input": "3\n-5 0 5", "expected_output": "0 -5 5", "is_sample": true, "note": "Có số âm" },
+        { "input": "1\n42", "expected_output": "42 42 42", "is_sample": false, "note": "Một phần tử" },
+        { "input": "4\n1000000000 1000000000 1000000000 1000000000", "expected_output": "4000000000 1000000000 1000000000", "is_sample": false, "note": "Tổng vượt int, cần long long" }
+      ],
+      "hints": [
+        "Dùng vector<long long> để tránh tràn khi tổng lớn.",
+        "Tổng: accumulate với giá trị khởi tạo 0LL.",
+        "Nhỏ nhất/lớn nhất: *min_element và *max_element."
+      ],
+      "solution": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    int n;\n    if (!(cin >> n)) return 0;\n    vector<long long> a(n);\n    for (long long &x : a) cin >> x;\n\n    long long tong = accumulate(a.begin(), a.end(), 0LL);\n    long long mn = *min_element(a.begin(), a.end());\n    long long mx = *max_element(a.begin(), a.end());\n\n    cout << tong << \" \" << mn << \" \" << mx << endl;\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

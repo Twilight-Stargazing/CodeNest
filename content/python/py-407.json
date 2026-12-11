@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Hàm nào trong scikit-learn dùng để chia dữ liệu thành tập train và test?",
+      "code_snippet": null,
+      "options": ["train_test_split", "split_data", "divide_train_test", "train_test"],
+      "correct_index": 0,
+      "explanation": "train_test_split nằm trong sklearn.model_selection, dùng để chia dữ liệu.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao phải chia dữ liệu thành tập train và test?",
+      "code_snippet": null,
+      "options": ["Để đánh giá mô hình trên dữ liệu chưa từng thấy", "Để giảm dung lượng dữ liệu", "Để tăng tốc huấn luyện", "Để xóa ngoại lệ"],
+      "correct_index": 0,
+      "explanation": "Đánh giá trên chính dữ liệu đã học sẽ lạc quan sai, cần tập test độc lập.",
+      "difficulty": 1
+    },
+    {
+      "question": "test_size=0.3 trong train_test_split nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["30% dữ liệu dùng để kiểm tra", "30% dữ liệu dùng để huấn luyện", "Chia thành 30 phần", "Chỉ lấy 30 mẫu"],
+      "correct_index": 0,
+      "explanation": "test_size là tỉ lệ dữ liệu dành cho tập test, ở đây là 30%.",
+      "difficulty": 1
+    },
+    {
+      "question": "Tham số random_state trong train_test_split có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Cố định cách chia để chạy lại cho kết quả giống nhau", "Chọn mô hình", "Đặt tỉ lệ test", "Xóa giá trị thiếu"],
+      "correct_index": 0,
+      "explanation": "random_state cố định hạt giống ngẫu nhiên, giúp kết quả tái lập được.",
+      "difficulty": 2
+    },
+    {
+      "question": "LinearRegression giải bài toán loại nào?",
+      "code_snippet": null,
+      "options": ["Hồi quy (dự đoán một giá trị số)", "Phân loại (dự đoán nhãn)", "Gom cụm", "Giảm chiều"],
+      "correct_index": 0,
+      "explanation": "LinearRegression dự đoán một giá trị liên tục, ví dụ giá nhà.",
+      "difficulty": 1
+    },
+    {
+      "question": "KNeighborsClassifier giải bài toán loại nào?",
+      "code_snippet": null,
+      "options": ["Phân loại (dự đoán nhãn rời rạc)", "Hồi quy giá trị liên tục", "Gom cụm", "Lọc nhiễu"],
+      "correct_index": 0,
+      "explanation": "KNeighborsClassifier dự đoán nhãn dựa trên phiếu của các hàng xóm gần nhất.",
+      "difficulty": 1
+    },
+    {
+      "question": "Phương thức fit() của mô hình làm gì?",
+      "code_snippet": null,
+      "options": ["Huấn luyện mô hình trên dữ liệu", "Dự đoán kết quả", "Chia dữ liệu", "Vẽ đồ thị"],
+      "correct_index": 0,
+      "explanation": "fit(X_train, y_train) cho mô hình học từ dữ liệu huấn luyện.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phương thức predict() của mô hình làm gì?",
+      "code_snippet": null,
+      "options": ["Dự đoán nhãn/giá trị cho dữ liệu mới", "Huấn luyện mô hình", "Chia dữ liệu", "Đo độ chính xác"],
+      "correct_index": 0,
+      "explanation": "predict trả về dự đoán cho các mẫu đầu vào, ví dụ trên X_test.",
+      "difficulty": 1
+    },
+    {
+      "question": "accuracy_score đo lường điều gì?",
+      "code_snippet": null,
+      "options": ["Tỉ lệ dự đoán đúng trong bài toán phân loại", "Sai số bình phương trung bình", "Độ lệch chuẩn", "Số giá trị thiếu"],
+      "correct_index": 0,
+      "explanation": "accuracy là tỉ lệ mẫu có nhãn dự đoán trùng nhãn thật, từ 0 đến 1.",
+      "difficulty": 2
+    },
+    {
+      "question": "MSE (mean squared error) dùng để đánh giá loại mô hình nào?",
+      "code_snippet": null,
+      "options": ["Hồi quy (sai số dự đoán giá trị số)", "Phân loại nhãn", "Gom cụm", "Làm sạch dữ liệu"],
+      "correct_index": 0,
+      "explanation": "MSE đo sai số bình phương trung bình giữa giá trị thật và dự đoán, dùng cho hồi quy.",
+      "difficulty": 2
+    },
+    {
+      "question": "Overfit nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Mô hình học thuộc cả nhiễu, tốt trên train nhưng kém trên test", "Mô hình học kém cả train lẫn test", "Mô hình chạy quá nhanh", "Mô hình thiếu dữ liệu"],
+      "correct_index": 0,
+      "explanation": "Overfit là học quá khớp với tập train nên không tổng quát hóa tốt.",
+      "difficulty": 2
+    },
+    {
+      "question": "Dấu hiệu nào cho thấy mô hình đang overfit?",
+      "code_snippet": null,
+      "options": ["Độ chính xác train rất cao nhưng test thấp hơn nhiều", "Train và test đều thấp như nhau", "Train thấp hơn test", "Cả hai đều bằng 1"],
+      "correct_index": 0,
+      "explanation": "Chênh lệch lớn giữa train (cao) và test (thấp) là dấu hiệu điển hình của overfit.",
+      "difficulty": 3
+    },
+    {
+      "question": "Underfit có đặc điểm gì?",
+      "code_snippet": null,
+      "options": ["Mô hình quá đơn giản, sai cả trên train và test", "Chỉ sai trên test", "Chỉ sai trên train", "Đạt độ chính xác tuyệt đối"],
+      "correct_index": 0,
+      "explanation": "Underfit là mô hình học chưa đủ, kém trên cả hai tập dữ liệu.",
+      "difficulty": 3
+    },
+    {
+      "question": "Tham số n_neighbors của KNeighborsClassifier có ý nghĩa gì?",
+      "code_snippet": null,
+      "options": ["Số hàng xóm gần nhất dùng để bỏ phiếu", "Số đặc trưng đầu vào", "Số lớp cần dự đoán", "Số vòng huấn luyện"],
+      "correct_index": 0,
+      "explanation": "k (n_neighbors) càng nhỏ càng dễ nhiễu, càng lớn càng dễ bỏ qua chi tiết cục bộ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong bài toán phân loại, stratify=y khi chia dữ liệu giúp gì?",
+      "code_snippet": null,
+      "options": ["Giữ tỉ lệ các lớp giống nhau ở train và test", "Chuẩn hóa dữ liệu", "Xóa ngoại lệ", "Chọn mô hình tốt hơn"],
+      "correct_index": 0,
+      "explanation": "stratify giữ phân bố nhãn đồng đều ở hai tập, tránh tập test thiếu lớp hiếm.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong học máy, X và y thường biểu diễn gì?",
+      "code_snippet": null,
+      "options": ["X là ma trận đặc trưng, y là nhãn cần dự đoán", "X là nhãn, y là đặc trưng", "Cả hai đều là nhãn", "Cả hai đều là đặc trưng"],
+      "correct_index": 0,
+      "explanation": "X chứa các thuộc tính đầu vào, y là giá trị/nhãn mục tiêu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Sau khi fit LinearRegression, model.coef_ và model.intercept_ là gì?",
+      "code_snippet": null,
+      "options": ["Hệ số góc và hệ số chặn của đường thẳng hồi quy", "Độ chính xác và sai số", "Số mẫu train và test", "Nhãn dự đoán"],
+      "correct_index": 0,
+      "explanation": "coef_ là hệ số góc a, intercept_ là hệ số chặn b trong y = a*x + b.",
+      "difficulty": 3
+    },
+    {
+      "question": "RMSE liên hệ với MSE thế nào?",
+      "code_snippet": null,
+      "options": ["RMSE là căn bậc hai của MSE, cùng đơn vị với y", "RMSE là bình phương của MSE", "RMSE bằng MSE chia đôi", "Không liên quan"],
+      "correct_index": 0,
+      "explanation": "Lấy căn của MSE đưa sai số về cùng đơn vị với biến mục tiêu, dễ diễn giải.",
+      "difficulty": 3
+    },
+    {
+      "question": "Thứ tự đúng của quy trình học máy cơ bản là gì?",
+      "code_snippet": null,
+      "options": ["Chia dữ liệu, tạo mô hình, fit, predict, đánh giá", "fit, predict, chia dữ liệu, đánh giá", "predict, fit, chia dữ liệu", "tạo mô hình, đánh giá, fit"],
+      "correct_index": 0,
+      "explanation": "Chia trước để tránh rò rỉ dữ liệu, rồi fit, predict và cuối cùng đánh giá.",
+      "difficulty": 2
+    },
+    {
+      "question": "load_iris trong sklearn dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Nạp bộ dữ liệu hoa iris có sẵn để luyện tập", "Huấn luyện mô hình hồi quy", "Vẽ đồ thị", "Chia dữ liệu"],
+      "correct_index": 0,
+      "explanation": "load_iris trả về bộ dữ liệu mẫu gồm 150 hoa với 4 đặc trưng và 3 loài.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Đo độ chính xác dự đoán",
+      "description": "Dòng đầu là danh sách nhãn thật, dòng thứ hai là danh sách nhãn dự đoán, các nhãn cách nhau bởi dấu cách và có cùng độ dài. Dùng accuracy_score của scikit-learn tính và in ra độ chính xác theo phần trăm với 2 chữ số thập phân.",
+      "test_cases": [
+        { "input": "1 1 0 0 1\n1 0 0 0 1", "expected_output": "80.00", "is_sample": true, "note": "Ví dụ mẫu 4/5 đúng" },
+        { "input": "0 1 2 1\n0 1 2 1", "expected_output": "100.00", "is_sample": true, "note": "Dự đoán đúng hoàn toàn" },
+        { "input": "1 0 1 0\n0 0 0 0", "expected_output": "50.00", "is_sample": false, "note": "Đúng một nửa" },
+        { "input": "2 0 2 2\n2 2 2 2", "expected_output": "75.00", "is_sample": false, "note": "Ba trên bốn đúng" }
+      ],
+      "hints": [
+        "Đọc hai dòng bằng input().split().",
+        "Dùng accuracy_score(y_true, y_pred) từ sklearn.metrics.",
+        "accuracy trả về tỉ lệ 0-1, nhân 100 rồi in bằng f-string với .2f."
+      ],
+      "solution": "from sklearn.metrics import accuracy_score\ny_true = input().split()\ny_pred = input().split()\nacc = accuracy_score(y_true, y_pred)\nprint(f'{acc * 100:.2f}')",
+      "difficulty": 2
+    }
+  ]
+}

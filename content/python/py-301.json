@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Lệnh nào dùng để cài đặt thư viện pygame?",
+      "code_snippet": null,
+      "options": ["pip install pygame", "pip install pygame2", "python install pygame", "pip get pygame"],
+      "correct_index": 0,
+      "explanation": "Tên gói trên PyPI là pygame, cài bằng pip install pygame.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào khởi tạo tất cả các module con của pygame?",
+      "code_snippet": null,
+      "options": ["pygame.init()", "pygame.start()", "pygame.setup()", "pygame.begin()"],
+      "correct_index": 0,
+      "explanation": "pygame.init() khởi tạo toàn bộ các module con như display, font, mixer.",
+      "difficulty": 1
+    },
+    {
+      "question": "pygame.display.set_mode((800, 600)) trả về giá trị gì?",
+      "code_snippet": null,
+      "options": ["Một Surface đại diện cho cửa sổ", "Một đối tượng Rect", "Một đối tượng Clock", "Giá trị True"],
+      "correct_index": 0,
+      "explanation": "set_mode() trả về một Surface đại diện màn hình cửa sổ để vẽ lên.",
+      "difficulty": 1
+    },
+    {
+      "question": "Sự kiện pygame.QUIT xảy ra khi nào?",
+      "code_snippet": null,
+      "options": ["Khi người dùng bấm nút đóng cửa sổ", "Khi người dùng bấm phím Esc", "Khi chương trình gọi pygame.quit()", "Khi cửa sổ mất tiêu điểm"],
+      "correct_index": 0,
+      "explanation": "pygame.QUIT được phát ra khi người dùng đóng cửa sổ bằng nút X.",
+      "difficulty": 1
+    },
+    {
+      "question": "clock.tick(60) làm gì?",
+      "code_snippet": null,
+      "options": ["Giới hạn vòng lặp tối đa 60 khung/giây và trả về số mili-giây kể từ lần gọi trước", "Vẽ 60 hình chữ nhật", "Tạo một cửa sổ 60 pixel", "Chờ đúng 60 giây"],
+      "correct_index": 0,
+      "explanation": "clock.tick(fps) giới hạn tốc độ vòng lặp ở fps khung/giây và trả về thời gian đã trôi qua tính bằng mili-giây.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau còn thiếu gì để cửa sổ có thể đóng được?",
+      "code_snippet": "while running:\n    screen.fill((0, 0, 0))\n    pygame.display.flip()",
+      "options": ["Vòng lặp for event in pygame.event.get() để bắt pygame.QUIT", "Lệnh pygame.quit()", "Lệnh clock.tick()", "Lệnh sys.exit()"],
+      "correct_index": 0,
+      "explanation": "Thiếu việc xử lý sự kiện. Không gọi pygame.event.get() thì sự kiện QUIT không bao giờ được đọc và cửa sổ bị đơ.",
+      "difficulty": 2
+    },
+    {
+      "question": "FPS là viết tắt của gì?",
+      "code_snippet": null,
+      "options": ["Frames Per Second (số khung hình mỗi giây)", "Fast Pixel System", "Frame Position Scale", "First Person Shooter"],
+      "correct_index": 0,
+      "explanation": "FPS là Frames Per Second, số khung hình được vẽ trong một giây.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong công thức dt = clock.tick(60) / 1000, delta time (dt) dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Làm chuyển động độc lập với FPS bằng cách nhân với vận tốc theo giây", "Đếm số khung hình đã vẽ", "Giới hạn FPS xuống 1000", "Xóa màn hình"],
+      "correct_index": 0,
+      "explanation": "dt là thời gian (giây) của khung hình vừa qua; nhân vận tốc với dt giúp tốc độ chuyển động nhất quán dù FPS thay đổi.",
+      "difficulty": 3
+    },
+    {
+      "question": "Tại sao mỗi vòng lặp game cần gọi pygame.event.get()?",
+      "code_snippet": null,
+      "options": ["Để lấy và xử lý các sự kiện; nếu không cửa sổ sẽ không phản hồi", "Để vẽ hình chữ nhật", "Để tải âm thanh", "Để giới hạn FPS"],
+      "correct_index": 0,
+      "explanation": "Sự kiện từ hệ điều hành phải được lấy ra và xử lý, nếu không hàng đợi đầy và cửa sổ bị treo.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong pygame, sprite là gì?",
+      "code_snippet": null,
+      "options": ["Một đối tượng trong game kèm ảnh và vị trí", "Một loại màu sắc", "Một lệnh vẽ đường thẳng", "Một định dạng file âm thanh"],
+      "correct_index": 0,
+      "explanation": "Sprite là một đối tượng game, thường gồm một Surface (image) và một Rect (vị trí).",
+      "difficulty": 2
+    },
+    {
+      "question": "Collision detection trong game nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Kiểm tra hai đối tượng có chồng lên nhau không", "Đếm số khung hình mỗi giây", "Đổi màu nền", "Đọc phím từ bàn phím"],
+      "correct_index": 0,
+      "explanation": "Collision detection là phát hiện va chạm, tức kiểm tra xem hai đối tượng có giao nhau không.",
+      "difficulty": 3
+    },
+    {
+      "question": "Sau khi vẽ xong mọi thứ trong khung hình, cần gọi gì để cập nhật màn hình?",
+      "code_snippet": null,
+      "options": ["pygame.display.flip() hoặc pygame.display.update()", "pygame.init()", "pygame.event.get()", "pygame.time.Clock()"],
+      "correct_index": 0,
+      "explanation": "flip() hoặc update() đẩy nội dung đã vẽ ra cửa sổ thật; không gọi thì màn hình không đổi.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau làm gì?",
+      "code_snippet": "for event in pygame.event.get():\n    if event.type == pygame.QUIT:\n        running = False",
+      "options": ["Thoát vòng lặp game khi người dùng đóng cửa sổ", "Vẽ một hình chữ nhật", "Đặt tiêu đề cửa sổ", "Tạo một sprite mới"],
+      "correct_index": 0,
+      "explanation": "Khi có sự kiện QUIT, biến running được đặt thành False và vòng lặp while running kết thúc.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nếu KHÔNG gọi clock.tick(), vòng lặp game sẽ chạy như thế nào?",
+      "code_snippet": null,
+      "options": ["Chạy nhanh hết mức có thể, ngốn CPU và FPS không ổn định", "Chạy đúng 60 FPS", "Dừng lại chờ người dùng", "Báo lỗi ngay lập tức"],
+      "correct_index": 0,
+      "explanation": "Không giới hạn thì vòng lặp chạy liên tục không nghỉ, khiến CPU tải cao và tốc độ game phụ thuộc máy.",
+      "difficulty": 3
+    },
+    {
+      "question": "pygame.display.set_caption() dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Đặt tiêu đề hiển thị trên thanh cửa sổ", "Đặt kích thước cửa sổ", "Đặt màu nền", "Đặt biểu tượng ổ cứng"],
+      "correct_index": 0,
+      "explanation": "set_caption() đặt chuỗi tiêu đề (caption) trên thanh tiêu đề của cửa sổ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để thoát chương trình sau khi kết thúc vòng lặp, người ta thường dùng thư viện nào?",
+      "code_snippet": null,
+      "options": ["sys (gọi sys.exit())", "math (gọi math.exit())", "os (gọi os.quit())", "random (gọi random.stop())"],
+      "correct_index": 0,
+      "explanation": "Thư viện chuẩn sys cung cấp sys.exit() để kết thúc chương trình gọn gàng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Với delta time tính bằng giây, công thức cập nhật vị trí nào đúng cho chuyển động theo vận tốc?",
+      "code_snippet": null,
+      "options": ["x = x + vx * dt", "x = x + vx", "x = x * dt", "x = vx / dt"],
+      "correct_index": 0,
+      "explanation": "Vị trí mới = vị trí cũ + vận tốc nhân thời gian: x += vx * dt khi vx tính bằng pixel/giây.",
+      "difficulty": 3
+    },
+    {
+      "question": "pygame.time.Clock() tạo ra đối tượng dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Đo thời gian và giới hạn FPS", "Vẽ đồng hồ lên màn hình", "Lưu điểm số", "Phát nhạc nền"],
+      "correct_index": 0,
+      "explanation": "Clock dùng để đo thời gian giữa các khung hình và giới hạn tốc độ vòng lặp qua tick().",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau tạo cửa sổ có kích thước bao nhiêu?",
+      "code_snippet": "WIDTH = 800\nHEIGHT = 600\nscreen = pygame.display.set_mode((WIDTH, HEIGHT))",
+      "options": ["Rộng 800, cao 600", "Rộng 600, cao 800", "Rộng 800x600 điểm ảnh nhưng vô hạn", "Vuông 800x800"],
+      "correct_index": 0,
+      "explanation": "set_mode() nhận cặp (rộng, cao), nên cửa sổ rộng 800 và cao 600 pixel.",
+      "difficulty": 3
+    },
+    {
+      "question": "pygame.quit() dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Tắt pygame và giải phóng tài nguyên", "Đóng một cửa sổ con", "Xóa toàn bộ sprite", "Tạm dừng game"],
+      "correct_index": 0,
+      "explanation": "pygame.quit() tắt các module pygame (display, font, mixer) và giải phóng tài nguyên hệ thống.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tính khung hình và thời gian mỗi khung",
+      "description": "Một game chạy ở FPS (khung/giây) cho trước. Đọc vào ba số nguyên fps và seconds (thời lượng chạy, đơn vị giây) trên hai dòng: dòng 1 là fps, dòng 2 là seconds. In ra hai dòng: (1) tổng số khung hình vẽ được trong seconds giây, (2) thời gian của một khung hình tính bằng mili-giây, làm tròn 2 chữ số thập phân.",
+      "test_cases": [
+        { "input": "60\n5", "expected_output": "300\n16.67", "is_sample": true, "note": "Ví dụ mẫu cơ bản 60 FPS" },
+        { "input": "30\n1", "expected_output": "30\n33.33", "is_sample": true, "note": "Ví dụ mẫu 30 FPS trong 1 giây" },
+        { "input": "144\n2", "expected_output": "288\n6.94", "is_sample": false, "note": "Màn hình tần số quét cao" },
+        { "input": "24\n10", "expected_output": "240\n41.67", "is_sample": false, "note": "FPS thấp kiểu điện ảnh" }
+      ],
+      "hints": [
+        "Đọc dữ liệu: fps = int(input()) rồi seconds = int(input()).",
+        "Tổng số khung hình bằng fps * seconds.",
+        "Thời gian một khung (mili-giây) bằng 1000 / fps, in với f\"{1000 / fps:.2f}\"."
+      ],
+      "solution": "fps = int(input())\nseconds = int(input())\nprint(fps * seconds)\nprint(f\"{1000 / fps:.2f}\")",
+      "difficulty": 1
+    }
+  ]
+}

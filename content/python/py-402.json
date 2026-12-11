@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([10, 20, 30, 40, 50])\nprint(a[1:4])",
+      "options": ["[20 30 40]", "[10 20 30]", "[20 30 40 50]", "[30 40]"],
+      "correct_index": 0,
+      "explanation": "Cắt từ vị trí 1 đến trước 4 (không gồm 4) nên được [20 30 40].",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\nm = np.array([[1, 2, 3], [4, 5, 6]])\nprint(m[0, 1])",
+      "options": ["2", "4", "1", "5"],
+      "correct_index": 0,
+      "explanation": "m[hàng, cột] với hàng 0, cột 1 cho phần tử 2.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([10, 20, 30, 40, 50])\nprint(a[::2])",
+      "options": ["[10 30 50]", "[10 20 30]", "[20 40]", "[50 40 30 20 10]"],
+      "correct_index": 0,
+      "explanation": "Bước nhảy 2 lấy các vị trí 0, 2, 4 nên được [10 30 50].",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([1, 2, 3, 4])\nprint(a[::-1])",
+      "options": ["[4 3 2 1]", "[1 2 3 4]", "[4 1]", "Lỗi cú pháp"],
+      "correct_index": 0,
+      "explanation": "Bước nhảy -1 đảo ngược mảng thành [4 3 2 1].",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\nm = np.array([[1, 2, 3], [4, 5, 6]])\nprint(m[:, 0])",
+      "options": ["[1 4]", "[1 2 3]", "[1 2]", "[4 5 6]"],
+      "correct_index": 0,
+      "explanation": "Dấu hai chấm lấy tất cả hàng, chỉ số 0 lấy cột đầu tiên nên được [1 4].",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([5, 12, 7, 30, 2])\nprint(a[a > 6])",
+      "options": ["[12  7 30]", "[5 2]", "[12 30]", "[7 30]"],
+      "correct_index": 0,
+      "explanation": "Boolean indexing giữ các phần tử lớn hơn 6: 12, 7, 30 theo đúng thứ tự.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để kết hợp nhiều điều kiện khi lọc mảng NumPy, nên dùng các toán tử nào?",
+      "code_snippet": null,
+      "options": ["& và | và ~", "and và or và not", "&& và ||", "+ và -"],
+      "correct_index": 0,
+      "explanation": "Phải dùng & (và), | (hoặc), ~ (phủ định) theo từng phần tử, kèm ngoặc; and/or của Python sẽ báo lỗi.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([5, 12, 7, 30, 2])\nprint(a[(a > 5) & (a < 20)])",
+      "options": ["[12  7]", "[5 12 7]", "[30]", "[12  7 30]"],
+      "correct_index": 0,
+      "explanation": "Chỉ giữ phần tử vừa lớn hơn 5 vừa nhỏ hơn 20: 12 và 7.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([1, 2, 3])\nprint(a + 10)",
+      "options": ["[11 12 13]", "[1 2 3 10]", "[10 20 30]", "Lỗi shape"],
+      "correct_index": 0,
+      "explanation": "Số vô hướng 10 được broadcasting cộng vào từng phần tử.",
+      "difficulty": 1
+    },
+    {
+      "question": "Phép cộng mảng shape (2, 3) với mảng shape (3,) cho kết quả shape nào?",
+      "code_snippet": null,
+      "options": ["(2, 3)", "(3,)", "(2,)", "Lỗi không tương thích"],
+      "correct_index": 0,
+      "explanation": "Chiều cuối cùng 3 khớp nhau; mảng (3,) được kéo dài theo từng hàng nên kết quả giữ shape (2, 3).",
+      "difficulty": 3
+    },
+    {
+      "question": "Phép cộng mảng shape (2, 3) với mảng shape (4,) sẽ thế nào?",
+      "code_snippet": null,
+      "options": ["Báo lỗi vì 3 khác 4", "Cho kết quả shape (2, 4)", "Tự bỏ phần tử thừa", "Cho kết quả shape (2, 3, 4)"],
+      "correct_index": 0,
+      "explanation": "Broadcasting yêu cầu hai chiều bằng nhau hoặc một trong hai bằng 1; 3 và 4 không thỏa nên báo lỗi.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.arange(6)\nprint(a.reshape(2, 3))",
+      "options": ["[[0 1 2]\n [3 4 5]]", "[[0 3]\n [1 4]\n [2 5]]", "[0 1 2 3 4 5]", "Lỗi shape"],
+      "correct_index": 0,
+      "explanation": "reshape(2, 3) xếp lại 6 phần tử thành 2 hàng 3 cột mà không đổi dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong a.reshape(2, -1), giá trị -1 có ý nghĩa gì?",
+      "code_snippet": null,
+      "options": ["NumPy tự suy ra chiều còn lại", "Xóa một chiều", "Đảo ngược mảng", "Báo lỗi"],
+      "correct_index": 0,
+      "explanation": "-1 yêu cầu NumPy tự tính chiều đó từ tổng số phần tử.",
+      "difficulty": 2
+    },
+    {
+      "question": "Mảng m có shape (2, 3). m.T có shape là gì?",
+      "code_snippet": null,
+      "options": ["(3, 2)", "(2, 3)", "(6,)", "(2, 3, 1)"],
+      "correct_index": 0,
+      "explanation": "Phép chuyển vị đổi hàng và cột nên shape đổi từ (2, 3) thành (3, 2).",
+      "difficulty": 2
+    },
+    {
+      "question": "Với mảng 2 chiều, m.sum(axis=0) thực hiện điều gì?",
+      "code_snippet": null,
+      "options": ["Cộng gộp theo hàng, cho tổng mỗi cột", "Cộng gộp theo cột, cho tổng mỗi hàng", "Cộng tất cả phần tử", "Sắp xếp mảng"],
+      "correct_index": 0,
+      "explanation": "axis=0 là chiều hàng bị gộp mất, nên kết quả là tổng từng cột.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\nm = np.array([[1, 2, 3], [4, 5, 6]])\nprint(m.sum(axis=1))",
+      "options": ["[ 6 15]", "[5 7 9]", "21", "[1 5]"],
+      "correct_index": 0,
+      "explanation": "axis=1 gộp theo cột, cho tổng từng hàng: 1+2+3=6 và 4+5+6=15.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([1, 2, 3, 4])\nsub = a[1:3]\nsub[0] = 99\nprint(a)",
+      "options": ["[ 1 99  3  4]", "[1 99 3 4] nhưng a không đổi", "[1 2 3 4]", "[ 1  2 99  4]"],
+      "correct_index": 0,
+      "explanation": "Cắt mảng trả về view; sửa view cũng sửa mảng gốc nên a[1] thành 99.",
+      "difficulty": 3
+    },
+    {
+      "question": "Muốn có bản sao độc lập của một lát cắt mảng, dùng cách nào?",
+      "code_snippet": null,
+      "options": ["a[1:3].copy()", "a[1:3]", "a[1:3].view()", "np.slice(a)"],
+      "correct_index": 0,
+      "explanation": "copy() tạo mảng mới độc lập, còn lát cắt thường là view dùng chung dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([5, 12, 7])\nprint(np.where(a > 6, a, 0))",
+      "options": ["[ 0 12  7]", "[5 0 7]", "[1 0 0]", "[12 7]"],
+      "correct_index": 0,
+      "explanation": "np.where giữ a khi điều kiện đúng, thay 0 khi sai: 5 thành 0, còn 12 và 7 giữ nguyên.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "import numpy as np\na = np.array([5, 12, 7, 30, 2])\na[a > 10] = 0\nprint(a)",
+      "options": ["[5 0 7 0 2]", "[0 0 0 0 0]", "[5 12 7 30 2]", "[0 12 0 30 0]"],
+      "correct_index": 0,
+      "explanation": "Gán theo mặt nạ boolean: chỉ các phần tử lớn hơn 10 (12 và 30) bị đổi thành 0.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Lọc phần tử lớn hơn trung bình",
+      "description": "Đọc một dòng gồm nhiều số nguyên cách nhau bởi dấu cách. In ra trung bình cộng (2 chữ số thập phân) rồi đến các số lớn hơn trung bình, cách nhau bởi dấu cách (giữ nguyên thứ tự).",
+      "test_cases": [
+        { "input": "1 2 3 4 5", "expected_output": "3.00\n4 5", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "2 4 6", "expected_output": "4.00\n6", "is_sample": true, "note": "Chỉ một phần tử vượt trung bình" },
+        { "input": "1 2 3 4", "expected_output": "2.50\n3 4", "is_sample": false, "note": "Trung bình là số thập phân" },
+        { "input": "10 1", "expected_output": "5.50\n10", "is_sample": false, "note": "Trường hợp hai phần tử lệch nhau" }
+      ],
+      "hints": [
+        "Tạo mảng số nguyên: np.array(input().split(), dtype=int).",
+        "Dùng a.mean() để có trung bình.",
+        "Dùng boolean indexing a[a > trung_binh] rồi nối chuỗi bằng ' '.join(...)."
+      ],
+      "solution": "import numpy as np\na = np.array(input().split(), dtype=int)\nm = a.mean()\nprint(f'{m:.2f}')\nprint(' '.join(str(x) for x in a[a > m]))",
+      "difficulty": 2
+    }
+  ]
+}

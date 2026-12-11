@@ -1,0 +1,182 @@
+{
+  "quizzes": [
+    {
+      "question": "Theo quy ước của Flask, template Jinja2 được đặt trong thư mục nào?",
+      "code_snippet": null,
+      "options": ["static/", "templates/", "views/", "html/"],
+      "correct_index": 1,
+      "explanation": "Flask tìm template trong thư mục templates/ theo quy ước mặc định.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào dùng để render một template và truyền biến vào?",
+      "code_snippet": null,
+      "options": ["render_template()", "load_template()", "make_response()", "template()"],
+      "correct_index": 0,
+      "explanation": "render_template('x.html', ...) tìm file trong templates/ và truyền các biến cho template.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cú pháp nào dùng để IN giá trị của biến trong Jinja2?",
+      "code_snippet": null,
+      "options": ["{% ten %}", "{{ ten }}", "<%= ten %>", "$(ten)"],
+      "correct_index": 1,
+      "explanation": "{{ }} dùng để in giá trị; {% %} dùng cho câu lệnh điều khiển.",
+      "difficulty": 1
+    },
+    {
+      "question": "Thẻ nào kết thúc một khối {% for %} trong Jinja2?",
+      "code_snippet": null,
+      "options": ["{% endfor %}", "{% done %}", "{% end %}", "{% stop %}"],
+      "correct_index": 0,
+      "explanation": "Mỗi khối {% for %} phải được đóng bằng {% endfor %}.",
+      "difficulty": 1
+    },
+    {
+      "question": "Thẻ nào kết thúc một khối {% if ... %}?",
+      "code_snippet": null,
+      "options": ["{% endif %}", "{% end %}", "{% close %}", "{% endwith %}"],
+      "correct_index": 0,
+      "explanation": "Khối {% if %} phải đóng bằng {% endif %} (có thể có {% elif %} và {% else %} ở giữa).",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong template con, câu lệnh nào để kế thừa từ base.html?",
+      "code_snippet": null,
+      "options": ["{% include \"base.html\" %}", "{% extends \"base.html\" %}", "{% import \"base.html\" %}", "{% use \"base.html\" %}"],
+      "correct_index": 1,
+      "explanation": "{% extends \"base.html\" %} báo template con kế thừa cấu trúc từ base.html.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cặp thẻ nào định nghĩa một vùng có thể ghi đè ở template con?",
+      "code_snippet": null,
+      "options": ["{% section %}{% endsection %}", "{% block name %}{% endblock %}", "{% part %}{% endpart %}", "{% slot %}{% endslot %}"],
+      "correct_index": 1,
+      "explanation": "{% block name %}...{% endblock %} định nghĩa vùng có thể bị template con ghi đè.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm url_for trong template dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Sinh URL dựa trên tên hàm view", "Tải file lên server", "Chuyển hướng trang", "Kết nối database"],
+      "correct_index": 0,
+      "explanation": "url_for('ten_view') sinh đường dẫn URL tương ứng với hàm view có tên đó.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để trỏ tới file static/style.css trong template, biểu thức nào đúng?",
+      "code_snippet": null,
+      "options": ["{{ url_for('static', filename='style.css') }}", "{{ '/static/style.css' }}", "{{ static('style.css') }}", "{{ url_for('style.css') }}"],
+      "correct_index": 0,
+      "explanation": "url_for('static', filename='style.css') là cách chuẩn để tham chiếu tài nguyên tĩnh.",
+      "difficulty": 2
+    },
+    {
+      "question": "Biến loop.index trong vòng lặp Jinja2 bắt đầu đếm từ giá trị nào?",
+      "code_snippet": null,
+      "options": ["0", "1", "-1", "Không tồn tại loop.index"],
+      "correct_index": 1,
+      "explanation": "loop.index đếm từ 1; loop.index0 mới bắt đầu từ 0.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn template sau in ra gì với diem = 7?",
+      "code_snippet": "{% if diem >= 8 %}A{% elif diem >= 5 %}B{% else %}C{% endif %}",
+      "options": ["A", "B", "C", "AB"],
+      "correct_index": 1,
+      "explanation": "7 không >= 8 nhưng >= 5, nên in 'B'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Mặc định Jinja2 làm gì với dữ liệu khi in bằng {{ }}?",
+      "code_snippet": null,
+      "options": ["Chèn HTML thô", "Tự escape HTML để chống XSS", "Xoá dữ liệu", "Mã hoá base64"],
+      "correct_index": 1,
+      "explanation": "Jinja2 mặc định auto-escape để tránh chèn mã HTML độc hại (XSS).",
+      "difficulty": 2
+    },
+    {
+      "question": "Filter nào chuyển một chuỗi thành chữ hoa trong Jinja2?",
+      "code_snippet": null,
+      "options": ["|uppercase", "|upper", "|capital", "|toUpper"],
+      "correct_index": 1,
+      "explanation": "Filter upper viết hoa toàn bộ chuỗi: {{ ten | upper }}.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khối {% else %} bên trong {% for %} chạy khi nào?",
+      "code_snippet": null,
+      "options": ["Luôn chạy sau vòng lặp", "Khi danh sách rỗng", "Khi danh sách có phần tử", "Không bao giờ chạy"],
+      "correct_index": 1,
+      "explanation": "Nhánh {% else %} của {% for %} chỉ chạy khi danh sách rỗng (không lặp lần nào).",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong template con, hàm nào giữ lại nội dung gốc của block cha?",
+      "code_snippet": null,
+      "options": ["parent()", "super()", "base()", "origin()"],
+      "correct_index": 1,
+      "explanation": "{{ super() }} chèn nội dung của block tương ứng ở template cha.",
+      "difficulty": 3
+    },
+    {
+      "question": "Truy cập /post/5 sinh link bằng câu lệnh nào (route có biến post_id)?",
+      "code_snippet": null,
+      "options": ["url_for('show_post', post_id=5)", "url_for('show_post', 5)", "url_for('/post/5')", "url_for('post_id=5')"],
+      "correct_index": 0,
+      "explanation": "Với route có biến, truyền giá trị theo tên tham số: url_for('show_post', post_id=5).",
+      "difficulty": 2
+    },
+    {
+      "question": "Thư mục static/ trong Flask dùng để chứa gì?",
+      "code_snippet": null,
+      "options": ["File template HTML", "Tài nguyên tĩnh như CSS, JS, ảnh", "Cấu hình database", "Log của server"],
+      "correct_index": 1,
+      "explanation": "static/ chứa tài nguyên tĩnh phục vụ trực tiếp cho trình duyệt: CSS, JavaScript, ảnh.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao nên dùng url_for thay vì viết cứng đường dẫn '/post/5' trong template?",
+      "code_snippet": null,
+      "options": ["Vì viết cứng không chạy được", "Vì khi đổi route, link tự cập nhật", "Vì url_for nhanh hơn", "Vì url_for mã hoá URL"],
+      "correct_index": 1,
+      "explanation": "url_for sinh URL từ tên view, nên khi thay đổi cấu trúc route mọi link vẫn đúng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn template sau in ra gì khi items = []?",
+      "code_snippet": "{% for x in items %}{{ x }}{% else %}Trống{% endfor %}",
+      "options": ["Chuỗi rỗng", "Trống", "Lỗi vì danh sách rỗng", "items"],
+      "correct_index": 1,
+      "explanation": "Danh sách rỗng nên vòng lặp không chạy, nhánh {% else %} in 'Trống'.",
+      "difficulty": 3
+    },
+    {
+      "question": "Câu lệnh render_template('index.html', ten='An') làm gì với biến ten?",
+      "code_snippet": null,
+      "options": ["Ghi ten ra file", "Đưa ten thành biến dùng được trong template", "Tạo route '/ten'", "Lưu ten vào database"],
+      "correct_index": 1,
+      "explanation": "Các tham số đặt tên được truyền vào template và truy cập bằng {{ ten }}.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Sinh HTML danh sách",
+      "description": "Đọc một dòng gồm các tên cách nhau bởi dấu cách. Sinh HTML cho danh sách (giống kết quả của một template Jinja2 dùng {% for %} và {% else %}): nếu có tên, in '<ul>', rồi mỗi tên một dòng '<li>ten</li>', rồi '</ul>'; nếu không có tên nào, in '<p>Trống</p>'.",
+      "test_cases": [
+        { "input": "An Bình", "expected_output": "<ul>\n<li>An</li>\n<li>Bình</li>\n</ul>", "is_sample": true, "note": "Hai phần tử" },
+        { "input": "Nam", "expected_output": "<ul>\n<li>Nam</li>\n</ul>", "is_sample": true, "note": "Một phần tử" },
+        { "input": " ", "expected_output": "<p>Trống</p>", "is_sample": false, "note": "Chỉ có khoảng trắng nên danh sách rỗng" }
+      ],
+      "hints": [
+        "Đọc danh sách tên bằng input().split().",
+        "Nếu danh sách rỗng, in '<p>Trống</p>'.",
+        "Ngược lại: in '<ul>', lặp qua từng tên in '<li>' + ten + '</li>', rồi in '</ul>'."
+      ],
+      "solution": "names = input().split()\nif names:\n    print('<ul>')\n    for n in names:\n        print('<li>%s</li>' % n)\n    print('</ul>')\nelse:\n    print('<p>Trống</p>')",
+      "difficulty": 2
+    }
+  ]
+}

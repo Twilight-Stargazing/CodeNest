@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Kết quả của biểu thức 17 // 5 trong Python là gì?",
+      "code_snippet": null,
+      "options": ["2", "3", "3.4", "2.4"],
+      "correct_index": 2,
+      "explanation": "Toán tử // là chia lấy phần nguyên: 17 / 5 = 3.4 nên 17 // 5 = 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(2 ** 3 ** 2)",
+      "options": ["64", "512", "12", "36"],
+      "correct_index": 1,
+      "explanation": "Lũy thừa kết hợp phải (right-associative): 2 ** (3 ** 2) = 2 ** 9 = 512.",
+      "difficulty": 3
+    },
+    {
+      "question": "Kiểu dữ liệu mà hàm input() luôn trả về là gì?",
+      "code_snippet": null,
+      "options": ["int", "float", "str", "Tùy vào dữ liệu người dùng nhập"],
+      "correct_index": 2,
+      "explanation": "input() luôn trả về chuỗi (str), kể cả khi người dùng gõ số.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = 7\nb = 2\nprint(a / b)",
+      "options": ["3", "3.5", "3.0", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Toán tử / luôn trả về số thực: 7 / 2 = 3.5.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(5 == 5.0)",
+      "options": ["True", "False", "Lỗi TypeError", "5.0"],
+      "correct_index": 0,
+      "explanation": "Python so sánh giá trị số học nên 5 == 5.0 là True.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào đọc hai số nguyên a và b từ cùng một dòng cách nhau bởi dấu cách?",
+      "code_snippet": null,
+      "options": ["a, b = input().split()", "a, b = int(input())", "a, b = map(int, input().split())", "a = b = input().split()"],
+      "correct_index": 2,
+      "explanation": "input().split() tách thành các chuỗi, map(int, ...) chuyển từng phần sang int rồi gán cho a, b.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"A\", \"B\", \"C\", sep=\"-\")",
+      "options": ["A B C", "A-B-C", "A,B,C", "ABC"],
+      "correct_index": 1,
+      "explanation": "Tham số sep quy định dấu phân cách giữa các giá trị: A-B-C.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "name = \"An\"\nscore = 7.456\nprint(f\"{score:.1f}\")",
+      "options": ["7.456", "7.5", "7.4", "7.46"],
+      "correct_index": 1,
+      "explanation": "Định dạng .1f làm tròn tới 1 chữ số thập phân: 7.456 -> 7.5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kết quả của 10 % 4 là gì?",
+      "code_snippet": null,
+      "options": ["2", "2.5", "0", "1"],
+      "correct_index": 0,
+      "explanation": "Toán tử % là chia lấy dư: 10 chia 4 được 2 dư 2.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(not (3 > 5) and True)",
+      "options": ["True", "False", "None", "Lỗi cú pháp"],
+      "correct_index": 0,
+      "explanation": "3 > 5 là False, not False là True, True and True là True.",
+      "difficulty": 2
+    },
+    {
+      "question": "Biểu thức nào sau đây cho giá trị True?",
+      "code_snippet": null,
+      "options": ["3 > 5", "\"a\" > \"b\"", "10 // 3 == 3", "10 / 3 == 3"],
+      "correct_index": 2,
+      "explanation": "10 // 3 = 3 nên biểu thức đúng. 10 / 3 = 3.333... khác 3; \"a\" < \"b\" theo bảng mã.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 5\nx += 3\nx *= 2\nprint(x)",
+      "options": ["16", "13", "11", "10"],
+      "correct_index": 0,
+      "explanation": "x = 5 + 3 = 8, sau đó x = 8 * 2 = 16.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để in ra chuỗi \"10 + 20 = 30\" từ hai biến a = 10 và b = 20, cách nào đúng và gọn nhất?",
+      "code_snippet": null,
+      "options": ["print(a + b)", "print(f\"{a} + {b} = {a + b}\")", "print(\"a + b = a + b\")", "print(a, \"+\", b, \"=\", a + b, sep=\"\")"],
+      "correct_index": 1,
+      "explanation": "f-string cho phép nhúng trực tiếp biến và biểu thức vào chuỗi, ngắn gọn và dễ đọc.",
+      "difficulty": 1
+    },
+    {
+      "question": "Kết quả của \"3\" + \"4\" trong Python là gì?",
+      "code_snippet": null,
+      "options": ["7", "\"34\"", "34", "Lỗi TypeError"],
+      "correct_index": 1,
+      "explanation": "Toán tử + giữa hai chuỗi thực hiện phép nối chuỗi: \"3\" + \"4\" = \"34\".",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau gây ra lỗi gì?",
+      "code_snippet": "age = input()\nprint(age + 1)",
+      "options": ["Không lỗi", "TypeError: can only concatenate str to str", "ValueError", "NameError"],
+      "correct_index": 1,
+      "explanation": "input() trả về str, không thể cộng str với int. Cần int(input()) trước.",
+      "difficulty": 1
+    },
+    {
+      "question": "Giá trị của biểu thức bool(0) or bool(\"0\") là gì?",
+      "code_snippet": null,
+      "options": ["True", "False", "0", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "bool(0) là False, bool(\"0\") là True (chuỗi không rỗng), nên False or True = True.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì khi người dùng nhập 12?",
+      "code_snippet": "n = int(input())\nprint(n * 2)",
+      "options": ["1212", "24", "\"1212\"", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "int(\"12\") = 12, rồi 12 * 2 = 24.",
+      "difficulty": 1
+    },
+    {
+      "question": "Tham số end trong print dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Chọn dấu phân cách giữa các giá trị", "Chọn ký tự in ở cuối (thay cho xuống dòng)", "Giới hạn số ký tự in", "Tắt xuống dòng vĩnh viễn"],
+      "correct_index": 1,
+      "explanation": "end quy định ký tự in sau giá trị cuối cùng, mặc định là \\n.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(1)\nprint(2, end=\" \")\nprint(3)",
+      "options": ["1\\n2 3", "1 2 3 trên ba dòng", "1\\n2 3 trên ba dòng", "1 2 3"],
+      "correct_index": 0,
+      "explanation": "print(1) xuống dòng; print(2, end=' ') không xuống dòng mà thêm dấu cách; print(3) in tiếp rồi xuống dòng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Để tính trung bình cộng của a và b (cả hai là số nguyên) và luôn nhận kết quả thập phân, nên viết thế nào?",
+      "code_snippet": null,
+      "options": ["(a + b) // 2", "(a + b) / 2", "a / 2 + b // 2", "int((a + b) / 2)"],
+      "correct_index": 1,
+      "explanation": "Phép / luôn cho kết quả float, đúng cho trung bình cộng. Phép // sẽ cắt phần thập phân.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tổng, hiệu, tích, thương",
+      "description": "Đọc hai số nguyên $a$ và $b$ trên cùng một dòng cách nhau bởi dấu cách. In ra lần lượt tổng, hiệu, tích và thương (phép chia thực) của chúng, mỗi kết quả trên một dòng. Thương in với 2 chữ số thập phân.",
+      "test_cases": [
+        { "input": "6 3", "expected_output": "9\n3\n18\n2.00", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "1 1", "expected_output": "2\n0\n1\n1.00", "is_sample": true, "note": "Ví dụ mẫu hai số bằng nhau" },
+        { "input": "7 2", "expected_output": "9\n5\n14\n3.50", "is_sample": false, "note": "Trường hợp biên: chia không hết" },
+        { "input": "-4 5", "expected_output": "1\n-9\n-20\n-0.80", "is_sample": false, "note": "Trường hợp đặc biệt: có số âm" }
+      ],
+      "hints": [
+        "Đọc dữ liệu: a, b = map(int, input().split())",
+        "Thương dùng phép / để lấy phần thập phân.",
+        "In thương với f\"{a / b:.2f}\"."
+      ],
+      "solution": "a, b = map(int, input().split())\nprint(a + b)\nprint(a - b)\nprint(a * b)\nprint(f\"{a / b:.2f}\")",
+      "difficulty": 1
+    }
+  ]
+}

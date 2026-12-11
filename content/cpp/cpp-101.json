@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Hàm nào là điểm bắt đầu thực thi bắt buộc của một chương trình C++?",
+      "code_snippet": null,
+      "options": ["start()", "main()", "run()", "init()"],
+      "correct_index": 1,
+      "explanation": "Trong C++, hàm main() là điểm khởi đầu bắt buộc của mọi chương trình thực thi.",
+      "difficulty": 1
+    },
+    {
+      "question": "Lệnh nào sau đây dùng để in chuỗi ra màn hình trong C++?",
+      "code_snippet": null,
+      "options": ["cin >> text;", "cout << text;", "print(text);", "System.out.println(text);"],
+      "correct_index": 1,
+      "explanation": "Toán tử chèn << kết hợp với đối tượng luồng cout được dùng để xuất dữ liệu ra màn hình.",
+      "difficulty": 1
+    },
+    {
+      "question": "Thư viện tiêu chuẩn nào cần được nhúng để sử dụng cout và cin trong C++?",
+      "code_snippet": null,
+      "options": ["<stdio.h>", "<iostream>", "<stdlib.h>", "<stream>"],
+      "correct_index": 1,
+      "explanation": "Thư viện <iostream> cung cấp các luồng nhập/xuất tiêu chuẩn như cin, cout, cerr.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau sẽ in ra gì?",
+      "code_snippet": "int a = 5;\ncout << ++a << ' ' << a;",
+      "options": ["5 5", "6 6", "5 6", "6 5"],
+      "correct_index": 1,
+      "explanation": "Tiền tố ++a tăng giá trị của a lên 6 trước khi in ra, nên cả hai lần đọc đều là 6.",
+      "difficulty": 2
+    },
+    {
+      "question": "Ký tự kết thúc một câu lệnh đơn trong C++ là gì?",
+      "code_snippet": null,
+      "options": [": (dấu hai chấm)", ". (dấu chấm)", "; (dấu chấm phẩy)", ", (dấu phẩy)"],
+      "correct_index": 2,
+      "explanation": "Mọi câu lệnh đơn trong C++ đều phải kết thúc bằng dấu chấm phẩy ';'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong C++, chỉ thị #include <iostream> thuộc loại nào?",
+      "code_snippet": null,
+      "options": ["Chỉ thị tiền xử lý (preprocessor directive)", "Câu lệnh gán giá trị", "Khai báo biến toàn cục", "Chú thích nhiều dòng"],
+      "correct_index": 0,
+      "explanation": "#include là chỉ thị tiền xử lý, được xử lý trước khi biên dịch để nhúng nội dung thư viện vào chương trình.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vai trò của câu lệnh using namespace std; trong chương trình C++ là gì?",
+      "code_snippet": null,
+      "options": ["Cho phép viết ngắn gọn cout thay vì std::cout", "Nhúng thư viện iostream vào chương trình", "Khai báo hàm main bắt buộc phải có", "Kết thúc chương trình và trả về 0"],
+      "correct_index": 0,
+      "explanation": "using namespace std cho phép dùng các tên trong không gian tên chuẩn mà không cần viết tiền tố std::.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cặp dấu nào dùng để bao quanh một khối lệnh trong C++?",
+      "code_snippet": null,
+      "options": ["{ }", "( )", "[ ]", "< >"],
+      "correct_index": 0,
+      "explanation": "Khối lệnh trong C++ được bao quanh bởi cặp ngoặc nhọn { }.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách viết chú thích trên một dòng trong C++ là gì?",
+      "code_snippet": null,
+      "options": ["// nội dung", "# nội dung", "<!-- nội dung -->", "** nội dung"],
+      "correct_index": 0,
+      "explanation": "Hai dấu gạch chéo // bắt đầu một chú thích kéo dài đến hết dòng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh nào in ra chuỗi Hello rồi xuống dòng?",
+      "code_snippet": null,
+      "options": ["cout << \"Hello\" << endl;", "cin >> \"Hello\";", "print(\"Hello\");", "cout << endl << endl;"],
+      "correct_index": 0,
+      "explanation": "cout << chuỗi kết hợp với endl sẽ in chuỗi ra màn hình rồi xuống dòng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh return 0; ở cuối hàm main() báo hiệu điều gì?",
+      "code_snippet": null,
+      "options": ["Chương trình kết thúc thành công", "Chương trình gặp lỗi nghiêm trọng", "Hàm main không được gọi", "Vòng lặp bên trong dừng lại"],
+      "correct_index": 0,
+      "explanation": "Giá trị trả về 0 từ main báo cho hệ điều hành rằng chương trình kết thúc thành công.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau mắc lỗi gì?",
+      "code_snippet": "int main() {\n    cout << \"Hi\"\n    return 0;\n}",
+      "options": ["Thiếu dấu chấm phẩy sau câu lệnh cout", "Thiếu hàm return", "Sai tên thư viện iostream", "Không được dùng ngoặc nhọn"],
+      "correct_index": 0,
+      "explanation": "Mỗi câu lệnh trong C++ phải kết thúc bằng dấu chấm phẩy, câu lệnh cout ở đây thiếu dấu ';'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 3;\ncout << a++ << ' ' << a;",
+      "options": ["3 4", "4 4", "3 3", "4 3"],
+      "correct_index": 0,
+      "explanation": "Hậu tố a++ trả về giá trị cũ (3) rồi mới tăng a lên 4, nên in ra '3 4'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nếu không có using namespace std;, muốn dùng cout ta phải viết thế nào?",
+      "code_snippet": null,
+      "options": ["std::cout", "iostream::cout", "namespace::cout", "std.cout"],
+      "correct_index": 0,
+      "explanation": "Không có using namespace std thì phải viết đầy đủ std::cout để chỉ rõ cout thuộc không gian tên chuẩn.",
+      "difficulty": 2
+    },
+    {
+      "question": "endl khác gì so với ký tự \"\\n\" khi in bằng cout?",
+      "code_snippet": null,
+      "options": ["endl xuống dòng và xóa bộ đệm, \\n chỉ xuống dòng", "Hai cách hoàn toàn giống nhau", "endl in ra dòng chữ endl", "\\n xóa bộ đệm còn endl thì không"],
+      "correct_index": 0,
+      "explanation": "endl vừa xuống dòng vừa xóa (flush) bộ đệm, còn \"\\n\" chỉ chèn ký tự xuống dòng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Chuỗi ký tự nào tạo ra một ký tự xuống dòng khi in ra màn hình?",
+      "code_snippet": null,
+      "options": ["\"\\n\"", "\"n\"", "\"newline\"", "\"endl\""],
+      "correct_index": 0,
+      "explanation": "\\n là ký tự thoát (escape sequence) biểu diễn ký tự xuống dòng trong C++.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 10;\n{ int x = 5; cout << x << ' '; }\ncout << x;",
+      "options": ["5 10", "10 10", "5 5", "10 5"],
+      "correct_index": 0,
+      "explanation": "Biến x khai báo trong khối chỉ có tác dụng trong khối đó nên in ra 5; sau khối, x bên ngoài vẫn là 10.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau vì sao không biên dịch được?",
+      "code_snippet": "#include <iostream>\nint main() {\n    cout << \"Test\";\n    return 0;\n}",
+      "options": ["Thiếu using namespace std; nên cout không được nhận diện", "Thiếu dấu chấm phẩy sau cout", "Hàm main phải trả về void", "Thiếu từ khóa return"],
+      "correct_index": 0,
+      "explanation": "Không có using namespace std; hay tiền tố std::, trình biên dịch không biết cout là gì và báo lỗi.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra kết quả thế nào?",
+      "code_snippet": "cout << 1 << ' ' << 2 << endl << 3;",
+      "options": ["1 2\n3", "1 2 3", "123", "1 2 endl 3"],
+      "correct_index": 0,
+      "explanation": "Chương trình in 1, dấu cách, 2, rồi endl xuống dòng, sau đó in 3 ở dòng mới.",
+      "difficulty": 3
+    },
+    {
+      "question": "Thứ tự đúng khi viết một chương trình C++ cơ bản là?",
+      "code_snippet": null,
+      "options": ["#include <iostream>; using namespace std; int main() {...}", "int main() {...}; #include <iostream>; using namespace std;", "using namespace std; int main() {...}; #include <iostream>", "int main() {...}; using namespace std; #include <iostream>"],
+      "correct_index": 0,
+      "explanation": "Chỉ thị #include và using namespace std được đặt trước hàm main() để cout, cin dùng được bên trong main.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Xin chào C++",
+      "description": "Viết chương trình C++ đọc một từ là tên của bạn từ bàn phím, sau đó in ra dòng chữ: `Xin chao <Ten>!`.",
+      "test_cases": [
+        { "input": "CodeNest", "expected_output": "Xin chao CodeNest!", "is_sample": true, "note": "Ví dụ mẫu chuẩn" },
+        { "input": "Nam", "expected_output": "Xin chao Nam!", "is_sample": true, "note": "Ví dụ mẫu tên ngắn" },
+        { "input": "A", "expected_output": "Xin chao A!", "is_sample": false, "note": "Trường hợp biên: tên 1 ký tự" },
+        { "input": "SuperDeveloper2026", "expected_output": "Xin chao SuperDeveloper2026!", "is_sample": false, "note": "Trường hợp đặc biệt: tên dài kèm chữ số" }
+      ],
+      "hints": [
+        "Khai báo biến kiểu string: string name;",
+        "Đọc tên bằng luồng cin: cin >> name;",
+        "In ra bằng: cout << \"Xin chao \" << name << \"!\";"
+      ],
+      "solution": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string name;\n    if (cin >> name) {\n        cout << \"Xin chao \" << name << \"!\";\n    }\n    return 0;\n}",
+      "difficulty": 1
+    }
+  ]
+}

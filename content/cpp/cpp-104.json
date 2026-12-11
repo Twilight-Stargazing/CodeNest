@@ -1,0 +1,184 @@
+{
+  "quizzes": [
+    {
+      "question": "Trong switch, điều gì xảy ra nếu thiếu lệnh break ở một case?",
+      "code_snippet": null,
+      "options": ["Lỗi biên dịch", "Chương trình dừng ngay", "Chương trình chạy tiếp các case bên dưới (fall-through)", "Case đó bị bỏ qua"],
+      "correct_index": 2,
+      "explanation": "Thiếu break gây fall-through, chạy tiếp vào các case phía dưới.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 7;\nif (x > 10) cout << \"A\";\nelse if (x > 5) cout << \"B\";\nelse cout << \"C\";",
+      "options": ["A", "B", "C", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "x = 7 không lớn hơn 10 nhưng lớn hơn 5, nên in B.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 3, b = 7;\ncout << (a > b ? a : b);",
+      "options": ["3", "7", "1", "0"],
+      "correct_index": 1,
+      "explanation": "Điều kiện sai nên chọn b = 7.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khác biệt giữa = và == trong điều kiện if là gì?",
+      "code_snippet": null,
+      "options": ["Giống nhau", "= là gán, == là so sánh", "= là so sánh, == là gán", "Cả hai đều so sánh"],
+      "correct_index": 1,
+      "explanation": "= gán giá trị, == so sánh bằng. Dùng nhầm = là lỗi rất phổ biến.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 2;\nswitch (x) {\n  case 1: cout << \"A\";\n  case 2: cout << \"B\";\n  case 3: cout << \"C\";\n  default: cout << \"D\";\n}",
+      "options": ["B", "BC", "BCD", "D"],
+      "correct_index": 2,
+      "explanation": "Thiếu break nên từ case 2 rơi xuống in B, C, D.",
+      "difficulty": 3
+    },
+    {
+      "question": "Điều kiện nào kiểm tra x nằm trong khoảng [1, 10]?",
+      "code_snippet": null,
+      "options": ["if (1 <= x <= 10)", "if (x >= 1 && x <= 10)", "if (x >= 1 || x <= 10)", "if (x > 1 && x < 10)"],
+      "correct_index": 1,
+      "explanation": "C++ không hỗ trợ a <= x <= b; phải viết x >= 1 && x <= 10.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao không nên so sánh hai số double bằng ==?",
+      "code_snippet": null,
+      "options": ["Vì double không so sánh được", "Vì sai số làm tròn có thể khiến hai số 'bằng nhau' không khớp", "Vì == chậm", "Vì double là số nguyên"],
+      "correct_index": 1,
+      "explanation": "Sai số dấu phẩy động khiến so sánh chính xác thường thất bại; nên dùng ngưỡng epsilon.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int n = 0;\nif (!n) cout << \"zero\";\nelse cout << \"non-zero\";",
+      "options": ["zero", "non-zero", "0", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "n = 0 là false, !n là true, nên in 'zero'.",
+      "difficulty": 2
+    },
+    {
+      "question": "switch trong C++ so sánh được với giá trị kiểu nào?",
+      "code_snippet": null,
+      "options": ["Chỉ string", "Số nguyên và ký tự (int, char, enum)", "Chỉ double", "Mọi kiểu dữ liệu"],
+      "correct_index": 1,
+      "explanation": "switch chỉ dùng với biểu thức tích hợp (int, char, enum), không dùng với double hay string.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 5;\nif (a % 2 == 0) cout << \"chan\";\nif (a > 3) cout << \" lon\";",
+      "options": ["chan", " lon", "chan lon", "Không in gì"],
+      "correct_index": 1,
+      "explanation": "5 lẻ nên bỏ qua if đầu; 5 > 3 đúng nên in ' lon'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Lệnh default trong switch có bắt buộc không?",
+      "code_snippet": null,
+      "options": ["Bắt buộc", "Tùy chọn, chạy khi không case nào khớp", "Phải đặt đầu tiên", "Không được dùng"],
+      "correct_index": 1,
+      "explanation": "default là tùy chọn, xử lý trường hợp không khớp case nào.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 10;\nint y = (x > 5) ? 1 : -1;\ncout << y;",
+      "options": ["1", "-1", "10", "5"],
+      "correct_index": 0,
+      "explanation": "x > 5 đúng nên y = 1.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh if trong C++ có bắt buộc dùng ngoặc nhọn { } không?",
+      "code_snippet": null,
+      "options": ["Bắt buộc luôn", "Không bắt buộc nếu chỉ một câu lệnh, nhưng nên dùng", "Cấm dùng", "Chỉ bắt buộc với else"],
+      "correct_index": 1,
+      "explanation": "Ngoặc nhọn không bắt buộc với câu lệnh đơn, nhưng nên dùng để tránh lỗi.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 3;\nif (a > 5)\n    cout << \"A\";\n    cout << \"B\";",
+      "options": ["A", "B", "AB", "Không in gì"],
+      "correct_index": 1,
+      "explanation": "Thiếu ngoặc: chỉ 'cout << A' thuộc if; 'cout << B' luôn chạy nên in B.",
+      "difficulty": 3
+    },
+    {
+      "question": "Điều kiện nào đúng khi muốn kiểm tra 'a khác 0'?",
+      "code_snippet": null,
+      "options": ["if (a == 0)", "if (a != 0)", "if (a = 0)", "if (a <= 0)"],
+      "correct_index": 1,
+      "explanation": "a != 0 kiểm tra khác 0.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "char c = 'b';\nswitch (c) {\n  case 'a': cout << 1; break;\n  case 'b': cout << 2; break;\n  default: cout << 3;\n}",
+      "options": ["1", "2", "3", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "c = 'b' khớp case 'b', in 2 rồi break.",
+      "difficulty": 2
+    },
+    {
+      "question": "Toán tử ba ngôi trả về gì?",
+      "code_snippet": null,
+      "options": ["Luôn là bool", "Một trong hai giá trị tùy điều kiện", "Một số nguyên", "Không trả về gì"],
+      "correct_index": 1,
+      "explanation": "điều_kiện ? a : b trả về a nếu đúng, b nếu sai.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int x = 5, y = 5;\nif (x == y && x > 3) cout << \"OK\";\nelse cout << \"NO\";",
+      "options": ["OK", "NO", "true", "Không in gì"],
+      "correct_index": 0,
+      "explanation": "x == y đúng và x > 3 đúng, nên in OK.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh else luôn gắn với if nào?",
+      "code_snippet": null,
+      "options": ["if gần nhất chưa có else", "if đầu tiên", "if trong hàm main", "Bất kỳ if nào"],
+      "correct_index": 0,
+      "explanation": "else luôn gắn với if gần nhất chưa được ghép else (dangling else).",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int n = 4;\nif (n % 2 == 0 && n > 2) cout << \"A\";\nelse cout << \"B\";",
+      "options": ["A", "B", "AB", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "4 chẵn và lớn hơn 2 nên in A.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Phân loại tam giác",
+      "description": "Đọc ba số nguyên dương $a, b, c$ trên cùng một dòng là ba cạnh của một tam giác. In ra `Deu` nếu là tam giác đều, `Can` nếu là tam giác cân, `Vuong` nếu là tam giác vuông, `Thuong` nếu là tam giác thường. (Giả sử đầu vào luôn tạo thành một tam giác hợp lệ.)",
+      "test_cases": [
+        { "input": "3 3 3", "expected_output": "Deu", "is_sample": true, "note": "Tam giác đều" },
+        { "input": "3 4 5", "expected_output": "Vuong", "is_sample": true, "note": "Tam giác vuông 3-4-5" },
+        { "input": "5 5 6", "expected_output": "Can", "is_sample": false, "note": "Trường hợp biên: tam giác cân" },
+        { "input": "4 5 6", "expected_output": "Thuong", "is_sample": false, "note": "Trường hợp đặc biệt: tam giác thường" }
+      ],
+      "hints": [
+        "Kiểm tra đều trước: a == b && b == c.",
+        "Kiểm tra vuông bằng định lý Pytago (bình phương cạnh huyền).",
+        "Cân khi có ít nhất hai cạnh bằng nhau.",
+        "Thứ tự kiểm tra: đều, rồi vuông/cân, cuối cùng thường."
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    long long a, b, c;\n    cin >> a >> b >> c;\n    if (a == b && b == c) {\n        cout << \"Deu\";\n    } else if (a * a + b * b == c * c || a * a + c * c == b * b || b * b + c * c == a * a) {\n        cout << \"Vuong\";\n    } else if (a == b || b == c || a == c) {\n        cout << \"Can\";\n    } else {\n        cout << \"Thuong\";\n    }\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

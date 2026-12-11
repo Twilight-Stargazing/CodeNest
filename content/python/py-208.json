@@ -1,0 +1,182 @@
+{
+  "quizzes": [
+    {
+      "question": "Trong mô hình MVC, tầng nào chịu trách nhiệm truy cập cơ sở dữ liệu?",
+      "code_snippet": null,
+      "options": ["Model", "View", "Controller", "Template"],
+      "correct_index": 0,
+      "explanation": "Model chịu trách nhiệm dữ liệu và nghiệp vụ, bao gồm truy cập database.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong mô hình MVC của Flask, View tương ứng với gì?",
+      "code_snippet": null,
+      "options": ["Template Jinja2", "Model SQLAlchemy", "Hàm view trong route", "File cấu hình"],
+      "correct_index": 0,
+      "explanation": "View là phần giao diện, trong Flask là các template Jinja2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Thành phần nào nhận request và điều phối giữa Model và View?",
+      "code_snippet": null,
+      "options": ["Controller (view function/Blueprint)", "Model", "Template", "Static file"],
+      "correct_index": 0,
+      "explanation": "Controller tiếp nhận request, gọi Model lấy dữ liệu rồi chọn View để render.",
+      "difficulty": 2
+    },
+    {
+      "question": "Mẫu create_app() (application factory) trong Flask dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Tạo app với cấu hình khác nhau cho dev/test/production", "Tạo database", "Chạy server tự động", "Mã hoá cookie"],
+      "correct_index": 0,
+      "explanation": "Application factory cho phép tạo nhiều phiên bản app với cấu hình khác nhau, thuận cho test và triển khai.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao chỉ nên cho thao tác thay đổi dữ liệu (thêm/xoá) dùng phương thức POST?",
+      "code_snippet": null,
+      "options": ["Vì POST nhanh hơn", "Vì GET phải an toàn, không đổi dữ liệu, tránh thao tác ngoài ý muốn", "Vì POST mã hoá dữ liệu", "Vì GET không gửi được form"],
+      "correct_index": 1,
+      "explanation": "Theo chuẩn HTTP, GET phải an toàn; dùng GET để thay đổi dữ liệu có thể gây thao tác ngoài ý muốn (prefetch, bot).",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn code kiểm tra 'todo.user_id != session[\"user_id\"]' nhằm mục đích gì?",
+      "code_snippet": null,
+      "options": ["Tăng tốc truy vấn", "Ngăn người dùng sửa/xoá todo của người khác", "Mã hoá dữ liệu", "Kiểm tra kết nối mạng"],
+      "correct_index": 1,
+      "explanation": "Đây là kiểm soát truy cập: chỉ cho phép chủ sở hữu thao tác trên todo của mình.",
+      "difficulty": 2
+    },
+    {
+      "question": "Sau khi thêm dữ liệu trong view, nên trả về gì để tránh gửi lại form khi F5?",
+      "code_snippet": null,
+      "options": ["Chuỗi thông báo", "redirect tới trang danh sách (Post/Redirect/Get)", "None", "Mã 500"],
+      "correct_index": 1,
+      "explanation": "Mẫu Post/Redirect/Get: sau POST thì redirect để request kế tiếp là GET, tránh double submit.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong template, câu lệnh nào tạo URL cho endpoint 'todos.add_todo'?",
+      "code_snippet": null,
+      "options": ["url_for('todos.add_todo')", "url_for('/todos/add')", "url_for(todos.add_todo)", "url_for('add_todo')"],
+      "correct_index": 0,
+      "explanation": "Endpoint trong blueprint có tên 'ten_blueprint.ten_ham': 'todos.add_todo'.",
+      "difficulty": 2
+    },
+    {
+      "question": "WSGI là gì trong ngữ cảnh triển khai ứng dụng Python?",
+      "code_snippet": null,
+      "options": ["Một hệ quản trị database", "Chuẩn giao diện giữa ứng dụng Python và web server", "Một framework giao diện", "Một loại cookie"],
+      "correct_index": 1,
+      "explanation": "WSGI (Web Server Gateway Interface) là chuẩn kết nối ứng dụng Python với WSGI server như gunicorn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong lệnh gunicorn -w 4 -b 0.0.0.0:8000 app:app, '-w 4' nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Chạy trên cổng 4", "Dùng 4 worker process", "Giới hạn 4 request", "Đặt timeout 4 giây"],
+      "correct_index": 1,
+      "explanation": "-w 4 chỉ định 4 worker process để phục vụ request song song.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao server phát triển của Flask (app.run) không nên dùng cho production?",
+      "code_snippet": null,
+      "options": ["Vì không hỗ trợ template", "Vì không được thiết kế cho lưu lượng lớn và bảo mật", "Vì chỉ chạy trên Windows", "Vì không hỗ trợ POST"],
+      "correct_index": 1,
+      "explanation": "Server phát triển chỉ dành cho lập trình; production cần WSGI server chuyên dụng như gunicorn/waitress.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong kiến trúc triển khai, Nginx thường đóng vai trò gì?",
+      "code_snippet": null,
+      "options": ["WSGI server chạy Python", "Reverse proxy xử lý HTTPS và file tĩnh", "Database", "ORM"],
+      "correct_index": 1,
+      "explanation": "Nginx thường đứng trước làm reverse proxy: xử lý HTTPS, file tĩnh rồi chuyển request tới gunicorn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao phải đặt debug=False khi triển khai production?",
+      "code_snippet": null,
+      "options": ["Để chạy nhanh hơn", "Để không lộ thông tin nội bộ và mã lỗi chi tiết cho người dùng", "Để tắt HTTPS", "Để giảm dung lượng database"],
+      "correct_index": 1,
+      "explanation": "debug=True hiển thị chi tiết lỗi và mã nguồn, có thể lộ thông tin nhạy cảm cho kẻ tấn công.",
+      "difficulty": 2
+    },
+    {
+      "question": "Luồng dữ liệu khi người dùng thêm một việc mới diễn ra theo thứ tự nào?",
+      "code_snippet": null,
+      "options": ["Controller -> Model lưu DB -> redirect -> GET render View", "Model -> View -> Controller", "View -> Model -> Controller", "DB -> template -> route"],
+      "correct_index": 0,
+      "explanation": "Controller nhận POST, Model lưu dữ liệu, Controller redirect, rồi GET render View từ dữ liệu mới.",
+      "difficulty": 3
+    },
+    {
+      "question": "SECRET_KEY trong production nên được lấy từ đâu?",
+      "code_snippet": null,
+      "options": ["Viết cứng trong code", "Biến môi trường", "Tên người dùng", "File public trên mạng"],
+      "correct_index": 1,
+      "explanation": "SECRET_KEY nên đọc từ biến môi trường để không lộ khi chia sẻ mã nguồn.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong view list_todos, câu lệnh 'Todo.query.filter_by(user_id=session[\"user_id\"]).all()' làm gì?",
+      "code_snippet": null,
+      "options": ["Lấy mọi todo của mọi người", "Lấy todo của người dùng đang đăng nhập", "Xoá todo", "Tạo user mới"],
+      "correct_index": 1,
+      "explanation": "filter_by(user_id=...) chỉ lấy todo thuộc về người dùng đang đăng nhập (theo session).",
+      "difficulty": 2
+    },
+    {
+      "question": "Mục đích của việc kiểm tra 'if \"user_id\" not in session' trước khi xử lý là gì?",
+      "code_snippet": null,
+      "options": ["Tăng tốc độ", "Bắt buộc đăng nhập trước khi truy cập", "Mã hoá dữ liệu", "Xoá session"],
+      "correct_index": 1,
+      "explanation": "Đây là bước kiểm tra xác thực: nếu chưa đăng nhập thì chuyển tới trang login.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao nên tách Model, View, Controller thành các file riêng?",
+      "code_snippet": null,
+      "options": ["Để chạy nhanh hơn", "Để mỗi phần một trách nhiệm, dễ đọc và bảo trì", "Vì Flask bắt buộc", "Để giảm dung lượng ổ đĩa"],
+      "correct_index": 1,
+      "explanation": "Tách trách nhiệm giúp code rõ ràng, dễ kiểm thử và bảo trì khi dự án lớn lên.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trên Windows, WSGI server thay thế gunicorn thường dùng là gì?",
+      "code_snippet": null,
+      "options": ["waitress", "nginx", "uwsgi", "apache"],
+      "correct_index": 0,
+      "explanation": "waitress là WSGI server chạy được trên Windows; gunicorn chỉ chạy trên hệ Unix.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đâu KHÔNG phải là việc cần làm trong checklist trước khi triển khai?",
+      "code_snippet": null,
+      "options": ["Đặt debug=False", "Lấy SECRET_KEY từ biến môi trường", "Bật chế độ debug để tiện xem lỗi", "Bật HTTPS và cookie Secure"],
+      "correct_index": 2,
+      "explanation": "Bật debug trên production là sai; nó lộ thông tin nội bộ. Các việc còn lại đều đúng.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Mô phỏng thêm và liệt kê todo",
+      "description": "Đọc dòng đầu là số nguyên n, rồi n dòng tiếp theo, mỗi dòng là một tiêu đề việc. Thêm tất cả vào danh sách và đánh dấu việc ĐẦU TIÊN đã xong (done = True). In ra mỗi dòng là tiêu đề các việc chưa xong, theo thứ tự đã nhập.",
+      "test_cases": [
+        { "input": "3\nMua sữa\nHọc Flask\nTập thể dục", "expected_output": "Học Flask\nTập thể dục", "is_sample": true, "note": "Việc đầu đã xong nên còn lại 2 việc" },
+        { "input": "2\nĐọc sách\nViết code", "expected_output": "Viết code", "is_sample": true, "note": "Hai việc" },
+        { "input": "1\nViệc duy nhất", "expected_output": "", "is_sample": false, "note": "Chỉ một việc và nó đã xong nên không còn gì" }
+      ],
+      "hints": [
+        "Đọc n = int(input()) rồi dùng vòng lặp range(n) để đọc từng tiêu đề bằng input().",
+        "Lưu mỗi việc dạng dict {'title': ..., 'done': False}.",
+        "Đánh dấu việc đầu tiên done = True rồi in các việc còn done = False."
+      ],
+      "solution": "n = int(input())\ntodos = []\nfor _ in range(n):\n    todos.append({'title': input(), 'done': False})\nif todos:\n    todos[0]['done'] = True\nfor t in todos:\n    if not t['done']:\n        print(t['title'])",
+      "difficulty": 3
+    }
+  ]
+}

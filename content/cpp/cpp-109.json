@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Toán tử & khi đứng trước một biến có ý nghĩa gì?",
+      "code_snippet": null,
+      "options": ["Phép AND bit", "Lấy địa chỉ của biến", "Giải tham chiếu", "Nhân"],
+      "correct_index": 1,
+      "explanation": "Trong ngữ cảnh một ngôi, & lấy địa chỉ của biến.",
+      "difficulty": 1
+    },
+    {
+      "question": "Toán tử * khi đứng trước một con trỏ có ý nghĩa gì?",
+      "code_snippet": null,
+      "options": ["Lấy địa chỉ", "Giải tham chiếu (lấy giá trị tại địa chỉ)", "Nhân", "So sánh"],
+      "correct_index": 1,
+      "explanation": "*p truy cập giá trị mà con trỏ p trỏ tới.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 10;\nint *p = &a;\n*p = 20;\ncout << a;",
+      "options": ["10", "20", "0", "Địa chỉ của a"],
+      "correct_index": 1,
+      "explanation": "Sửa *p chính là sửa a, nên a = 20.",
+      "difficulty": 2
+    },
+    {
+      "question": "Giải tham chiếu một con trỏ nullptr sẽ gây ra gì?",
+      "code_snippet": null,
+      "options": ["Trả về 0", "Lỗi biên dịch", "Hành vi không xác định, thường crash", "Tự cấp phát bộ nhớ"],
+      "correct_index": 2,
+      "explanation": "Truy cập bộ nhớ qua con trỏ null là undefined behavior, thường gây crash.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tham chiếu int &r = a khác con trỏ ở điểm nào?",
+      "code_snippet": null,
+      "options": ["Nhanh hơn", "Không thể null và không đổi mục tiêu", "Chiếm ít bộ nhớ hơn", "Không sửa được giá trị"],
+      "correct_index": 1,
+      "explanation": "Tham chiếu luôn gắn với một đối tượng, không thể null hay đổi sang biến khác.",
+      "difficulty": 2
+    },
+    {
+      "question": "Toán tử nào dùng để cấp phát động một int?",
+      "code_snippet": null,
+      "options": ["malloc", "new", "alloc", "create"],
+      "correct_index": 1,
+      "explanation": "new cấp phát bộ nhớ trên heap; đi kèm delete để giải phóng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cần dùng gì để giải phóng int *arr = new int[10]?",
+      "code_snippet": null,
+      "options": ["delete arr", "delete[] arr", "free(arr)", "không cần"],
+      "correct_index": 1,
+      "explanation": "Mảng cấp phát bằng new[] phải giải phóng bằng delete[].",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 5;\nint &r = a;\nr = 8;\ncout << a;",
+      "options": ["5", "8", "0", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "r là bí danh của a; gán r = 8 chính là a = 8.",
+      "difficulty": 2
+    },
+    {
+      "question": "Quên giải phóng bộ nhớ đã cấp phát bằng new gây ra gì?",
+      "code_snippet": null,
+      "options": ["Lỗi biên dịch", "Rò rỉ bộ nhớ (memory leak)", "Chương trình chạy nhanh hơn", "Tự động thu hồi"],
+      "correct_index": 1,
+      "explanation": "C++ không có garbage collector, quên delete gây rò rỉ bộ nhớ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Con trỏ nào không trỏ tới đối tượng nào cả?",
+      "code_snippet": null,
+      "options": ["NULL ptr", "nullptr", "void ptr", "empty ptr"],
+      "correct_index": 1,
+      "explanation": "nullptr (C++11) là con trỏ rỗng không trỏ tới đâu.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm void f(int *p) { (*p)++; } — gọi f(&a) thì a thay đổi thế nào?",
+      "code_snippet": null,
+      "options": ["Không đổi", "Tăng 1", "Giảm 1", "Bằng 0"],
+      "correct_index": 1,
+      "explanation": "(*p)++ tăng giá trị tại địa chỉ p trỏ tới, tức tăng a lên 1.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong C++ hiện đại, nên dùng gì thay cho quản lý new/delete thủ công?",
+      "code_snippet": null,
+      "options": ["malloc/free", "Smart pointer (unique_ptr, shared_ptr)", "Mảng char", "Không có cách nào"],
+      "correct_index": 1,
+      "explanation": "Smart pointer tự động giải phóng bộ nhớ, tránh rò rỉ.",
+      "difficulty": 3
+    },
+    {
+      "question": "Kích thước của con trỏ int *p trên máy 64-bit thường là bao nhiêu?",
+      "code_snippet": null,
+      "options": ["4 byte", "8 byte", "2 byte", "Phụ thuộc giá trị trỏ tới"],
+      "correct_index": 1,
+      "explanation": "Con trỏ lưu địa chỉ; trên hệ 64-bit thường là 8 byte.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 1, b = 2;\nint *p = &a;\np = &b;\ncout << *p;",
+      "options": ["1", "2", "Địa chỉ", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Con trỏ có thể đổi mục tiêu; sau p = &b thì *p = 2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 3;\nint *p = &a;\ncout << *p + 1;",
+      "options": ["3", "4", "Địa chỉ", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "*p là giá trị a = 3, cộng 1 = 4.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khai báo nào tạo tham chiếu r tới biến int a?",
+      "code_snippet": null,
+      "options": ["int *r = a;", "int &r = a;", "int r = &a;", "int &r = &a;"],
+      "correct_index": 1,
+      "explanation": "Tham chiếu khai báo bằng & và gán trực tiếp đối tượng: int &r = a;",
+      "difficulty": 1
+    },
+    {
+      "question": "Tham chiếu const int &r đến a có đặc điểm gì?",
+      "code_snippet": null,
+      "options": ["Sửa được a qua r", "Không sửa được a qua r nhưng vẫn không sao chép", "Là một con trỏ", "Không tham chiếu tới a"],
+      "correct_index": 1,
+      "explanation": "const ngăn sửa giá trị qua r, nhưng vẫn tham chiếu trực tiếp chứ không copy.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau gây ra vấn đề gì?",
+      "code_snippet": "int *p = new int(5);\ndelete p;\ncout << *p;",
+      "options": ["In ra 5", "Giải tham chiếu con trỏ treo, hành vi không xác định", "Lỗi biên dịch", "In ra 0"],
+      "correct_index": 1,
+      "explanation": "Sau delete, p là con trỏ treo; truy cập *p là hành vi không xác định.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int arr[3] = {1, 2, 3};\nint *p = arr;\ncout << *(p + 1);",
+      "options": ["1", "2", "3", "Địa chỉ"],
+      "correct_index": 1,
+      "explanation": "p trỏ tới arr[0]; p + 1 trỏ tới arr[1] nên *(p + 1) = 2.",
+      "difficulty": 3
+    },
+    {
+      "question": "Địa chỉ của tham chiếu &r so với địa chỉ biến gốc &a thế nào?",
+      "code_snippet": null,
+      "options": ["Khác nhau", "Giống nhau vì r là bí danh của a", "Không lấy được &r", "Là nullptr"],
+      "correct_index": 1,
+      "explanation": "Tham chiếu là bí danh nên &r và &a cùng trỏ tới một địa chỉ.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Hoán vị hai số bằng con trỏ",
+      "description": "Viết hàm `void hoanVi(int *a, int *b)` hoán đổi giá trị hai số nguyên qua con trỏ. Đọc hai số nguyên $a, b$ trên một dòng, gọi hàm rồi in ra hai số đã hoán vị cách nhau bởi một dấu cách.",
+      "test_cases": [
+        { "input": "1 2", "expected_output": "2 1", "is_sample": true, "note": "Hoán vị 1 và 2" },
+        { "input": "5 5", "expected_output": "5 5", "is_sample": true, "note": "Hai số bằng nhau" },
+        { "input": "-3 7", "expected_output": "7 -3", "is_sample": false, "note": "Trường hợp biên: có số âm" },
+        { "input": "0 100", "expected_output": "100 0", "is_sample": false, "note": "Trường hợp đặc biệt: số 0" }
+      ],
+      "hints": [
+        "Hàm nhận hai con trỏ int *a, int *b.",
+        "Trong hàm dùng biến tạm: int t = *a; *a = *b; *b = t;",
+        "Gọi hàm bằng hoanVi(&x, &y)."
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nvoid hoanVi(int *a, int *b) {\n    int t = *a;\n    *a = *b;\n    *b = t;\n}\n\nint main() {\n    int x, y;\n    cin >> x >> y;\n    hoanVi(&x, &y);\n    cout << x << \" \" << y;\n    return 0;\n}",
+      "difficulty": 3
+    }
+  ]
+}

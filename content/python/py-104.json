@@ -1,0 +1,184 @@
+{
+  "quizzes": [
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 7\nif x > 10:\n    print(\"A\")\nelif x > 5:\n    print(\"B\")\nelse:\n    print(\"C\")",
+      "options": ["A", "B", "C", "Không in gì"],
+      "correct_index": 1,
+      "explanation": "x = 7 không lớn hơn 10, nhưng lớn hơn 5 nên vào nhánh elif và in ra B.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 10\nif x > 5:\n    print(\"Lon\")\nif x > 8:\n    print(\"Rat lon\")",
+      "options": ["Chỉ in Lon", "Chỉ in Rat lon", "In cả Lon và Rat lon", "Không in gì"],
+      "correct_index": 2,
+      "explanation": "Hai câu if độc lập nhau nên cả hai điều kiện đều được kiểm tra và đều đúng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Giá trị nào sau đây được coi là False trong điều kiện if?",
+      "code_snippet": null,
+      "options": ["\"0\"", "[0]", "0.0", "-1"],
+      "correct_index": 2,
+      "explanation": "Số 0.0 là False. Chuỗi \"0\", danh sách [0] và số -1 đều là True.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào viết đúng cú pháp if trong Python?",
+      "code_snippet": null,
+      "options": ["if x > 5 { print(x) }", "if (x > 5) then print(x)", "if x > 5:\n    print(x)", "if x > 5\n    print(x)"],
+      "correct_index": 2,
+      "explanation": "Python yêu cầu dấu hai chấm ':' sau điều kiện và thân lệnh thụt lề, không dùng ngoặc nhọn.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = 0\nif a:\n    print(\"Co gia tri\")\nelse:\n    print(\"Rong\")",
+      "options": ["Co gia tri", "Rong", "0", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "a = 0 là giá trị falsy nên nhánh else được thực thi.",
+      "difficulty": 2
+    },
+    {
+      "question": "Biến status nhận giá trị gì?",
+      "code_snippet": "n = 15\nstatus = \"chan\" if n % 2 == 0 else \"le\"",
+      "options": ["chan", "le", "True", "Lỗi cú pháp"],
+      "correct_index": 1,
+      "explanation": "15 % 2 = 1 nên điều kiện sai, giá trị được chọn là \"le\".",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 5\ny = 10\nif x > 3 and y > 20:\n    print(\"OK\")\nelse:\n    print(\"FAIL\")",
+      "options": ["OK", "FAIL", "True", "Không in gì"],
+      "correct_index": 1,
+      "explanation": "y > 20 là False nên điều kiện and sai, chạy nhánh else in FAIL.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "score = 5\nif score >= 5:\n    print(\"Dat\")\n    print(\"Chuc mung\")",
+      "options": ["Dat", "Dat\nChuc mung", "Chuc mung", "Lỗi thụt lề"],
+      "correct_index": 1,
+      "explanation": "Cả hai print đều cùng mức thụt lề nên nằm trong khối if và cùng được in.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào kiểm tra đồng thời 'a lớn hơn 0' VÀ 'a nhỏ hơn 100'?",
+      "code_snippet": null,
+      "options": ["if a > 0 or a < 100:", "if 0 < a < 100:", "if a > 0 and a > 100:", "if 0 > a > 100:"],
+      "correct_index": 1,
+      "explanation": "Python cho phép so sánh chuỗi 0 < a < 100, tương đương a > 0 and a < 100.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "grade = \"B\"\nif grade == \"A\":\n    print(1)\nelif grade == \"B\":\n    print(2)\nelif grade == \"B\":\n    print(3)",
+      "options": ["2", "3", "23", "1"],
+      "correct_index": 0,
+      "explanation": "Nhánh elif đúng đầu tiên được thực thi rồi thoát khỏi chuỗi, nên chỉ in 2.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách viết nào tương đương với 'if not (x == 5)'?",
+      "code_snippet": null,
+      "options": ["if x != 5:", "if x == 5:", "if x <> 5:", "if not x = 5:"],
+      "correct_index": 0,
+      "explanation": "not (x == 5) chính là x != 5. Python không có toán tử <> hay dùng = trong điều kiện.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "num = 4\nif num % 2 == 0:\n    if num > 3:\n        print(\"A\")\n    else:\n        print(\"B\")\nelse:\n    print(\"C\")",
+      "options": ["A", "B", "C", "Không in gì"],
+      "correct_index": 0,
+      "explanation": "4 chẵn nên vào if ngoài; 4 > 3 nên vào if trong và in A.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh if có bắt buộc phải có else không?",
+      "code_snippet": null,
+      "options": ["Bắt buộc", "Không, else là tùy chọn", "Chỉ khi dùng elif", "Chỉ khi so sánh chuỗi"],
+      "correct_index": 1,
+      "explanation": "if có thể đứng một mình; else và elif đều là tùy chọn.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 3\nif x > 5:\n    print(\"big\")\nelif x > 1:\n    print(\"medium\")\nelse:\n    print(\"small\")",
+      "options": ["big", "medium", "small", "big\nmedium"],
+      "correct_index": 1,
+      "explanation": "3 không lớn hơn 5 nhưng lớn hơn 1, nên vào elif và in medium.",
+      "difficulty": 1
+    },
+    {
+      "question": "Toán tử so sánh nào kiểm tra hai giá trị KHÁC nhau?",
+      "code_snippet": null,
+      "options": ["==", "<>", "!=", "=!"],
+      "correct_index": 2,
+      "explanation": "Trong Python, != là toán tử khác nhau. <> không tồn tại trong Python 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = \"\"\nif a:\n    print(\"co\")\nelse:\n    print(\"khong\")",
+      "options": ["co", "khong", "\"\"", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Chuỗi rỗng là falsy nên nhánh else chạy, in 'khong'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "age = 17\nif age >= 18:\n    print(\"Nguoi lon\")\nelif age >= 13:\n    print(\"Thieu nien\")\nelse:\n    print(\"Tre em\")",
+      "options": ["Nguoi lon", "Thieu nien", "Tre em", "Không in gì"],
+      "correct_index": 1,
+      "explanation": "17 < 18 nhưng >= 13 nên thuộc nhánh thiếu niên.",
+      "difficulty": 1
+    },
+    {
+      "question": "Điều kiện nào mô tả đúng 'x là số chẵn dương'?",
+      "code_snippet": null,
+      "options": ["if x % 2 == 0:", "if x > 0 and x % 2 == 0:", "if x > 0 or x % 2 == 0:", "if x % 2 == 1 and x > 0:"],
+      "correct_index": 1,
+      "explanation": "Cần cả hai điều kiện: dương (x > 0) và chẵn (x % 2 == 0).",
+      "difficulty": 2
+    },
+    {
+      "question": "Kết quả của biểu thức True and not False là gì?",
+      "code_snippet": null,
+      "options": ["True", "False", "None", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "not False = True, True and True = True.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "n = 0\nresult = \"khong\" if not n else \"co\"\nprint(result)",
+      "options": ["khong", "co", "0", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "n = 0 là falsy, not n = True, nên chọn nhánh đầu: 'khong'.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Xếp loại học lực",
+      "description": "Đọc một số thực $d$ là điểm trung bình ($0 \\le d \\le 10$). In ra xếp loại theo quy tắc: $d \\ge 8$ → `Gioi`; $6.5 \\le d < 8$ → `Kha`; $5 \\le d < 6.5$ → `Trung binh`; $d < 5$ → `Yeu`.",
+      "test_cases": [
+        { "input": "9.0", "expected_output": "Gioi", "is_sample": true, "note": "Ví dụ mẫu loại Giỏi" },
+        { "input": "7.0", "expected_output": "Kha", "is_sample": true, "note": "Ví dụ mẫu loại Khá" },
+        { "input": "5.0", "expected_output": "Trung binh", "is_sample": false, "note": "Trường hợp biên đúng ngưỡng 5.0" },
+        { "input": "8.0", "expected_output": "Gioi", "is_sample": false, "note": "Trường hợp biên đúng ngưỡng 8.0" },
+        { "input": "4.9", "expected_output": "Yeu", "is_sample": false, "note": "Trường hợp sát ngưỡng dưới" }
+      ],
+      "hints": [
+        "Đọc điểm bằng float(input()).",
+        "Dùng chuỗi if/elif/else, kiểm tra từ ngưỡng cao xuống thấp.",
+        "Thứ tự đúng: if d >= 8 ... elif d >= 6.5 ... elif d >= 5 ... else ..."
+      ],
+      "solution": "d = float(input())\nif d >= 8:\n    print(\"Gioi\")\nelif d >= 6.5:\n    print(\"Kha\")\nelif d >= 5:\n    print(\"Trung binh\")\nelse:\n    print(\"Yeu\")",
+      "difficulty": 1
+    }
+  ]
+}

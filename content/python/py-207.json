@@ -1,0 +1,182 @@
+{
+  "quizzes": [
+    {
+      "question": "Blueprint trong Flask dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Tăng tốc server", "Gom nhóm các route liên quan thành module và gắn vào app", "Mã hoá dữ liệu", "Tạo database tự động"],
+      "correct_index": 1,
+      "explanation": "Blueprint nhóm các route/view theo chức năng để tách module, rồi đăng ký vào ứng dụng chính.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào gắn một blueprint vào ứng dụng Flask?",
+      "code_snippet": null,
+      "options": ["app.add_blueprint(bp)", "app.register_blueprint(bp)", "app.mount(bp)", "app.use(bp)"],
+      "correct_index": 1,
+      "explanation": "app.register_blueprint(bp) đăng ký blueprint với ứng dụng chính.",
+      "difficulty": 1
+    },
+    {
+      "question": "Blueprint có url_prefix='/auth' thì route '/login' trong nó có đường dẫn đầy đủ là gì?",
+      "code_snippet": null,
+      "options": ["/login", "/auth/login", "/auth-login", "/login/auth"],
+      "correct_index": 1,
+      "explanation": "url_prefix được thêm phía trước mọi route của blueprint: /auth + /login = /auth/login.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách sinh URL đúng cho hàm login trong blueprint tên 'auth' là gì?",
+      "code_snippet": null,
+      "options": ["url_for('login')", "url_for('auth.login')", "url_for('auth/login')", "url_for('auth:login')"],
+      "correct_index": 1,
+      "explanation": "Với blueprint, tên endpoint có dạng 'ten_blueprint.ten_ham', ví dụ 'auth.login'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Decorator nào đăng ký xử lý lỗi 404 cho toàn ứng dụng?",
+      "code_snippet": null,
+      "options": ["@app.errorhandler(404)", "@app.on_error(404)", "@app.catch(404)", "@app.handle(\"404\")"],
+      "correct_index": 0,
+      "explanation": "@app.errorhandler(404) đăng ký hàm xử lý khi xảy ra lỗi 404.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm abort(403) trong view Flask gây ra điều gì?",
+      "code_snippet": null,
+      "options": ["Chuyển hướng sang trang 403", "Dừng xử lý và trả về lỗi 403 Forbidden", "Xoá dữ liệu", "Khởi động lại server"],
+      "correct_index": 1,
+      "explanation": "abort(403) dừng view ngay và trả về mã 403 Forbidden (kích hoạt error handler nếu có).",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách giả lập request tới ứng dụng Flask trong test mà không cần chạy server?",
+      "code_snippet": null,
+      "options": ["Dùng app.test_client()", "Dùng open() đọc HTML", "Dùng pip install", "Dùng app.run() trong test"],
+      "correct_index": 0,
+      "explanation": "app.test_client() tạo client giả lập để gọi route trực tiếp trong test.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong pytest, decorator nào biến một hàm thành fixture dùng chung?",
+      "code_snippet": null,
+      "options": ["@pytest.setup", "@pytest.fixture", "@pytest.shared", "@pytest.mock"],
+      "correct_index": 1,
+      "explanation": "@pytest.fixture đánh dấu hàm tạo dữ liệu/đối tượng dùng chung cho nhiều test.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn test sau kiểm tra điều gì?",
+      "code_snippet": "resp = client.get(\"/khong-ton-tai\")\nassert resp.status_code == 404",
+      "options": ["Trang chủ trả 200", "Đường dẫn không tồn tại trả 404", "Server bị lỗi 500", "Chuyển hướng 302"],
+      "correct_index": 1,
+      "explanation": "Test xác nhận route không tồn tại trả về mã 404.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong test client, tham số nào gửi dữ liệu form cho một POST?",
+      "code_snippet": null,
+      "options": ["json={...}", "data={...}", "headers={...}", "body={...}"],
+      "correct_index": 1,
+      "explanation": "client.post('/x', data={'k': 'v'}) gửi dữ liệu như form POST; json=... dùng để gửi JSON.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tham số follow_redirects=True khi gọi test client có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Bỏ qua lỗi", "Tự động đi theo chuyển hướng tới trang đích", "Tắt kiểm tra trạng thái", "Gửi lại request nhiều lần"],
+      "correct_index": 1,
+      "explanation": "follow_redirects=True cho client tự theo response 3xx tới URL đích để kiểm tra kết quả cuối.",
+      "difficulty": 2
+    },
+    {
+      "question": "Theo nguyên tắc, mỗi file/module trong dự án nên đảm nhiệm bao nhiêu trách nhiệm?",
+      "code_snippet": null,
+      "options": ["Càng nhiều càng tốt", "Một trách nhiệm chính", "Không cần tách", "Chỉ một dòng code"],
+      "correct_index": 1,
+      "explanation": "Tách trách nhiệm rõ ràng (route, model, cấu hình) giúp code dễ đọc và bảo trì.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao nên dùng 'sqlite:///:memory:' làm database trong test?",
+      "code_snippet": null,
+      "options": ["Nhanh hơn mọi database khác", "Không đụng tới dữ liệu thật, mỗi test sạch", "Tự mã hoá dữ liệu", "Không cần commit"],
+      "correct_index": 1,
+      "explanation": "Database trong bộ nhớ tách biệt hoàn toàn, không ảnh hưởng dữ liệu thật và tự xoá khi test xong.",
+      "difficulty": 3
+    },
+    {
+      "question": "Câu lệnh 'pip freeze > requirements.txt' dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Cài thư viện", "Ghi danh sách thư viện đang dùng vào file để cài lại", "Xoá thư viện", "Chạy test"],
+      "correct_index": 1,
+      "explanation": "pip freeze xuất các thư viện đã cài và phiên bản ra requirements.txt để tái lập môi trường.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi debug=True, handler 404 tự viết có được dùng cho lỗi 404 không?",
+      "code_snippet": null,
+      "options": ["Có, luôn dùng", "Không hẳn: debug hiện trang chi tiết của Flask thay vì handler tùy chỉnh", "Chỉ dùng khi POST", "Gây lỗi cú pháp"],
+      "correct_index": 1,
+      "explanation": "Ở chế độ debug, trang lỗi chi tiết của Flask hiện ra; handler tùy chỉnh thể hiện rõ khi debug=False.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn test sau kiểm tra gì?",
+      "code_snippet": "resp = client.get(\"/api/cong?a=2&b=3\")\nassert resp.get_json()[\"tong\"] == 5",
+      "options": ["Trang chủ hiển thị đúng", "API cộng trả đúng tổng 5 dạng JSON", "Form đăng nhập chạy", "Database đã tạo"],
+      "correct_index": 1,
+      "explanation": "get_json() phân tích JSON trả về và kiểm tra trường 'tong' bằng 5.",
+      "difficulty": 2
+    },
+    {
+      "question": "abort(404) khác @app.errorhandler(404) như thế nào?",
+      "code_snippet": null,
+      "options": ["abort phát sinh lỗi, errorhandler xử lý lỗi", "Cả hai đều phát sinh lỗi", "abort xử lý, errorhandler phát sinh", "Không liên quan"],
+      "correct_index": 0,
+      "explanation": "abort(mã) chủ động phát sinh lỗi; errorhandler(mã) là hàm bắt và trả response cho lỗi đó.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong unittest, hàm nào chạy trước mỗi test để chuẩn bị dữ liệu?",
+      "code_snippet": null,
+      "options": ["setUp", "init", "before", "prepare"],
+      "correct_index": 0,
+      "explanation": "unittest gọi setUp() trước mỗi phương thức test để tạo trạng thái ban đầu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Lợi ích chính của việc viết test cho ứng dụng web là gì?",
+      "code_snippet": null,
+      "options": ["Làm server nhanh hơn", "Phát hiện lỗi sớm, đảm bảo sửa code không làm hỏng tính năng cũ", "Thay thế tài liệu API", "Giảm dung lượng code"],
+      "correct_index": 1,
+      "explanation": "Test phát hiện lỗi sớm và bảo vệ trước hồi quy khi thay đổi code.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao mỗi test nên độc lập, không phụ thuộc test khác?",
+      "code_snippet": null,
+      "options": ["Để chạy chỉ một test vẫn đúng kết quả", "Để test nhanh hơn", "Để tiết kiệm bộ nhớ", "Vì pytest bắt buộc"],
+      "correct_index": 0,
+      "explanation": "Test độc lập có thể chạy riêng lẻ theo bất kỳ thứ tự nào mà vẫn cho kết quả đúng.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Mô phỏng kiểm tra trạng thái route",
+      "description": "Đọc một dòng là post_id (số nguyên). Với database cố định {1: 'Xin chào'}, mô phỏng view xử lý route: nếu post_id có trong db, in hai dòng 'Đã xem: <tiêu đề>' rồi '200'; nếu không, in hai dòng 'Không tìm thấy' rồi '404'.",
+      "test_cases": [
+        { "input": "1", "expected_output": "Đã xem: Xin chào\n200", "is_sample": true, "note": "Tìm thấy bản ghi" },
+        { "input": "2", "expected_output": "Không tìm thấy\n404", "is_sample": true, "note": "Không tìm thấy" },
+        { "input": "99", "expected_output": "Không tìm thấy\n404", "is_sample": false, "note": "id lớn, không tồn tại" }
+      ],
+      "hints": [
+        "Dùng db = {1: 'Xin chào'} và đọc post_id = int(input()).",
+        "Kiểm tra 'if post_id in db' để quyết định nhánh.",
+        "In body trước, rồi in status_code (200 hoặc 404)."
+      ],
+      "solution": "db = {1: 'Xin chào'}\npost_id = int(input())\nif post_id in db:\n    print('Đã xem: ' + db[post_id])\n    print(200)\nelse:\n    print('Không tìm thấy')\n    print(404)",
+      "difficulty": 2
+    }
+  ]
+}

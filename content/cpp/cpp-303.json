@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "window.pollEvent(event) trả về giá trị gì?",
+      "code_snippet": null,
+      "options": ["true nếu còn sự kiện trong hàng đợi, false khi hết", "Sự kiện tiếp theo, luôn khác null", "Số nguyên là mã phím", "Không trả về gì (void)"],
+      "correct_index": 0,
+      "explanation": "pollEvent rút một sự kiện và trả true nếu lấy được, false khi hàng đợi trống.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao phải gọi pollEvent trong vòng while?",
+      "code_snippet": null,
+      "options": ["Để rút hết mọi sự kiện đang chờ", "Để tăng FPS", "Để vẽ hình", "Để tạo cửa sổ"],
+      "correct_index": 0,
+      "explanation": "Mỗi lần pollEvent lấy một sự kiện; cần lặp để xử lý hết, nếu không sự kiện sẽ dồn lại.",
+      "difficulty": 2
+    },
+    {
+      "question": "event.type == sf::Event::Closed nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Người chơi bấm nút đóng cửa sổ", "Người chơi vừa bấm chuột", "Cửa sổ vừa được tạo", "Một ván game kết thúc"],
+      "correct_index": 0,
+      "explanation": "Sự kiện Closed phát ra khi người chơi đóng cửa sổ, thường ta gọi window.close().",
+      "difficulty": 1
+    },
+    {
+      "question": "event.key.code chứa gì?",
+      "code_snippet": null,
+      "options": ["Phím vừa được nhấn", "Vị trí chuột trên màn hình", "Kích thước cửa sổ", "Màu nền hiện tại"],
+      "correct_index": 0,
+      "explanation": "Với sự kiện bàn phím, event.key.code là mã phím vừa nhấn (kiểu sf::Keyboard::Key).",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào kiểm tra một phím đang được giữ?",
+      "code_snippet": null,
+      "options": ["sf::Keyboard::isKeyPressed(...)", "sf::Keyboard::getKey(...)", "window.pollEvent(...)", "sf::Mouse::isButtonPressed(...)"],
+      "correct_index": 0,
+      "explanation": "sf::Keyboard::isKeyPressed(phim) trả về true khi phím đó đang được giữ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để nhân vật di chuyển liên tục khi giữ phím, nên dùng cách nào?",
+      "code_snippet": null,
+      "options": ["isKeyPressed trong mỗi khung hình", "Chỉ dùng KeyPressed trong pollEvent", "Dùng MouseMoved", "Dùng display()"],
+      "correct_index": 0,
+      "explanation": "isKeyPressed trả true mỗi khung hình khi phím còn giữ nên phù hợp cho di chuyển liên tục.",
+      "difficulty": 2
+    },
+    {
+      "question": "sf::Mouse::getPosition(window) trả về kiểu gì?",
+      "code_snippet": null,
+      "options": ["sf::Vector2i", "sf::Vector2f", "int", "sf::Time"],
+      "correct_index": 0,
+      "explanation": "Tọa độ chuột là số nguyên nên getPosition trả về sf::Vector2i.",
+      "difficulty": 2
+    },
+    {
+      "question": "event.mouseButton.x là gì?",
+      "code_snippet": null,
+      "options": ["Tọa độ x của con trỏ khi bấm chuột", "Độ rộng của nút chuột", "Số nút chuột trên chuột", "Tọa độ y màn hình"],
+      "correct_index": 0,
+      "explanation": "Trong sự kiện bấm chuột, event.mouseButton.x là hoành độ con trỏ lúc bấm.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nút chuột trái trong SFML là gì?",
+      "code_snippet": null,
+      "options": ["sf::Mouse::Left", "sf::Mouse::Button1", "sf::Mouse::Primary", "sf::Mouse::L"],
+      "correct_index": 0,
+      "explanation": "Các nút chuột là sf::Mouse::Left, Right, Middle...",
+      "difficulty": 1
+    },
+    {
+      "question": "Sự kiện nào xảy ra khi con trỏ chuột di chuyển?",
+      "code_snippet": null,
+      "options": ["sf::Event::MouseMoved", "sf::Event::MouseWheelScrolled", "sf::Event::MouseEntered", "sf::Event::TextEntered"],
+      "correct_index": 0,
+      "explanation": "MouseMoved phát ra mỗi khi con trỏ chuột di chuyển trong cửa sổ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn thoát game khi người chơi nhấn phím Escape, kiểm tra gì?",
+      "code_snippet": null,
+      "options": ["event.key.code == sf::Keyboard::Escape", "event.key.code == sf::Keyboard::Exit", "event.type == sf::Event::Closed", "sf::Mouse::isButtonPressed(sf::Keyboard::Escape)"],
+      "correct_index": 0,
+      "explanation": "So sánh event.key.code với sf::Keyboard::Escape để phát hiện phím Escape.",
+      "difficulty": 2
+    },
+    {
+      "question": "event.key.code có kiểu dữ liệu gì?",
+      "code_snippet": null,
+      "options": ["sf::Keyboard::Key", "int", "char", "sf::Event::KeyEvent"],
+      "correct_index": 0,
+      "explanation": "event.key.code là giá trị enum sf::Keyboard::Key.",
+      "difficulty": 2
+    },
+    {
+      "question": "Sự kiện KeyPressed và KeyReleased khác nhau thế nào?",
+      "code_snippet": null,
+      "options": ["KeyPressed khi vừa nhấn, KeyReleased khi vừa nhả", "Giống hệt nhau", "KeyPressed khi nhả, KeyReleased khi nhấn", "KeyReleased không tồn tại"],
+      "correct_index": 0,
+      "explanation": "KeyPressed phát khi người chơi vừa nhấn xuống, KeyReleased khi vừa nhấc ngón tay lên.",
+      "difficulty": 2
+    },
+    {
+      "question": "Sự kiện TextEntered dùng cho việc gì?",
+      "code_snippet": null,
+      "options": ["Nhập ký tự người dùng gõ, ví dụ đặt tên", "Phát hiện chuột", "Đóng cửa sổ", "Đổi FPS"],
+      "correct_index": 0,
+      "explanation": "TextEntered dùng để nhận ký tự văn bản người dùng gõ, thường cho màn hình nhập tên.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra 'key' bao nhiêu lần khi người chơi nhấn và giữ một phím?",
+      "code_snippet": "sf::Event event;\nwhile (window.pollEvent(event)) {\n    if (event.type == sf::Event::KeyPressed)\n        cout << \"key\";\n}",
+      "options": ["Một lần cho mỗi lần nhấn mới", "Liên tục mỗi khung hình", "Không in gì", "Hai lần mỗi lần nhấn"],
+      "correct_index": 0,
+      "explanation": "KeyPressed chỉ phát khi vừa nhấn (và khi hệ điều hành lặp lại phím), không phải mỗi khung hình.",
+      "difficulty": 3
+    },
+    {
+      "question": "sf::Mouse::isButtonPressed(sf::Mouse::Left) trả về gì?",
+      "code_snippet": null,
+      "options": ["true nếu nút trái đang được giữ", "Tọa độ chuột", "Số lần đã bấm", "Nút nào vừa được bấm"],
+      "correct_index": 0,
+      "explanation": "isButtonPressed kiểm tra trạng thái giữ nút, trả về bool.",
+      "difficulty": 2
+    },
+    {
+      "question": "Xử lý sự kiện nên đặt ở đâu trong vòng lặp game?",
+      "code_snippet": null,
+      "options": ["Đầu vòng lặp, trước update và draw", "Sau display()", "Bên trong display()", "Sau khi thoát vòng lặp"],
+      "correct_index": 0,
+      "explanation": "Đọc input trước tiên để phần update và draw phản ứng kịp với hành động người chơi.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phím Space trong SFML là gì?",
+      "code_snippet": null,
+      "options": ["sf::Keyboard::Space", "sf::Keyboard::Blank", "sf::Keyboard::Bar", "sf::Keyboard::Spacebar"],
+      "correct_index": 0,
+      "explanation": "Phím cách là sf::Keyboard::Space.",
+      "difficulty": 1
+    },
+    {
+      "question": "Nếu pollEvent không được gọi trong mỗi khung hình, chuyện gì xảy ra?",
+      "code_snippet": null,
+      "options": ["Sự kiện dồn trong hàng đợi, input bị trễ hoặc bỏ lỡ", "Game tự đóng ngay", "FPS giảm về 0", "Chuột ngừng hoạt động vĩnh viễn"],
+      "correct_index": 0,
+      "explanation": "Hàng đợi sự kiện không được rút sẽ đầy, input trở nên trễ và khó đoán.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau kiểm tra điều gì?",
+      "code_snippet": "if (sf::Keyboard::isKeyPressed(sf::Keyboard::Right))\n    pos.x += speed * dt;",
+      "options": ["Khi giữ phím phải thì tăng x theo tốc độ và delta time", "Khi nhấn phím phải một lần thì tăng x", "Nút chuột phải đang được giữ", "Cửa sổ đang rộng thêm"],
+      "correct_index": 0,
+      "explanation": "isKeyPressed kiểm tra phím đang giữ; nếu đúng thì cộng thêm speed * dt vào x.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Di chuyển nhân vật theo lệnh phím",
+      "description": "Nhân vật bắt đầu ở vị trí (x, y). Dòng đầu gồm hai số nguyên x y. Dòng thứ hai là chuỗi lệnh viết liền gồm các ký tự U (lên), D (xuống), L (trái), R (phải); mỗi lệnh dịch nhân vật 10 pixel theo trục tương ứng (U giảm y, D tăng y, L giảm x, R tăng x). In ra vị trí cuối cùng dạng x y.",
+      "test_cases": [
+        { "input": "0 0\nRRUU", "expected_output": "20 -20", "is_sample": true, "note": "Đi phải rồi lên" },
+        { "input": "100 100\nLLDD", "expected_output": "80 120", "is_sample": true, "note": "Đi trái rồi xuống" },
+        { "input": "5 5\nLRUD", "expected_output": "5 5", "is_sample": false, "note": "Quay về vị trí ban đầu" },
+        { "input": "0 0\nRRRRRRRRRR", "expected_output": "100 0", "is_sample": false, "note": "Nhiều lệnh cùng hướng" }
+      ],
+      "hints": [
+        "Đọc x, y rồi đọc chuỗi lệnh bằng cin >> s (chuỗi không có khoảng trắng).",
+        "Duyệt từng ký tự trong chuỗi bằng for (char c : s).",
+        "U làm y giảm 10 (vì trục y hướng xuống), D làm y tăng 10."
+      ],
+      "solution": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    int x, y;\n    string s;\n    if (cin >> x >> y >> s) {\n        for (char c : s) {\n            if (c == 'U') y -= 10;\n            else if (c == 'D') y += 10;\n            else if (c == 'L') x -= 10;\n            else if (c == 'R') x += 10;\n        }\n        cout << x << \" \" << y;\n    }\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

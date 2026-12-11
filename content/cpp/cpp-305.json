@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "sf::Texture khác sf::Sprite thế nào?",
+      "code_snippet": null,
+      "options": ["Texture là dữ liệu ảnh, sprite là đối tượng vẽ dùng texture", "Giống hệt nhau", "Texture là đối tượng vẽ, sprite là dữ liệu ảnh", "Texture chỉ dùng cho âm thanh"],
+      "correct_index": 0,
+      "explanation": "Texture giữ dữ liệu ảnh trong bộ nhớ, còn sprite là đối tượng dùng texture để vẽ.",
+      "difficulty": 1
+    },
+    {
+      "question": "texture.loadFromFile(...) trả về kiểu gì?",
+      "code_snippet": null,
+      "options": ["bool", "void", "sf::Sprite", "int"],
+      "correct_index": 0,
+      "explanation": "loadFromFile trả về bool: true nếu nạp thành công, false nếu lỗi.",
+      "difficulty": 1
+    },
+    {
+      "question": "sprite.setTextureRect(...) nhận tham số kiểu gì?",
+      "code_snippet": null,
+      "options": ["sf::IntRect", "sf::FloatRect", "sf::Vector2f", "int"],
+      "correct_index": 0,
+      "explanation": "setTextureRect nhận sf::IntRect xác định vùng ảnh (đơn vị pixel).",
+      "difficulty": 2
+    },
+    {
+      "question": "sf::IntRect(a, b, c, d) có bốn tham số lần lượt là gì?",
+      "code_snippet": null,
+      "options": ["left, top, width, height", "x, y, x2, y2", "width, height, left, top", "top, left, height, width"],
+      "correct_index": 0,
+      "explanation": "sf::IntRect nhận (left, top, width, height): vị trí và kích thước vùng cắt.",
+      "difficulty": 2
+    },
+    {
+      "question": "Chuyện gì xảy ra nếu texture bị hủy nhưng sprite còn dùng nó?",
+      "code_snippet": null,
+      "options": ["Sprite hiện thành ô vuông trắng", "Chương trình vẫn vẽ ảnh bình thường", "Sprite tự tải lại ảnh", "Game tăng FPS"],
+      "correct_index": 0,
+      "explanation": "Nếu texture không còn tồn tại, sprite mất dữ liệu và hiển thị thành ô vuông trắng.",
+      "difficulty": 2
+    },
+    {
+      "question": "sprite.setScale(2.f, 2.f) làm gì?",
+      "code_snippet": null,
+      "options": ["Phóng to sprite gấp đôi", "Đặt kích thước sprite bằng 2 pixel", "Xoay sprite 2 độ", "Di chuyển sprite 2 pixel"],
+      "correct_index": 0,
+      "explanation": "setScale đặt tỉ lệ phóng/thu; (2, 2) là gấp đôi theo cả hai trục.",
+      "difficulty": 1
+    },
+    {
+      "question": "sprite.setRotation(45.f) quay sprite quanh điểm nào?",
+      "code_snippet": null,
+      "options": ["Quanh điểm origin của sprite", "Luôn quanh góc trên-trái", "Quanh tâm cửa sổ", "Quanh con trỏ chuột"],
+      "correct_index": 0,
+      "explanation": "Sprite xoay quanh origin; mặc định origin là (0,0) nên trùng góc trên-trái.",
+      "difficulty": 1
+    },
+    {
+      "question": "setOrigin dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Đặt điểm neo của sprite", "Đổi màu sprite", "Tải texture", "Đặt kích thước cửa sổ"],
+      "correct_index": 0,
+      "explanation": "setOrigin đặt điểm neo dùng cho setPosition, xoay và scale.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nếu file ảnh không tồn tại, texture.loadFromFile(...) sẽ?",
+      "code_snippet": null,
+      "options": ["Trả về false", "Ném ngoại lệ bắt buộc phải xử lý", "Tự tạo một ảnh mới", "Dừng chương trình ngay lập tức"],
+      "correct_index": 0,
+      "explanation": "loadFromFile trả về false khi không nạp được, người lập trình nên kiểm tra giá trị này.",
+      "difficulty": 1
+    },
+    {
+      "question": "texture.setSmooth(true) có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Làm mịn ảnh khi phóng to, đỡ răng cưa", "Tăng tốc tải ảnh", "Đổi màu ảnh", "Xoay ảnh"],
+      "correct_index": 0,
+      "explanation": "setSmooth bật lọc làm mịn, giúp ảnh phóng to trông mượt hơn.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để làm animation, ta thay đổi gì theo thời gian?",
+      "code_snippet": null,
+      "options": ["setTextureRect để chọn khung hình", "setPosition của sprite", "setScale của sprite", "setOrigin của sprite"],
+      "correct_index": 0,
+      "explanation": "Animation = đổi vùng ảnh (khung) bằng setTextureRect theo thời gian.",
+      "difficulty": 2
+    },
+    {
+      "question": "Animation có 8 khung, mỗi khung hiển thị 0.1 giây. Một giây hiển thị bao nhiêu khung?",
+      "code_snippet": null,
+      "options": ["10", "8", "0.8", "80"],
+      "correct_index": 0,
+      "explanation": "1 giây / 0.1 giây mỗi khung = 10 khung mỗi giây.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khung hình thứ k trong sprite sheet nằm ngang, chiều rộng khung FW, được cắt thế nào?",
+      "code_snippet": null,
+      "options": ["IntRect(k * FW, 0, FW, FH)", "IntRect(0, k * FW, FW, FH)", "IntRect(k, 0, FW, FH)", "IntRect(k * FW, k * FH, FW, FH)"],
+      "correct_index": 0,
+      "explanation": "Các khung nằm ngang nên lề trái là k * FW, còn top = 0.",
+      "difficulty": 3
+    },
+    {
+      "question": "sf::IntRect dùng đơn vị gì cho các thành phần?",
+      "code_snippet": null,
+      "options": ["Pixel (số nguyên)", "Mét", "Độ", "Giây"],
+      "correct_index": 0,
+      "explanation": "IntRect dùng số nguyên với đơn vị pixel để cắt vùng ảnh.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đường dẫn trong loadFromFile được tính từ đâu?",
+      "code_snippet": null,
+      "options": ["Thư mục chạy chương trình (nơi chứa file thực thi)", "Thư mục chứa file .cpp", "Ổ đĩa C:", "Gốc của hệ điều hành"],
+      "correct_index": 0,
+      "explanation": "loadFromFile dùng đường dẫn tương đối tính từ thư mục làm việc khi chạy, không phải nơi để code.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với sprite 32x32, sprite.setOrigin(16.f, 16.f) có tác dụng gì?",
+      "code_snippet": "sprite.setOrigin(16.f, 16.f);",
+      "options": ["Đặt tâm sprite ở giữa khung 32x32", "Phóng to sprite", "Đổi texture của sprite", "Không có tác dụng gì"],
+      "correct_index": 0,
+      "explanation": "Đặt origin bằng nửa kích thước ảnh thì điểm neo nằm ở tâm sprite.",
+      "difficulty": 2
+    },
+    {
+      "question": "texture.setRepeated(true) chỉ có tác dụng khi nào?",
+      "code_snippet": null,
+      "options": ["Khi setTextureRect lớn hơn kích thước ảnh gốc", "Luôn luôn, không phụ thuộc gì", "Chỉ khi tắt setSmooth", "Chỉ với sf::Music"],
+      "correct_index": 0,
+      "explanation": "Chế độ lặp chỉ thể hiện khi vùng cắt lớn hơn ảnh gốc, khi đó ảnh được lặp lại (tile).",
+      "difficulty": 3
+    },
+    {
+      "question": "getGlobalBounds() của sprite có phản ánh scale không?",
+      "code_snippet": null,
+      "options": ["Có, hộp bao to ra theo tỉ lệ scale", "Không, luôn bằng kích thước ảnh gốc", "Chỉ khi origin là (0,0)", "Chỉ đúng với hình tròn"],
+      "correct_index": 0,
+      "explanation": "getGlobalBounds() phản ánh vị trí, scale và xoay thực tế của sprite.",
+      "difficulty": 2
+    },
+    {
+      "question": "sf::Image khác sf::Texture thế nào?",
+      "code_snippet": null,
+      "options": ["Image giữ dữ liệu ảnh trên CPU để xử lý, Texture dùng để vẽ", "Giống hệt nhau", "Texture dùng để lưu âm thanh", "Image chỉ dùng cho font chữ"],
+      "correct_index": 0,
+      "explanation": "sf::Image là dữ liệu ảnh để đọc/sửa từng pixel, còn texture dùng để vẽ trên màn hình.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau làm gì?",
+      "code_snippet": "if (animClock.getElapsedTime().asSeconds() >= 0.1f) {\n    animClock.restart();\n    frame = (frame + 1) % 4;\n}",
+      "options": ["Chuyển sang khung animation kế tiếp sau mỗi 0.1 giây", "Đặt lại điểm số về 0", "Đổi FPS của game", "Dừng animation vĩnh viễn"],
+      "correct_index": 0,
+      "explanation": "Cứ đủ 0.1 giây thì tăng chỉ số khung và quay vòng trong 4 khung.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chọn khung hình animation theo thời gian",
+      "description": "Một animation có N khung, mỗi khung hiển thị trong frameDuration giây rồi chuyển sang khung kế tiếp và quay vòng. Đọc ba giá trị trên một dòng theo thứ tự t (số thực, thời gian đã trôi qua), frameDuration (số thực), N (số nguyên). In ra chỉ số khung cần hiển thị, là số nguyên trong khoảng 0..N-1.",
+      "test_cases": [
+        { "input": "0.12 0.1 4", "expected_output": "1", "is_sample": true, "note": "Sang khung thứ hai" },
+        { "input": "0.0 0.1 4", "expected_output": "0", "is_sample": true, "note": "Ngay từ đầu, khung 0" },
+        { "input": "0.45 0.1 4", "expected_output": "0", "is_sample": false, "note": "Quay vòng về khung 0" },
+        { "input": "1.0 0.25 3", "expected_output": "1", "is_sample": false, "note": "Vòng lặp với 3 khung" }
+      ],
+      "hints": [
+        "Chỉ số khung bằng số lần đã qua một frameDuration: (int)(t / frameDuration).",
+        "Chia lấy dư cho N để quay vòng: chi so = (int)(t / frameDuration) % N.",
+        "Nhớ ép sang int trước khi lấy dư để bỏ phần thập phân."
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    double t, frameDuration;\n    int n;\n    if (cin >> t >> frameDuration >> n && n > 0 && frameDuration > 0) {\n        int frame = (int)(t / frameDuration) % n;\n        cout << frame;\n    }\n    return 0;\n}",
+      "difficulty": 3
+    }
+  ]
+}

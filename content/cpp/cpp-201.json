@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "HTTP là gì?",
+      "code_snippet": null,
+      "options": ["Giao thức truyền tải dữ liệu cho web", "Ngôn ngữ lập trình", "Hệ quản trị cơ sở dữ liệu", "Trình duyệt web"],
+      "correct_index": 0,
+      "explanation": "HTTP (HyperText Transfer Protocol) là giao thức quy định cách client và server trao đổi request/response.",
+      "difficulty": 1
+    },
+    {
+      "question": "Trong mô hình client – server, bên nào khởi tạo request?",
+      "code_snippet": null,
+      "options": ["Server", "Client", "Cả hai đều khởi tạo", "Router mạng"],
+      "correct_index": 1,
+      "explanation": "Client luôn là bên chủ động gửi request; server chỉ phản hồi lại.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cổng mặc định của HTTPS là bao nhiêu?",
+      "code_snippet": null,
+      "options": ["80", "8080", "443", "22"],
+      "correct_index": 2,
+      "explanation": "HTTPS mặc định dùng cổng 443, còn HTTP dùng cổng 80.",
+      "difficulty": 1
+    },
+    {
+      "question": "Phương thức HTTP nào dùng để lấy dữ liệu?",
+      "code_snippet": null,
+      "options": ["POST", "GET", "DELETE", "PUT"],
+      "correct_index": 1,
+      "explanation": "GET dùng để đọc dữ liệu và không được thay đổi trạng thái trên server.",
+      "difficulty": 1
+    },
+    {
+      "question": "Mã trạng thái 404 biểu thị điều gì?",
+      "code_snippet": null,
+      "options": ["Thành công", "Không tìm thấy tài nguyên", "Lỗi phía server", "Chuyển hướng"],
+      "correct_index": 1,
+      "explanation": "404 Not Found nghĩa là tài nguyên client yêu cầu không tồn tại.",
+      "difficulty": 1
+    },
+    {
+      "question": "Mã trạng thái 201 Created biểu thị điều gì?",
+      "code_snippet": null,
+      "options": ["Đã tạo mới tài nguyên thành công", "Không có nội dung", "Yêu cầu không hợp lệ", "Bị cấm truy cập"],
+      "correct_index": 0,
+      "explanation": "201 được trả sau khi tạo mới một tài nguyên thành công, thường dùng với POST.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nhóm mã trạng thái 5xx biểu thị loại lỗi nào?",
+      "code_snippet": null,
+      "options": ["Thành công", "Chuyển hướng", "Lỗi phía client", "Lỗi phía server"],
+      "correct_index": 3,
+      "explanation": "5xx là lỗi xảy ra ở phía server, ví dụ 500 Internal Server Error.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phương thức nào thường được dùng để tạo mới dữ liệu?",
+      "code_snippet": null,
+      "options": ["GET", "POST", "HEAD", "TRACE"],
+      "correct_index": 1,
+      "explanation": "POST mang dữ liệu trong body và dùng để tạo mới tài nguyên.",
+      "difficulty": 2
+    },
+    {
+      "question": "WebAssembly (Wasm) cho phép làm gì với mã C++?",
+      "code_snippet": null,
+      "options": ["Chạy mã C++ trong trình duyệt", "Thay thế giao thức HTTP", "Quản lý cơ sở dữ liệu", "Sinh mã CSS"],
+      "correct_index": 0,
+      "explanation": "Wasm biên dịch C++ thành mã nhị phân chạy được trong môi trường trình duyệt.",
+      "difficulty": 3
+    },
+    {
+      "question": "CGI / FastCGI trong web dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Kết nối web server với chương trình sinh nội dung động", "Mã hóa mật khẩu", "Nén ảnh", "Phân giải tên miền"],
+      "correct_index": 0,
+      "explanation": "CGI/FastCGI là giao diện cho phép web server gọi một chương trình (ví dụ C++) để sinh nội dung động.",
+      "difficulty": 3
+    },
+    {
+      "question": "Chuyển hướng (redirect) thuộc nhóm mã trạng thái nào?",
+      "code_snippet": null,
+      "options": ["1xx", "2xx", "3xx", "4xx"],
+      "correct_index": 2,
+      "explanation": "3xx báo client cần đi tới một địa chỉ khác, ví dụ 301 Moved Permanently.",
+      "difficulty": 2
+    },
+    {
+      "question": "Mã trạng thái 204 nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Không tìm thấy", "Thành công nhưng không có nội dung trả về", "Lỗi server", "Yêu cầu sai"],
+      "correct_index": 1,
+      "explanation": "204 No Content báo thành công nhưng response không kèm body, hay dùng khi xóa.",
+      "difficulty": 3
+    },
+    {
+      "question": "Header trong HTTP được viết theo dạng nào?",
+      "code_snippet": null,
+      "options": ["key=value", "Tên: giá trị", "<key>value</key>", "Tên -> giá trị"],
+      "correct_index": 1,
+      "explanation": "Mỗi header là một dòng dạng Tên: giá trị, ví dụ Content-Type: application/json.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao GET không được thay đổi dữ liệu trên server?",
+      "code_snippet": null,
+      "options": ["Vì GET phải là phương thức an toàn (safe)", "Vì GET quá chậm", "Vì GET không có header", "Vì GET chỉ chạy trên HTTPS"],
+      "correct_index": 0,
+      "explanation": "GET phải an toàn: gọi nhiều lần vẫn không thay đổi trạng thái tài nguyên.",
+      "difficulty": 2
+    },
+    {
+      "question": "Mã trạng thái 400 biểu thị điều gì?",
+      "code_snippet": null,
+      "options": ["Yêu cầu của client sai", "Thành công", "Lỗi server", "Chuyển hướng vĩnh viễn"],
+      "correct_index": 0,
+      "explanation": "400 Bad Request nghĩa là dữ liệu hoặc định dạng request gửi lên không hợp lệ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "std::string s = \"GET / HTTP/1.1\";\nstd::cout << s.substr(0, 3);",
+      "options": ["GET", "HTTP", "/ HT", "1.1"],
+      "correct_index": 0,
+      "explanation": "substr(0, 3) lấy 3 ký tự đầu của dòng request, chính là method GET.",
+      "difficulty": 3
+    },
+    {
+      "question": "HTTP hoạt động trên nền giao thức nào?",
+      "code_snippet": null,
+      "options": ["UDP", "TCP", "ICMP", "FTP"],
+      "correct_index": 1,
+      "explanation": "HTTP chạy trên TCP để đảm bảo dữ liệu đến đúng thứ tự và đầy đủ.",
+      "difficulty": 3
+    },
+    {
+      "question": "Phương thức nào dùng để cập nhật một phần tài nguyên?",
+      "code_snippet": null,
+      "options": ["PUT", "POST", "PATCH", "GET"],
+      "correct_index": 2,
+      "explanation": "PATCH cập nhật một phần; PUT thường thay thế toàn bộ tài nguyên.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao người ta chọn C++ để viết backend web?",
+      "code_snippet": null,
+      "options": ["Cú pháp ngắn nhất", "Hiệu năng cao và tiêu tốn ít tài nguyên", "Dễ học nhất", "Nhiều thư viện web nhất"],
+      "correct_index": 1,
+      "explanation": "C++ nổi bật ở tốc độ và mức tiêu thụ tài nguyên thấp, hợp với backend hiệu năng cao.",
+      "difficulty": 1
+    },
+    {
+      "question": "Keep-alive trong HTTP nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Giữ kết nối để tái sử dụng cho request sau", "Mã hóa dữ liệu", "Nén nội dung", "Tự động xóa cookie"],
+      "correct_index": 0,
+      "explanation": "Keep-alive giữ kết nối TCP mở để giảm chi phí thiết lập lại cho các request tiếp theo.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Phân nhóm mã trạng thái HTTP",
+      "description": "Đọc một mã trạng thái HTTP là số nguyên dương (100..599). In ra nhóm của nó theo định dạng `<nhóm>xx: <ý nghĩa>`.\n\nÝ nghĩa theo nhóm:\n- 1: Thông tin\n- 2: Thành công\n- 3: Chuyển hướng\n- 4: Lỗi máy khách\n- 5: Lỗi máy chủ\n- Các trường hợp khác (nhóm khác 1..5): Không xác định",
+      "test_cases": [
+        { "input": "200", "expected_output": "2xx: Thành công", "is_sample": true, "note": "Mã thành công phổ biến" },
+        { "input": "404", "expected_output": "4xx: Lỗi máy khách", "is_sample": true, "note": "Không tìm thấy" },
+        { "input": "301", "expected_output": "3xx: Chuyển hướng", "is_sample": false, "note": "Chuyển hướng vĩnh viễn" },
+        { "input": "500", "expected_output": "5xx: Lỗi máy chủ", "is_sample": false, "note": "Lỗi phía server" }
+      ],
+      "hints": [
+        "Nhóm = mã chia nguyên cho 100: nhóm = code / 100.",
+        "Dùng if/else hoặc switch theo nhóm để chọn chuỗi ý nghĩa.",
+        "In ra: cout << nhóm << \"xx: \" << ýNghĩa;"
+      ],
+      "solution": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    int code;\n    if (!(cin >> code)) return 0;\n    int group = code / 100;\n    string msg;\n    switch (group) {\n        case 1: msg = \"Thông tin\"; break;\n        case 2: msg = \"Thành công\"; break;\n        case 3: msg = \"Chuyển hướng\"; break;\n        case 4: msg = \"Lỗi máy khách\"; break;\n        case 5: msg = \"Lỗi máy chủ\"; break;\n        default: msg = \"Không xác định\";\n    }\n    cout << group << \"xx: \" << msg;\n    return 0;\n}",
+      "difficulty": 1
+    }
+  ]
+}

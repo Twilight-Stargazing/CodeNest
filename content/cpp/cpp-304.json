@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "sf::Clock dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Đo thời gian (khoảng thời gian trôi qua)", "Lưu vị trí của vật", "Vẽ hình tròn", "Phát âm thanh"],
+      "correct_index": 0,
+      "explanation": "sf::Clock là đồng hồ đo thời gian, thường dùng để tính delta time.",
+      "difficulty": 1
+    },
+    {
+      "question": "clock.restart() khác clock.getElapsedTime() ở điểm nào?",
+      "code_snippet": null,
+      "options": ["restart đặt lại bộ đếm về 0, getElapsedTime thì không", "Giống hệt nhau", "getElapsedTime đặt lại bộ đếm", "restart chỉ trả về mili giây"],
+      "correct_index": 0,
+      "explanation": "restart vừa trả về thời gian đã trôi qua vừa đặt lại bộ đếm; getElapsedTime chỉ đọc mà không đặt lại.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vị trí mới của vật được cập nhật theo công thức nào?",
+      "code_snippet": null,
+      "options": ["vi tri + van toc * dt", "vi tri * van toc", "van toc / dt", "dt / van toc"],
+      "correct_index": 0,
+      "explanation": "Mỗi khung hình vật đi thêm van toc * dt pixel, nên cộng vào vị trí hiện tại.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vận tốc âm trên trục y nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Vật đi lên trên", "Vật đi sang trái", "Vật đứng yên", "Vật đi xuống"],
+      "correct_index": 0,
+      "explanation": "Trục y hướng xuống, nên vận tốc y âm làm vật đi lên.",
+      "difficulty": 1
+    },
+    {
+      "question": "getGlobalBounds() trả về kiểu gì?",
+      "code_snippet": null,
+      "options": ["sf::FloatRect", "sf::Vector2f", "sf::IntRect", "bool"],
+      "correct_index": 0,
+      "explanation": "getGlobalBounds() trả về hộp bao kiểu sf::FloatRect.",
+      "difficulty": 1
+    },
+    {
+      "question": "sf::FloatRect có những trường nào?",
+      "code_snippet": null,
+      "options": ["left, top, width, height", "x, y, w, h", "min, max", "position, size"],
+      "correct_index": 0,
+      "explanation": "sf::FloatRect gồm các trường left, top, width, height.",
+      "difficulty": 1
+    },
+    {
+      "question": "a.intersects(b) trả về gì?",
+      "code_snippet": null,
+      "options": ["true nếu hai hộp bao giao nhau", "Vùng giao nhau dạng hình chữ nhật", "Khoảng cách giữa hai hộp", "Không trả về gì"],
+      "correct_index": 0,
+      "explanation": "intersects trả về bool cho biết hai hộp bao có giao nhau (chồng lên nhau) hay không.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để chặn nhân vật không vượt qua biên trái màn hình, kiểm tra gì?",
+      "code_snippet": null,
+      "options": ["getGlobalBounds().left < 0", "velocity.x < 0", "window.getSize().x < 0", "getPosition().y < 0"],
+      "correct_index": 0,
+      "explanation": "Nếu mép trái của hộp bao nhỏ hơn 0 thì nhân vật đã vượt biên trái.",
+      "difficulty": 2
+    },
+    {
+      "question": "window.getSize() trả về kiểu gì?",
+      "code_snippet": null,
+      "options": ["sf::Vector2u (số nguyên không dấu)", "sf::Vector2f", "sf::FloatRect", "int"],
+      "correct_index": 0,
+      "explanation": "Kích thước cửa sổ là sf::Vector2u, các thành phần là số nguyên không dấu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao nên ép kích thước cửa sổ sang float trước khi so sánh với tọa độ vật?",
+      "code_snippet": null,
+      "options": ["Tránh lỗi với số không dấu khi thực hiện phép trừ", "Để tăng FPS", "Để đổi màu nền", "Không cần thiết vì tự động"],
+      "correct_index": 0,
+      "explanation": "Phép trừ trên số không dấu có thể cho kết quả sai (bị quấn vòng) nên cần ép sang float.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau cập nhật gì?",
+      "code_snippet": "pos.x += v.x * dt;\npos.y += v.y * dt;\nshape.setPosition(pos);",
+      "options": ["Vị trí của vật theo vận tốc và delta time", "Vận tốc của vật theo vị trí", "Màu sắc của vật", "Kích thước của vật"],
+      "correct_index": 0,
+      "explanation": "Cộng vận tốc nhân delta time vào vị trí để cập nhật vị trí mới.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tunneling trong va chạm nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Vật xuyên qua vật khác khi dt quá lớn", "Vật bị vẽ sai màu", "Chương trình bị treo", "Vật mất texture"],
+      "correct_index": 0,
+      "explanation": "Khi dt quá lớn, vật nhảy một bước xa nên có thể vượt qua vật khác mà không phát hiện va chạm.",
+      "difficulty": 3
+    },
+    {
+      "question": "Biên phải của sf::FloatRect b được viết thế nào?",
+      "code_snippet": null,
+      "options": ["b.left + b.width", "b.right", "b.maxX", "b.width"],
+      "correct_index": 0,
+      "explanation": "sf::FloatRect không có trường right; biên phải bằng left + width.",
+      "difficulty": 3
+    },
+    {
+      "question": "Để kiểm tra hai hình tròn chạm nhau, dùng công thức nào?",
+      "code_snippet": null,
+      "options": ["dx*dx + dy*dy <= (r1+r2)*(r1+r2)", "dx + dy <= r1 + r2", "dx*dx + dy*dy <= r1*r1", "abs(dx) <= r1"],
+      "correct_index": 0,
+      "explanation": "Hai hình tròn chạm nhau khi khoảng cách tâm bình phương <= bình phương tổng hai bán kính.",
+      "difficulty": 3
+    },
+    {
+      "question": "Khi bóng nảy tới biên phải màn hình, cần đổi gì để bật lại?",
+      "code_snippet": null,
+      "options": ["Đảo dấu vận tốc x", "Đảo dấu vận tốc y", "Đặt vận tốc về 0", "Tăng bán kính bóng"],
+      "correct_index": 0,
+      "explanation": "Chạm biên trái/phải theo trục x thì đảo dấu vận tốc x để bóng bật lại theo chiều ngang.",
+      "difficulty": 2
+    },
+    {
+      "question": "move(dx, dy) khác setPosition(x, y) ở điểm nào?",
+      "code_snippet": null,
+      "options": ["move dịch tương đối, setPosition đặt vị trí tuyệt đối", "Giống hệt nhau", "move đặt vị trí tuyệt đối", "setPosition chỉ dùng cho sprite"],
+      "correct_index": 0,
+      "explanation": "move cộng thêm độ lệch vào vị trí hiện tại; setPosition đặt vị trí chính xác.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với dt = 0.02 và vx = 100, vật dịch bao nhiêu pixel trên trục x trong khung hình đó?",
+      "code_snippet": null,
+      "options": ["2", "20", "0.02", "100"],
+      "correct_index": 0,
+      "explanation": "Quãng đường = vx * dt = 100 * 0.02 = 2 pixel.",
+      "difficulty": 2
+    },
+    {
+      "question": "Thứ tự đúng khi xử lý va chạm trong một khung hình là gì?",
+      "code_snippet": null,
+      "options": ["Cập nhật vị trí rồi mới kiểm tra va chạm", "Kiểm tra va chạm rồi mới cập nhật vị trí", "Chỉ kiểm tra va chạm lúc vẽ", "Không cần theo thứ tự"],
+      "correct_index": 0,
+      "explanation": "Phải cập nhật vị trí mới trước, rồi kiểm tra va chạm dựa trên vị trí hiện tại.",
+      "difficulty": 2
+    },
+    {
+      "question": "getGlobalBounds() có tính đến setOrigin không?",
+      "code_snippet": null,
+      "options": ["Có, nó dùng tọa độ thực tế của vật trên màn hình", "Không, luôn bắt đầu từ (0,0)", "Chỉ đúng với sprite", "Chỉ đúng với hình tròn"],
+      "correct_index": 0,
+      "explanation": "getGlobalBounds() phản ánh vị trí, origin và scale thực tế của vật.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vận tốc trong game SFML thường đo bằng đơn vị gì?",
+      "code_snippet": null,
+      "options": ["Pixel trên giây", "Mét trên giây", "Khung hình trên giây", "Giây"],
+      "correct_index": 0,
+      "explanation": "Tọa độ tính bằng pixel nên vận tốc là pixel/giây; nhân với dt (giây) ra pixel.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Kiểm tra va chạm hai hình chữ nhật (AABB)",
+      "description": "Hai hình chữ nhật trong hệ tọa độ SFML, mỗi hình cho bởi góc trên-trái (x, y) và kích thước (w, h). Dữ liệu vào gồm 8 số nguyên trên một dòng: x1 y1 w1 h1 x2 y2 w2 h2. In ra VA CHAM nếu hai hộp bao giao nhau (chồng lên nhau), ngược lại in KHONG. Chỉ chạm đúng mép cạnh không tính là giao nhau.",
+      "test_cases": [
+        { "input": "0 0 100 100 50 50 100 100", "expected_output": "VA CHAM", "is_sample": true, "note": "Hai hộp chồng lên nhau" },
+        { "input": "0 0 100 100 200 200 50 50", "expected_output": "KHONG", "is_sample": true, "note": "Hai hộp rời nhau" },
+        { "input": "0 0 100 50 100 0 100 50", "expected_output": "KHONG", "is_sample": false, "note": "Chỉ chạm đúng mép cạnh" },
+        { "input": "10 10 30 30 20 20 5 5", "expected_output": "VA CHAM", "is_sample": false, "note": "Hộp nhỏ nằm trong hộp lớn" }
+      ],
+      "hints": [
+        "Hai hộp giao nhau khi và chỉ khi chúng chồng trên cả trục x lẫn trục y.",
+        "Trục x chồng: x2 < x1 + w1 && x1 < x2 + w2.",
+        "Dùng dấu < (không phải <=) để đúng như SFML: chỉ chạm mép thì không tính là va chạm."
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x1, y1, w1, h1, x2, y2, w2, h2;\n    if (cin >> x1 >> y1 >> w1 >> h1 >> x2 >> y2 >> w2 >> h2) {\n        bool overlapX = x2 < x1 + w1 && x1 < x2 + w2;\n        bool overlapY = y2 < y1 + h1 && y1 < y2 + h2;\n        cout << (overlapX && overlapY ? \"VA CHAM\" : \"KHONG\");\n    }\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

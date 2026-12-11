@@ -1,0 +1,184 @@
+{
+  "quizzes": [
+    {
+      "question": "Mục tiêu của bài dự án tổng hợp này là gì?",
+      "code_snippet": null,
+      "options": ["Ghép HTTP, route, JSON và mã trạng thái thành một REST API hoàn chỉnh", "Học CSS", "Học SQL nâng cao", "Học lập trình đồ họa"],
+      "correct_index": 0,
+      "explanation": "Bài cuối ghép mọi kiến thức trước đó thành một API todo chạy thật.",
+      "difficulty": 1
+    },
+    {
+      "question": "Luồng xử lý một request trong API được mô tả đúng là gì?",
+      "code_snippet": null,
+      "options": ["Router -> Handler -> Lưu trữ -> Response", "Response -> Router -> Handler", "Handler -> Router -> Lưu trữ", "Lưu trữ -> Router -> Handler"],
+      "correct_index": 0,
+      "explanation": "Router chọn handler, handler xử lý và gọi lưu trữ, rồi tạo response trả về client.",
+      "difficulty": 2
+    },
+    {
+      "question": "Endpoint để lấy chi tiết ghi chú có id 5 là gì?",
+      "code_snippet": null,
+      "options": ["GET /todos/5", "GET /todos?id=5", "GET /todo/5/detail", "POST /todos/5"],
+      "correct_index": 0,
+      "explanation": "Tài nguyên cụ thể nằm ở /todos/{id}, method GET.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi nào API todo nên trả 404?",
+      "code_snippet": null,
+      "options": ["Khi truy cập id không tồn tại", "Khi tạo thành công", "Khi xóa thành công", "Khi liệt kê danh sách"],
+      "correct_index": 0,
+      "explanation": "404 báo tài nguyên với id đó không tồn tại.",
+      "difficulty": 1
+    },
+    {
+      "question": "PUT /todos/{id} dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Cập nhật ghi chú", "Tạo ghi chú mới", "Xóa ghi chú", "Liệt kê ghi chú"],
+      "correct_index": 0,
+      "explanation": "PUT trên tài nguyên cụ thể dùng để thay đổi nội dung của nó.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đối tượng todo trong bài gồm những trường nào?",
+      "code_snippet": null,
+      "options": ["id, title, done", "name, age", "x, y", "url, method"],
+      "correct_index": 0,
+      "explanation": "Mỗi ghi chú có id, tiêu đề và trạng thái hoàn thành.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi gửi JSON bằng curl, cần đặt Content-Type là gì?",
+      "code_snippet": null,
+      "options": ["application/json", "text/plain", "application/x-www-form-urlencoded", "multipart/form-data"],
+      "correct_index": 0,
+      "explanation": "Body JSON cần content-type application/json.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cờ nào của curl dùng để thêm header?",
+      "code_snippet": null,
+      "options": ["-H", "-X", "-d", "-o"],
+      "correct_index": 0,
+      "explanation": "-H \"Ten: giaTri\" thêm một header vào request.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cờ nào của curl dùng để gửi body dữ liệu?",
+      "code_snippet": null,
+      "options": ["-d", "-H", "-X", "-o"],
+      "correct_index": 0,
+      "explanation": "-d gửi dữ liệu trong body (mặc định kèm method POST).",
+      "difficulty": 3
+    },
+    {
+      "question": "Biên dịch một server dùng thư viện header-only đa luồng (Linux) cần cờ nào?",
+      "code_snippet": null,
+      "options": ["-pthread", "-lm", "-ldl", "-static"],
+      "correct_index": 0,
+      "explanation": "Cần -pthread để liên kết thư viện luồng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau làm gì?",
+      "code_snippet": "if (body.contains(\"title\")) it->second.title = body[\"title\"].get<std::string>();",
+      "options": ["Cập nhật title nếu client có gửi trường title", "Xóa trường title", "Tạo todo mới", "In ra title"],
+      "correct_index": 0,
+      "explanation": "Chỉ cập nhật title khi trường này tồn tại trong JSON gửi lên, phù hợp cập nhật một phần.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao cần kiểm tra body.is_discarded() trước khi dùng JSON trong POST?",
+      "code_snippet": null,
+      "options": ["Để phát hiện JSON sai và trả 400", "Để chương trình chạy nhanh hơn", "Không cần thiết", "Để nén dữ liệu"],
+      "correct_index": 0,
+      "explanation": "is_discarded() báo JSON không hợp lệ; khi đó nên trả 400 thay vì xử lý tiếp.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trả mã 201 trong POST nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Tài nguyên đã được tạo", "Không có nội dung", "Có lỗi xảy ra", "Yêu cầu bị chuyển hướng"],
+      "correct_index": 0,
+      "explanation": "201 Created báo tạo mới thành công.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để dữ liệu tồn tại sau khi tắt server, nên thay std::map bằng gì?",
+      "code_snippet": null,
+      "options": ["SQLite", "std::vector", "std::string", "Cookie"],
+      "correct_index": 0,
+      "explanation": "SQLite lưu dữ liệu xuống file nên không mất khi khởi động lại.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong Postman, nhập body JSON ở đâu?",
+      "code_snippet": null,
+      "options": ["Body -> raw -> JSON", "Header", "Params", "Tests"],
+      "correct_index": 0,
+      "explanation": "Chọn tab Body, chế độ raw, định dạng JSON rồi dán nội dung.",
+      "difficulty": 1
+    },
+    {
+      "question": "Với đoạn mã sau, nếu id không tồn tại thì response là gì?",
+      "code_snippet": "if (store.erase(id) == 0) notFound(res);\nelse res.status = 204;",
+      "options": ["404", "204", "201", "200"],
+      "correct_index": 0,
+      "explanation": "erase trả 0 khi không xóa được gì nên gọi notFound -> 404.",
+      "difficulty": 3
+    },
+    {
+      "question": "Lọc ghi chú theo trạng thái như GET /todos?done=true dùng loại tham số nào?",
+      "code_snippet": null,
+      "options": ["Query param", "Path param", "Header", "Body"],
+      "correct_index": 0,
+      "explanation": "Phần sau dấu ? là query param, dùng để lọc dữ liệu.",
+      "difficulty": 3
+    },
+    {
+      "question": "Một cách phổ biến để xác thực API là gì?",
+      "code_snippet": null,
+      "options": ["Dùng token trong header", "Nhét mật khẩu vào URL", "Dùng cookie màu", "Không cần xác thực"],
+      "correct_index": 0,
+      "explanation": "Client gửi token (ví dụ Authorization header) để server xác thực.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao cần mutex bảo vệ kho dữ liệu dùng chung?",
+      "code_snippet": null,
+      "options": ["Vì nhiều request được xử lý song song", "Để nén dữ liệu", "Để sắp xếp dữ liệu", "Không cần thiết"],
+      "correct_index": 0,
+      "explanation": "Server phục vụ đa luồng; cần khóa để tránh tranh chấp dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trả về mảng JSON với mã 200 cho GET /todos có đúng chuẩn REST không?",
+      "code_snippet": null,
+      "options": ["Đúng", "Sai vì phải trả HTML", "Sai vì phải trả 201", "Sai vì phải trả 204"],
+      "correct_index": 0,
+      "explanation": "200 kèm biểu diễn JSON của tập hợp tài nguyên là đúng chuẩn REST.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Mô phỏng API todo hoàn chỉnh",
+      "description": "Mô phỏng API quản lý ghi chú. Dòng đầu là số nguyên n (số lệnh). Mỗi lệnh trên một dòng, thuộc một trong các dạng:\n- `add <title>`: tạo ghi chú mới với id tự tăng (bắt đầu từ 1), in `201 <id>`.\n- `list`: in từng ghi chú theo id tăng dần dạng `[ ] <id> <title>` nếu chưa xong, `[x] <id> <title>` nếu đã xong; nếu chưa có ghi chú nào in `EMPTY`.\n- `toggle <id>`: đảo trạng thái done, in `200` nếu tìm thấy, ngược lại `404`.\n- `delete <id>`: xóa, in `204` nếu tìm thấy, ngược lại `404`.\n\nMỗi kết quả in trên một dòng.",
+      "test_cases": [
+        { "input": "4\nadd Mua_sua\nadd Hoc_bai\nlist\ndelete 1", "expected_output": "201 1\n201 2\n[ ] 1 Mua_sua\n[ ] 2 Hoc_bai\n204", "is_sample": true, "note": "Thêm, liệt kê, xóa" },
+        { "input": "3\nadd Task\ntoggle 1\nlist", "expected_output": "201 1\n200\n[x] 1 Task", "is_sample": true, "note": "Đánh dấu hoàn thành" },
+        { "input": "2\nlist\ndelete 9", "expected_output": "EMPTY\n404", "is_sample": false, "note": "Danh sách rỗng và xóa id không có" },
+        { "input": "4\nadd A\nadd B\ntoggle 2\nlist", "expected_output": "201 1\n201 2\n200\n[ ] 1 A\n[x] 2 B", "is_sample": false, "note": "Nhiều ghi chú, toggle một cái" }
+      ],
+      "hints": [
+        "Dùng std::map<int, Todo> với struct Todo { string title; bool done; }.",
+        "id tự tăng bằng một biến nextId khởi tạo 1, tăng sau mỗi lần add.",
+        "map duyệt theo id tăng dần nên list chỉ cần vòng lặp for (auto& [id, t] : store).",
+        "toggle dùng it->second.done = !it->second.done; delete dùng store.erase(id)."
+      ],
+      "solution": "#include <iostream>\n#include <map>\n#include <string>\nusing namespace std;\n\nstruct Todo { string title; bool done = false; };\n\nint main() {\n    int n;\n    if (!(cin >> n)) return 0;\n    map<int, Todo> store;\n    int nextId = 1;\n    for (int i = 0; i < n; ++i) {\n        string cmd;\n        cin >> cmd;\n        if (cmd == \"add\") {\n            string title;\n            cin >> title;\n            store[nextId] = Todo{title, false};\n            cout << \"201 \" << nextId << \"\\n\";\n            ++nextId;\n        } else if (cmd == \"list\") {\n            if (store.empty()) cout << \"EMPTY\\n\";\n            for (auto& [id, t] : store)\n                cout << (t.done ? \"[x] \" : \"[ ] \") << id << \" \" << t.title << \"\\n\";\n        } else if (cmd == \"toggle\") {\n            int id; cin >> id;\n            auto it = store.find(id);\n            if (it != store.end()) { it->second.done = !it->second.done; cout << \"200\\n\"; }\n            else cout << \"404\\n\";\n        } else if (cmd == \"delete\") {\n            int id; cin >> id;\n            if (store.erase(id)) cout << \"204\\n\";\n            else cout << \"404\\n\";\n        }\n    }\n    return 0;\n}",
+      "difficulty": 3
+    }
+  ]
+}

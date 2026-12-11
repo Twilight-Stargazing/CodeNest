@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Cấu trúc dữ liệu nào lưu cặp khóa - giá trị trong STL?",
+      "code_snippet": null,
+      "options": ["pair", "map", "set", "vector"],
+      "correct_index": 1,
+      "explanation": "map ánh xạ khóa (key) sang giá trị (value).",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "set<int> s = {3, 1, 2, 3, 1};\ncout << s.size();",
+      "options": ["5", "3", "1", "2"],
+      "correct_index": 1,
+      "explanation": "set tự loại bỏ trùng lặp, còn {1, 2, 3} nên size = 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Thành viên nào của pair truy cập giá trị thứ nhất và thứ hai?",
+      "code_snippet": null,
+      "options": ["first và second", "key và value", "a và b", "x và y"],
+      "correct_index": 0,
+      "explanation": "pair có hai thành viên .first và .second.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào sắp xếp một vector v tăng dần?",
+      "code_snippet": null,
+      "options": ["v.sort()", "sort(v.begin(), v.end())", "order(v)", "v.ascending()"],
+      "correct_index": 1,
+      "explanation": "STL dùng hàm sort với iterator đầu và cuối.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {4, 1, 3};\ncout << *max_element(v.begin(), v.end());",
+      "options": ["1", "3", "4", "8"],
+      "correct_index": 2,
+      "explanation": "max_element trả về iterator tới phần tử lớn nhất, giải tham chiếu được 4.",
+      "difficulty": 3
+    },
+    {
+      "question": "map trong C++ tự sắp xếp các phần tử theo gì?",
+      "code_snippet": null,
+      "options": ["Thứ tự chèn", "Theo khóa (key)", "Theo giá trị", "Ngẫu nhiên"],
+      "correct_index": 1,
+      "explanation": "std::map giữ các phần tử sắp xếp theo khóa tăng dần.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khác biệt chính giữa map và unordered_map là gì?",
+      "code_snippet": null,
+      "options": ["Giống hệt nhau", "unordered_map nhanh hơn nhưng không giữ thứ tự", "map không lưu khóa", "unordered_map chậm hơn"],
+      "correct_index": 1,
+      "explanation": "unordered_map dùng bảng băm, tra cứu trung bình O(1) nhưng không sắp xếp.",
+      "difficulty": 3
+    },
+    {
+      "question": "Kiểm tra key \"x\" có trong map m hay không, viết thế nào?",
+      "code_snippet": null,
+      "options": ["m.has(\"x\")", "m.count(\"x\") > 0", "m.exists(\"x\")", "m.find(\"x\") == true"],
+      "correct_index": 1,
+      "explanation": "count() trả về 1 nếu khóa tồn tại, 0 nếu không.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "map<string, int> m;\nm[\"a\"] = 1;\nm[\"a\"] = 2;\ncout << m.size();",
+      "options": ["1", "2", "3", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "Gán lại cùng khóa 'a' không thêm phần tử mới, size = 1.",
+      "difficulty": 2
+    },
+    {
+      "question": "Từ khóa auto trong for (auto x : v) có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Khai báo biến toàn cục", "Tự suy luận kiểu cho biến x", "Tăng tốc vòng lặp", "Xóa phần tử"],
+      "correct_index": 1,
+      "explanation": "auto để trình biên dịch tự suy ra kiểu, code gọn hơn.",
+      "difficulty": 2
+    },
+    {
+      "question": "count(v.begin(), v.end(), 5) làm gì?",
+      "code_snippet": null,
+      "options": ["Đếm số phần tử khác 5", "Đếm số lần giá trị 5 xuất hiện", "Xóa các phần tử 5", "Sắp xếp dãy"],
+      "correct_index": 1,
+      "explanation": "std::count đếm số phần tử bằng giá trị cho trước.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cấu trúc nào phù hợp nhất để lưu một tập hợp không trùng và luôn sắp xếp?",
+      "code_snippet": null,
+      "options": ["vector", "set", "pair", "queue"],
+      "correct_index": 1,
+      "explanation": "std::set là tập hợp không trùng, các phần tử luôn được sắp xếp.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "set<int> s = {5, 3, 1};\nfor (int x : s) cout << x;",
+      "options": ["531", "135", "1 3 5", "315"],
+      "correct_index": 1,
+      "explanation": "set duyệt theo thứ tự sắp xếp tăng dần: 1, 3, 5 -> in '135'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cần include thư viện nào để dùng sort và reverse?",
+      "code_snippet": null,
+      "options": ["<vector>", "<algorithm>", "<sort>", "<std>"],
+      "correct_index": 1,
+      "explanation": "Các thuật toán như sort, reverse nằm trong <algorithm>.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "pair<int, int> p = {3, 4};\ncout << p.first * p.second;",
+      "options": ["34", "12", "7", "43"],
+      "correct_index": 1,
+      "explanation": "p.first = 3, p.second = 4, tích = 12.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "map<string, int> m;\ncout << m[\"moi\"];",
+      "options": ["0", "Lỗi", "nullptr", "1"],
+      "correct_index": 0,
+      "explanation": "Truy cập khóa chưa có sẽ tạo phần tử mới với giá trị 0 mặc định cho int.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "set<int> s;\ns.insert(1);\ns.insert(1);\ncout << s.size();",
+      "options": ["0", "1", "2", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "set loại bỏ trùng lặp nên chỉ còn một phần tử 1, size = 1.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cần include thư viện nào để dùng std::map?",
+      "code_snippet": null,
+      "options": ["<map>", "<hash>", "<vector>", "<set>"],
+      "correct_index": 0,
+      "explanation": "std::map được khai báo trong header <map>.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "vector<int> v = {5, 2, 8};\ncout << *min_element(v.begin(), v.end());",
+      "options": ["2", "5", "8", "15"],
+      "correct_index": 0,
+      "explanation": "min_element trả về iterator tới phần tử nhỏ nhất, giải tham chiếu được 2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cấu trúc STL nào là hàng đợi hai đầu?",
+      "code_snippet": null,
+      "options": ["stack", "queue", "deque", "set"],
+      "correct_index": 2,
+      "explanation": "deque (double-ended queue) cho phép thêm và xóa ở cả hai đầu.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Đếm tần suất bằng map",
+      "description": "Đọc số nguyên $n$, sau đó đọc $n$ số nguyên. Dùng `map` để đếm số lần xuất hiện của mỗi giá trị. In ra các giá trị **theo thứ tự tăng dần**, mỗi dòng gồm giá trị và số lần xuất hiện, cách nhau bởi dấu cách.",
+      "test_cases": [
+        { "input": "5\n3 1 3 2 1", "expected_output": "1 2\n2 1\n3 2", "is_sample": true, "note": "Đếm tần suất, in theo thứ tự tăng dần" },
+        { "input": "3\n7 7 7", "expected_output": "7 3", "is_sample": true, "note": "Một giá trị lặp lại" },
+        { "input": "1\n42", "expected_output": "42 1", "is_sample": false, "note": "Trường hợp biên: một phần tử" },
+        { "input": "4\n-1 0 -1 0", "expected_output": "-1 2\n0 2", "is_sample": false, "note": "Trường hợp đặc biệt: có số âm" }
+      ],
+      "hints": [
+        "Khai báo map<int, int> dem;",
+        "Lặp n lần: đọc x rồi dem[x]++.",
+        "Duyệt map bằng for (auto &kv : dem) — map tự sắp theo khóa tăng dần."
+      ],
+      "solution": "#include <iostream>\n#include <map>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    map<int, int> dem;\n    for (int i = 0; i < n; i++) {\n        int x;\n        cin >> x;\n        dem[x]++;\n    }\n    for (auto &kv : dem) {\n        cout << kv.first << \" \" << kv.second << endl;\n    }\n    return 0;\n}",
+      "difficulty": 3
+    }
+  ]
+}

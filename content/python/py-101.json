@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Hàm nào trong Python dùng để in dữ liệu ra màn hình?",
+      "code_snippet": null,
+      "options": ["echo()", "console.log()", "print()", "printf()"],
+      "correct_index": 2,
+      "explanation": "Trong Python, hàm xuất dữ liệu tiêu chuẩn ra màn hình là print().",
+      "difficulty": 1
+    },
+    {
+      "question": "Kết quả xuất ra màn hình của đoạn mã sau là gì?",
+      "code_snippet": "a = 6\nb = 3\nprint(a * b + 2)",
+      "options": ["20", "30", "18", "Lỗi cú pháp"],
+      "correct_index": 0,
+      "explanation": "Toán tử nhân có độ ưu tiên cao hơn cộng: 6 * 3 = 18, sau đó 18 + 2 = 20.",
+      "difficulty": 1
+    },
+    {
+      "question": "Ký tự nào được dùng để bắt đầu một dòng chú thích (comment) trong Python?",
+      "code_snippet": null,
+      "options": ["//", "/*", "#", "--"],
+      "correct_index": 2,
+      "explanation": "Python dùng ký tự '#' để viết chú thích trên một dòng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn code sau có lỗi gì khi chạy?",
+      "code_snippet": "x = 10\nif x > 5:\nprint('Lon hon 5')",
+      "options": ["Lỗi NameError", "Lỗi IndentationError", "Lỗi TypeError", "Chạy bình thường không lỗi"],
+      "correct_index": 1,
+      "explanation": "Python bắt buộc phải thụt lề cho khối lệnh bên trong mệnh đề 'if'. Thiếu thụt lề sẽ gây lỗi IndentationError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau sẽ in ra gì trên console?",
+      "code_snippet": "print('Code', 'Nest', sep='-')",
+      "options": ["Code Nest", "Code-Nest", "Code, Nest", "Lỗi TypeError"],
+      "correct_index": 1,
+      "explanation": "Tham số sep='-' chỉ định dấu ngăn cách giữa các giá trị in ra, kết quả là 'Code-Nest'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kết quả của đoạn mã sau là gì?",
+      "code_snippet": "print(7 % 3)",
+      "options": ["1", "2", "2.33", "0"],
+      "correct_index": 0,
+      "explanation": "Toán tử % là phép chia lấy dư: 7 chia 3 được 2 dư 1.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra giá trị nào?",
+      "code_snippet": "print(2 ** 3 ** 2)",
+      "options": ["64", "512", "36", "Lỗi cú pháp"],
+      "correct_index": 1,
+      "explanation": "Toán tử ** kết hợp phải: 2 ** 3 ** 2 = 2 ** (3 ** 2) = 2 ** 9 = 512.",
+      "difficulty": 3
+    },
+    {
+      "question": "Kết quả của phép chia sau là gì?",
+      "code_snippet": "print(9 / 2)",
+      "options": ["4", "4.5", "5", "4,5"],
+      "correct_index": 1,
+      "explanation": "Toán tử / là chia thực, luôn trả về số thực: 9 / 2 = 4.5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(10 > 3)",
+      "options": ["True", "False", "1", "Lỗi cú pháp"],
+      "correct_index": 0,
+      "explanation": "Phép so sánh trả về giá trị logic; 10 > 3 đúng nên in ra True.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(True + 1)",
+      "options": ["True1", "2", "1", "Lỗi TypeError"],
+      "correct_index": 1,
+      "explanation": "Trong Python, True có giá trị số là 1, nên True + 1 = 2.",
+      "difficulty": 3
+    },
+    {
+      "question": "Biến x bằng bao nhiêu sau đoạn mã?",
+      "code_snippet": "x = 5\nx += 3\nprint(x)",
+      "options": ["8", "53", "5", "3"],
+      "correct_index": 0,
+      "explanation": "x += 3 tương đương x = x + 3, nên x = 5 + 3 = 8.",
+      "difficulty": 2
+    },
+    {
+      "question": "Lệnh print() không có tham số có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Gây lỗi cú pháp", "In ra một dòng trống", "In ra chữ None", "In ra dấu ngoặc rỗng"],
+      "correct_index": 1,
+      "explanation": "print() không có tham số chỉ in một ký tự xuống dòng, tạo ra dòng trống.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"a\", \"b\", \"c\")",
+      "options": ["abc", "a b c", "a,b,c", "a-b-c"],
+      "correct_index": 1,
+      "explanation": "Khi không đặt sep, print() mặc định ngăn cách các giá trị bằng một dấu cách: a b c.",
+      "difficulty": 1
+    },
+    {
+      "question": "Từ khóa nào dùng để bắt đầu một khối lệnh rẽ nhánh theo điều kiện?",
+      "code_snippet": null,
+      "options": ["if", "for", "def", "when"],
+      "correct_index": 0,
+      "explanation": "if kiểm tra điều kiện và chỉ chạy khối lệnh khi điều kiện đúng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Toán tử nào dùng để so sánh hai giá trị có bằng nhau không?",
+      "code_snippet": null,
+      "options": ["=", "==", "!=", "=>"],
+      "correct_index": 1,
+      "explanation": "== kiểm tra bằng nhau và trả về True/False; dấu = chỉ dùng để gán giá trị.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(1 == 1.0)",
+      "options": ["True", "False", "Lỗi TypeError", "1"],
+      "correct_index": 0,
+      "explanation": "Python coi 1 và 1.0 bằng nhau về giá trị nên phép so sánh trả về True.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"5\" + str(3))",
+      "options": ["8", "53", "5 3", "Lỗi TypeError"],
+      "correct_index": 1,
+      "explanation": "str(3) đổi số 3 thành chuỗi, rồi nối với chuỗi \"5\" cho kết quả 53.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau gây ra lỗi gì?",
+      "code_snippet": "print(\"5\" + 3)",
+      "options": ["Không lỗi, in ra 8", "TypeError", "ValueError", "NameError"],
+      "correct_index": 1,
+      "explanation": "Không thể cộng chuỗi với số nguyên, Python báo TypeError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 10\ny = x\nx = 20\nprint(y)",
+      "options": ["20", "10", "30", "None"],
+      "correct_index": 1,
+      "explanation": "y nhận giá trị 10 tại thời điểm gán; sau đó đổi x không ảnh hưởng y vì số nguyên là bất biến.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong Python, hai tên biến Name và name được hiểu thế nào?",
+      "code_snippet": null,
+      "options": ["Là cùng một biến", "Là hai biến khác nhau", "Gây lỗi cú pháp", "Tự động đổi thành chữ thường"],
+      "correct_index": 1,
+      "explanation": "Python phân biệt chữ hoa và chữ thường, nên Name và name là hai biến riêng biệt.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tính tổng hai số nguyên",
+      "description": "Viết chương trình đọc 2 số nguyên $a$ và $b$ trên cùng 1 dòng cách nhau bởi dấu cách, sau đó in ra tổng $a + b$.",
+      "test_cases": [
+        { "input": "3 5", "expected_output": "8", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "100 250", "expected_output": "350", "is_sample": true, "note": "Ví dụ mẫu số lớn" },
+        { "input": "0 0", "expected_output": "0", "is_sample": false, "note": "Trường hợp biên: hai số 0" },
+        { "input": "-15 15", "expected_output": "0", "is_sample": false, "note": "Trường hợp biên: số đối nhau" },
+        { "input": "-50 -70", "expected_output": "-120", "is_sample": false, "note": "Trường hợp đặc biệt: hai số âm" }
+      ],
+      "hints": [
+        "Dùng hàm input().split() để đọc cả dòng và tách thành 2 phần tử theo khoảng trắng.",
+        "Dùng hàm int() để chuyển đổi các chuỗi ký tự sang số nguyên trước khi thực hiện phép cộng."
+      ],
+      "solution": "a, b = map(int, input().split())\nprint(a + b)",
+      "difficulty": 1
+    }
+  ]
+}

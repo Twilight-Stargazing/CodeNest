@@ -1,0 +1,182 @@
+{
+  "quizzes": [
+    {
+      "question": "Trong mô hình client - server, bên nào gửi yêu cầu (request) trước?",
+      "code_snippet": null,
+      "options": ["Server luôn gửi trước", "Client gửi request, server trả response", "Cả hai gửi cùng lúc", "Không bên nào gửi, chỉ kết nối trực tiếp"],
+      "correct_index": 1,
+      "explanation": "Client là bên chủ động gửi request; server thụ động nhận, xử lý và trả về response.",
+      "difficulty": 1
+    },
+    {
+      "question": "Phương thức HTTP nào thường dùng để lấy dữ liệu mà không làm thay đổi trạng thái server?",
+      "code_snippet": null,
+      "options": ["POST", "DELETE", "GET", "PUT"],
+      "correct_index": 2,
+      "explanation": "GET là phương thức an toàn để đọc dữ liệu, không tạo ra thay đổi trên server.",
+      "difficulty": 1
+    },
+    {
+      "question": "Mã trạng thái HTTP 404 có nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Lỗi máy chủ", "Không tìm thấy tài nguyên", "Yêu cầu thành công", "Chuyển hướng vĩnh viễn"],
+      "correct_index": 1,
+      "explanation": "404 Not Found nghĩa là server không tìm thấy tài nguyên được yêu cầu, là lỗi phía client.",
+      "difficulty": 1
+    },
+    {
+      "question": "HTTP là giao thức stateless (phi trạng thái). Điều này có nghĩa là gì?",
+      "code_snippet": null,
+      "options": ["Server không bao giờ lưu dữ liệu", "Mỗi request độc lập, server không tự nhớ request trước", "Client không được gửi nhiều request", "Response luôn rỗng"],
+      "correct_index": 1,
+      "explanation": "Stateless nghĩa là mỗi request độc lập, server mặc định không nhớ các request trước đó.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong URL sau, phần nào là query string?",
+      "code_snippet": "https://shop.example.com/products?category=book&page=2",
+      "options": ["https", "shop.example.com", "/products", "category=book&page=2"],
+      "correct_index": 3,
+      "explanation": "Query string là phần sau dấu ?, gồm các tham số ngăn cách bởi dấu &: category=book&page=2.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phương thức HTTP nào phù hợp nhất để TẠO MỚI một tài nguyên (ví dụ đăng ký tài khoản)?",
+      "code_snippet": null,
+      "options": ["GET", "POST", "HEAD", "OPTIONS"],
+      "correct_index": 1,
+      "explanation": "POST được dùng để gửi dữ liệu lên và tạo mới tài nguyên trên server.",
+      "difficulty": 1
+    },
+    {
+      "question": "Nhóm mã trạng thái 5xx báo hiệu điều gì?",
+      "code_snippet": null,
+      "options": ["Lỗi phía client", "Chuyển hướng", "Lỗi phía server", "Thành công"],
+      "correct_index": 2,
+      "explanation": "Nhóm 5xx là lỗi phía server, ví dụ 500 Internal Server Error.",
+      "difficulty": 1
+    },
+    {
+      "question": "Header HTTP nào cho biết loại dữ liệu của phần body?",
+      "code_snippet": null,
+      "options": ["Content-Length", "Content-Type", "Host", "User-Agent"],
+      "correct_index": 1,
+      "explanation": "Content-Type mô tả loại dữ liệu của body, ví dụ text/html hoặc application/json.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách phổ biến để server nhớ trạng thái đăng nhập của người dùng giữa các request là gì?",
+      "code_snippet": null,
+      "options": ["Dùng cookie/session", "Tăng số request", "Dùng phương thức GET", "Xoá toàn bộ header"],
+      "correct_index": 0,
+      "explanation": "Vì HTTP stateless, cookie và session được dùng để lưu trạng thái giữa các request.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đâu là cổng (port) mặc định của giao thức HTTPS?",
+      "code_snippet": null,
+      "options": ["21", "80", "443", "8080"],
+      "correct_index": 2,
+      "explanation": "HTTPS dùng cổng mặc định 443; HTTP dùng cổng 80.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu nào mô tả đúng nhất vai trò của server trong mô hình client - server?",
+      "code_snippet": null,
+      "options": ["Liên tục gửi dữ liệu cho client", "Chờ request rồi xử lý và trả response", "Chỉ lưu dữ liệu tĩnh", "Thay thế trình duyệt"],
+      "correct_index": 1,
+      "explanation": "Server thụ động: chờ client gửi request, xử lý và trả về response tương ứng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao KHÔNG nên lưu mật khẩu trong cookie?",
+      "code_snippet": null,
+      "options": ["Cookie có dung lượng vô hạn nên lãng phí", "Client có thể đọc và sửa cookie, không an toàn", "Cookie bị mã hoá nên không đọc được", "Cookie không gửi lại trong request sau"],
+      "correct_index": 1,
+      "explanation": "Cookie lưu trên máy client nên người dùng đọc và sửa được, không an toàn cho dữ liệu nhạy cảm.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phương thức nào được thiết kế để XOÁ một tài nguyên?",
+      "code_snippet": null,
+      "options": ["DELETE", "POST", "GET", "PUT"],
+      "correct_index": 0,
+      "explanation": "DELETE là phương thức chuẩn để xoá tài nguyên trên server.",
+      "difficulty": 1
+    },
+    {
+      "question": "Mã trạng thái 200 và 201 khác nhau thế nào?",
+      "code_snippet": null,
+      "options": ["200 là lỗi, 201 là thành công", "200 là thành công chung, 201 là tạo mới thành công", "200 là chuyển hướng, 201 là lỗi", "Cả hai đều là lỗi server"],
+      "correct_index": 1,
+      "explanation": "200 OK là thành công chung; 201 Created báo tài nguyên mới đã được tạo thành công.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong URL, fragment (phần sau dấu #) được gửi lên server không?",
+      "code_snippet": null,
+      "options": ["Có, luôn gửi lên server", "Không, chỉ trình duyệt dùng nó", "Chỉ gửi khi dùng POST", "Chỉ gửi khi dùng HTTPS"],
+      "correct_index": 1,
+      "explanation": "Fragment chỉ dùng ở phía trình duyệt để nhảy tới vị trí trong trang, không gửi lên server.",
+      "difficulty": 3
+    },
+    {
+      "question": "Framework Python nào nhỏ gọn, linh hoạt và phù hợp để học bản chất web?",
+      "code_snippet": null,
+      "options": ["Flask", "Django", "NumPy", "Pandas"],
+      "correct_index": 0,
+      "explanation": "Flask nhỏ gọn và linh hoạt, rất phù hợp để học tập và làm app vừa và nhỏ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Điểm mạnh đặc trưng của FastAPI là gì?",
+      "code_snippet": null,
+      "options": ["Chỉ chạy trên Windows", "Sinh tài liệu API tự động và tận dụng kiểu dữ liệu", "Không hỗ trợ JSON", "Không cần viết code"],
+      "correct_index": 1,
+      "explanation": "FastAPI nổi bật nhờ sinh tài liệu tự động (như /docs) và dựa trên kiểu dữ liệu để kiểm tra đầu vào.",
+      "difficulty": 2
+    },
+    {
+      "question": "Framework Python nào cung cấp sẵn nhiều tính năng 'pin kèm' như ORM, trang admin và xác thực?",
+      "code_snippet": null,
+      "options": ["Flask", "FastAPI", "Django", "Bottle"],
+      "correct_index": 2,
+      "explanation": "Django là framework 'đầy đủ' (batteries-included) với ORM, trang admin và hệ thống xác thực có sẵn.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao không nên dùng GET để thực hiện thao tác xoá dữ liệu?",
+      "code_snippet": null,
+      "options": ["GET quá chậm", "GET phải an toàn, không được thay đổi dữ liệu", "GET không gửi được header", "GET chỉ hoạt động với HTTPS"],
+      "correct_index": 1,
+      "explanation": "Theo chuẩn, GET phải an toàn (không đổi dữ liệu). Dùng GET để xoá có thể gây xoá ngoài ý muốn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong một cặp request - response, phần nào chứa nội dung thật (HTML, JSON, ảnh) mà client nhận được?",
+      "code_snippet": null,
+      "options": ["Status code", "Body của response", "Method của request", "Fragment của URL"],
+      "correct_index": 1,
+      "explanation": "Body của response chứa nội dung thật như HTML, JSON hay ảnh mà client nhận về.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Phân tích một URL",
+      "description": "Đọc một dòng là URL hợp lệ dạng 'scheme://host/path?query'. Hãy in ra lần lượt trên từng dòng: scheme, host, path (bao gồm dấu / đầu tiên, rỗng nếu không có), và query (rỗng nếu không có dấu ?).\n\nGợi ý: tách URL bằng '://' để lấy scheme và phần còn lại; sau đó tách phần còn lại bằng dấu '/' đầu tiên để lấy host và path; tách path bằng '?' để lấy query.",
+      "test_cases": [
+        { "input": "https://shop.example.com/products?page=2", "expected_output": "https\nshop.example.com\n/products\npage=2", "is_sample": true, "note": "Ví dụ mẫu cơ bản" },
+        { "input": "http://localhost:8000/", "expected_output": "http\nlocalhost:8000\n/\n", "is_sample": true, "note": "Không có query" },
+        { "input": "https://example.com", "expected_output": "https\nexample.com\n\n", "is_sample": false, "note": "Không có path và query" }
+      ],
+      "hints": [
+        "Dùng url.split('://', 1) để tách scheme và phần còn lại.",
+        "Tách host và path: phần còn lại split('/', 1) — nhớ path cần thêm dấu '/' nếu có.",
+        "Tách path và query bằng split('?', 1) và xử lý trường hợp không có dấu ?."
+      ],
+      "solution": "url = input()\nscheme, rest = url.split('://', 1)\nif '/' in rest:\n    host, path = rest.split('/', 1)\n    path = '/' + path\nelse:\n    host, path = rest, ''\nif '?' in path:\n    path, query = path.split('?', 1)\nelse:\n    query = ''\nprint(scheme)\nprint(host)\nprint(path)\nprint(query)",
+      "difficulty": 2
+    }
+  ]
+}

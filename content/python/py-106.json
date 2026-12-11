@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Phần tử ở chỉ số 2 của list [10, 20, 30, 40] là gì?",
+      "code_snippet": null,
+      "options": ["20", "30", "40", "10"],
+      "correct_index": 1,
+      "explanation": "Chỉ số bắt đầu từ 0: [0]=10, [1]=20, [2]=30.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [1, 2, 3, 4, 5]\nprint(a[-1])",
+      "options": ["1", "5", "4", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Chỉ số -1 trỏ tới phần tử cuối cùng.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [1, 2, 3, 4]\nprint(a[1:3])",
+      "options": ["[1, 2]", "[2, 3]", "[2, 3, 4]", "[1, 2, 3]"],
+      "correct_index": 1,
+      "explanation": "Cắt lát lấy từ chỉ số 1 đến trước chỉ số 3: [2, 3].",
+      "difficulty": 2
+    },
+    {
+      "question": "Phương thức nào thêm một phần tử vào CUỐI list?",
+      "code_snippet": null,
+      "options": ["push()", "add()", "append()", "insert()"],
+      "correct_index": 2,
+      "explanation": "append() thêm vào cuối list; insert() chèn vào vị trí chỉ định.",
+      "difficulty": 1
+    },
+    {
+      "question": "Điểm khác biệt chính giữa list và tuple là gì?",
+      "code_snippet": null,
+      "options": ["Tuple chứa được nhiều kiểu hơn", "List sửa được, tuple không sửa được", "Tuple nhanh hơn và sửa được", "List không duyệt được bằng for"],
+      "correct_index": 1,
+      "explanation": "List là mutable (sửa được), tuple là immutable (không sửa được sau khi tạo).",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "t = (1, 2, 3)\nt[0] = 9\nprint(t)",
+      "options": ["(9, 2, 3)", "(1, 2, 3)", "Lỗi TypeError", "9"],
+      "correct_index": 2,
+      "explanation": "Tuple không cho phép gán lại phần tử — báo lỗi TypeError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print([x * 2 for x in range(3)])",
+      "options": ["[0, 2, 4]", "[2, 4, 6]", "[0, 1, 2]", "[1, 2, 3]"],
+      "correct_index": 0,
+      "explanation": "range(3) là 0,1,2; nhân đôi được [0, 2, 4].",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [3, 1, 2]\na.append(0)\na.sort()\nprint(a)",
+      "options": ["[3, 1, 2, 0]", "[0, 1, 2, 3]", "[3, 2, 1, 0]", "[1, 2, 3]"],
+      "correct_index": 1,
+      "explanation": "append thêm 0 rồi sort sắp xếp tăng dần: [0, 1, 2, 3].",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách tạo một tuple chỉ có một phần tử là số 42?",
+      "code_snippet": null,
+      "options": ["(42)", "tuple(42)", "(42,)", "[42]"],
+      "correct_index": 2,
+      "explanation": "(42) chỉ là số 42 trong ngoặc; cần dấu phẩy: (42,) mới là tuple.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [1, 2, 3]\nprint(len(a))",
+      "options": ["2", "3", "4", "1"],
+      "correct_index": 1,
+      "explanation": "len() trả về số phần tử: 3.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [1, 2, 3]\na.pop()\nprint(a)",
+      "options": ["[1, 2, 3]", "[1, 2]", "[2, 3]", "3"],
+      "correct_index": 1,
+      "explanation": "pop() xóa và trả về phần tử cuối, list còn [1, 2].",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x, y = (10, 20)\nprint(y)",
+      "options": ["10", "20", "(10, 20)", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Giải nén tuple gán x=10, y=20.",
+      "difficulty": 1
+    },
+    {
+      "question": "Kiểm tra xem 3 có nằm trong list [1, 2, 3] hay không, viết thế nào?",
+      "code_snippet": null,
+      "options": ["3 in [1, 2, 3]", "3.contains([1, 2, 3])", "[1, 2, 3].has(3)", "3 == [1, 2, 3]"],
+      "correct_index": 0,
+      "explanation": "Toán tử in kiểm tra phần tử có tồn tại trong list/tuple/chuỗi.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [1, 2, 3]\nb = a\na.append(4)\nprint(len(b))",
+      "options": ["3", "4", "0", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "b và a cùng trỏ tới một list; thêm vào a cũng thấy ở b nên b dài 4.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [5, 3, 8, 1]\nprint(max(a) - min(a))",
+      "options": ["3", "7", "8", "1"],
+      "correct_index": 1,
+      "explanation": "max = 8, min = 1, hiệu bằng 7.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách tạo bản sao ĐỘC LẬP của list a là gì?",
+      "code_snippet": null,
+      "options": ["b = a", "b = a.copy()", "b = list(a, a)", "b = a[1:]"],
+      "correct_index": 1,
+      "explanation": "a.copy() (hoặc a[:]) tạo list mới độc lập; b = a chỉ tạo tham chiếu chung.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [0] * 3\nprint(a)",
+      "options": ["[0, 0, 0]", "[0, 3]", "[3]", "[0]"],
+      "correct_index": 0,
+      "explanation": "Nhân list với số nguyên lặp lại nội dung: [0, 0, 0].",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "nums = [1, 2, 3, 4]\nres = [n for n in nums if n % 2 == 0]\nprint(res)",
+      "options": ["[1, 3]", "[2, 4]", "[1, 2, 3, 4]", "[0, 2]"],
+      "correct_index": 1,
+      "explanation": "Chỉ giữ các số chẵn: [2, 4].",
+      "difficulty": 2
+    },
+    {
+      "question": "Duyệt list kèm chỉ số, cách nào đúng?",
+      "code_snippet": null,
+      "options": ["for i, x in enumerate(a):", "for x, i in a:", "for i in a.index():", "for (i, x) in zip(a):"],
+      "correct_index": 0,
+      "explanation": "enumerate(a) trả về các cặp (chỉ số, giá trị).",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "a = [1, 2, 3]\na[0] = 99\nprint(a)",
+      "options": ["[99, 2, 3]", "[1, 2, 3]", "Lỗi vì list không sửa được", "[99, 99, 99]"],
+      "correct_index": 0,
+      "explanation": "List sửa được, gán lại phần tử đầu thành 99.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Phần tử lớn nhất và vị trí",
+      "description": "Đọc số nguyên dương $N$, sau đó đọc $N$ số nguyên trên một dòng. In ra giá trị lớn nhất và chỉ số (0-based) của phần tử lớn nhất đầu tiên, cách nhau bởi dấu cách.",
+      "test_cases": [
+        { "input": "5\n3 7 2 7 1", "expected_output": "7 1", "is_sample": true, "note": "Giá trị lớn nhất 7 xuất hiện đầu ở chỉ số 1" },
+        { "input": "3\n-5 -2 -9", "expected_output": "-2 1", "is_sample": true, "note": "Toàn số âm" },
+        { "input": "1\n42", "expected_output": "42 0", "is_sample": false, "note": "Trường hợp biên: chỉ một phần tử" },
+        { "input": "4\n0 0 0 0", "expected_output": "0 0", "is_sample": false, "note": "Trường hợp đặc biệt: mọi phần tử bằng nhau" }
+      ],
+      "hints": [
+        "Đọc n = int(input()) rồi a = list(map(int, input().split())).",
+        "Gọi max(a) để lấy giá trị lớn nhất.",
+        "Dùng a.index(max(a)) để lấy chỉ số xuất hiện đầu tiên."
+      ],
+      "solution": "n = int(input())\na = list(map(int, input().split()))\nm = max(a)\nprint(m, a.index(m))",
+      "difficulty": 2
+    }
+  ]
+}

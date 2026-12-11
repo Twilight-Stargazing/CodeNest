@@ -1,0 +1,181 @@
+{
+  "quizzes": [
+    {
+      "question": "Trong Flask, dữ liệu gửi bằng form POST đọc qua đối tượng nào?",
+      "code_snippet": null,
+      "options": ["request.args", "request.form", "request.headers", "request.cookies"],
+      "correct_index": 1,
+      "explanation": "request.form chứa dữ liệu trong body của form (POST); request.args dùng cho query string.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để gửi mật khẩu đăng nhập an toàn hơn, form nên dùng phương thức nào?",
+      "code_snippet": null,
+      "options": ["GET", "POST", "HEAD", "OPTIONS"],
+      "correct_index": 1,
+      "explanation": "POST gửi dữ liệu trong body, không lộ trên URL; GET sẽ hiện dữ liệu trong thanh địa chỉ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào tạo phản hồi chuyển hướng trong Flask?",
+      "code_snippet": null,
+      "options": ["redirect()", "forward()", "move()", "goto()"],
+      "correct_index": 0,
+      "explanation": "redirect(url) trả về response chuyển hướng (thường mã 302) tới URL đích.",
+      "difficulty": 1
+    },
+    {
+      "question": "flash() trong Flask dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Tô sáng nút bấm", "Lưu thông báo hiển thị ở request kế tiếp", "Xoá session", "Mã hoá mật khẩu"],
+      "correct_index": 1,
+      "explanation": "flash lưu thông báo ngắn cho request kế tiếp; hiển thị xong là mất.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đối tượng session trong Flask thực chất được lưu ở đâu (cấu hình mặc định)?",
+      "code_snippet": null,
+      "options": ["Trong database server", "Trong cookie được ký phía client", "Trong RAM của trình duyệt", "Trong file log"],
+      "correct_index": 1,
+      "explanation": "Mặc định Flask lưu session trong cookie được ký; client đọc được nhưng không sửa được nội dung.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao cần đặt app.secret_key khi dùng session và flash?",
+      "code_snippet": null,
+      "options": ["Để mã hoá database", "Để ký dữ liệu cookie, chống sửa đổi", "Để tăng tốc server", "Để bật HTTPS"],
+      "correct_index": 1,
+      "explanation": "secret_key dùng để ký dữ liệu session/cookie; thiếu nó Flask báo lỗi khi dùng session hoặc flash.",
+      "difficulty": 2
+    },
+    {
+      "question": "Thuộc tính nào của request cho biết request là GET hay POST?",
+      "code_snippet": null,
+      "options": ["request.type", "request.method", "request.verb", "request.action"],
+      "correct_index": 1,
+      "explanation": "request.method trả về chuỗi như 'GET' hoặc 'POST'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau trả về gì khi truy cập /tim?q=python?",
+      "code_snippet": "return request.args.get(\"q\", \"khong co\")",
+      "options": ["khong co", "python", "q=python", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "request.args.get('q', ...) lấy giá trị 'python' từ query string.",
+      "difficulty": 1
+    },
+    {
+      "question": "Mẫu Post/Redirect/Get giải quyết vấn đề gì?",
+      "code_snippet": null,
+      "options": ["Tăng tốc tải trang", "Tránh gửi lại form khi bấm F5", "Mã hoá dữ liệu form", "Giảm dung lượng cookie"],
+      "correct_index": 1,
+      "explanation": "Sau POST, chuyển hướng sang GET để F5/refresh không gửi lại form (tránh double submit).",
+      "difficulty": 2
+    },
+    {
+      "question": "CSRF là gì?",
+      "code_snippet": null,
+      "options": ["Lỗi cú pháp Python", "Kiểu tấn công lừa trình duyệt gửi request thay người dùng", "Cách nén dữ liệu", "Cổng mặc định của HTTPS"],
+      "correct_index": 1,
+      "explanation": "CSRF (Cross-Site Request Forgery) lợi dụng phiên đăng nhập sẵn có để gửi request giả mạo.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách phổ biến để phòng chống CSRF cho form là gì?",
+      "code_snippet": null,
+      "options": ["Dùng CSRF token kiểm tra khi nhận POST", "Đổi cổng server", "Tắt cookie", "Dùng phương thức GET"],
+      "correct_index": 0,
+      "explanation": "Server sinh token ngẫu nhiên nhúng vào form, kiểm tra lại khi nhận POST để chắc chắn form do chính site phát ra.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao KHÔNG nên lưu mật khẩu trong session cookie?",
+      "code_snippet": null,
+      "options": ["Cookie quá nhỏ", "Cookie được ký nhưng client vẫn đọc được nội dung", "Cookie tự xoá sau 1 giây", "Cookie không gửi lại lần sau"],
+      "correct_index": 1,
+      "explanation": "Session cookie chỉ được ký chống sửa, không che giấu nội dung, nên không an toàn cho bí mật.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách xoá một khoá khỏi session mà không gây lỗi nếu khoá không tồn tại?",
+      "code_snippet": null,
+      "options": ["del session['user']", "session.pop('user', None)", "session.remove('user')", "session = {}"],
+      "correct_index": 1,
+      "explanation": "session.pop('user', None) xoá an toàn: không lỗi nếu khoá 'user' chưa tồn tại.",
+      "difficulty": 2
+    },
+    {
+      "question": "Thuộc tính nào của đối tượng request là an toàn hơn khi đọc một trường có thể thiếu?",
+      "code_snippet": null,
+      "options": ["request.form[\"ten\"]", "request.form.get(\"ten\", \"\")", "request.form.ten", "request.form(ten)"],
+      "correct_index": 1,
+      "explanation": ".get('ten', '') trả về giá trị mặc định khi thiếu trường, tránh KeyError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Với tác vụ tìm kiếm chỉ đọc dữ liệu, nên dùng phương thức nào?",
+      "code_snippet": null,
+      "options": ["GET", "POST", "PUT", "DELETE"],
+      "correct_index": 0,
+      "explanation": "Tìm kiếm chỉ đọc dữ liệu nên dùng GET; tham số hiển thị trên URL và có thể bookmark.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh get_flashed_messages() dùng ở đâu?",
+      "code_snippet": null,
+      "options": ["Trong view để ghi flash", "Trong template để hiển thị flash", "Trong database", "Trong file cấu hình"],
+      "correct_index": 1,
+      "explanation": "get_flashed_messages() được gọi trong template để lấy và hiển thị các thông báo đã flash.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nếu thiếu secret_key, dùng flash() sẽ xảy ra điều gì?",
+      "code_snippet": null,
+      "options": ["Flash vẫn chạy bình thường", "Flask báo lỗi RuntimeError", "Flash bị bỏ qua âm thầm", "Server tự sinh khoá"],
+      "correct_index": 1,
+      "explanation": "flash và session cần secret_key; thiếu nó Flask báo RuntimeError.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong form HTML, thuộc tính nào quyết định tên trường mà server đọc được?",
+      "code_snippet": null,
+      "options": ["id", "name", "class", "value"],
+      "correct_index": 1,
+      "explanation": "Thuộc tính name của ô nhập trở thành tên trường trong request.form.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi SESSION_COOKIE_HTTPONLY = True có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Chỉ gửi cookie qua HTTPS", "Ngăn JavaScript đọc cookie phiên", "Mã hoá cookie", "Xoá cookie sau mỗi request"],
+      "correct_index": 1,
+      "explanation": "HttpOnly chặn JavaScript truy cập cookie phiên, giảm rủi ro đánh cắp qua XSS.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn code sau xảy ra chuyện gì khi người dùng bấm F5 sau khi POST /submit?",
+      "code_snippet": "@app.route(\"/submit\", methods=[\"POST\"])\ndef submit():\n    # lưu dữ liệu\n    return \"Xong\"",
+      "options": ["Trang tự tải lại sạch", "Trình duyệt hỏi gửi lại form, có thể tạo bản ghi trùng", "Lỗi 404", "Session bị xoá"],
+      "correct_index": 1,
+      "explanation": "Không redirect nên F5 sẽ gửi lại POST, có thể lưu dữ liệu trùng. Dùng PRG để tránh.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Xử lý form đăng nhập đơn giản",
+      "description": "Đọc một dòng gồm username và password cách nhau bởi dấu cách. Áp dụng logic đăng nhập: nếu password bằng '1234' in ra 'OK:<username>', ngược lại in 'FAIL'.",
+      "test_cases": [
+        { "input": "an 1234", "expected_output": "OK:an", "is_sample": true, "note": "Đăng nhập thành công" },
+        { "input": "binh 0000", "expected_output": "FAIL", "is_sample": true, "note": "Sai mật khẩu" },
+        { "input": "khach 1234", "expected_output": "OK:khach", "is_sample": false, "note": "Tên khác, đúng mật khẩu" }
+      ],
+      "hints": [
+        "Đọc dòng bằng input().split() để tách username và password.",
+        "So sánh password với '1234' rồi in kết quả tương ứng."
+      ],
+      "solution": "parts = input().split()\nusername = parts[0]\npassword = parts[1] if len(parts) > 1 else ''\nif password == '1234':\n    print('OK:' + username)\nelse:\n    print('FAIL')",
+      "difficulty": 2
+    }
+  ]
+}

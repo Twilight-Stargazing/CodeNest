@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Kiểu dữ liệu nào trong C++ dùng để lưu số nguyên 64-bit có giá trị lên tới khoảng 9 x 10^18?",
+      "code_snippet": null,
+      "options": ["int", "short", "long long", "float"],
+      "correct_index": 2,
+      "explanation": "Kiểu 'long long' trong C++ đảm bảo kích thước tối thiểu 64-bit, có thể lưu số nguyên lên tới 9.22 x 10^18.",
+      "difficulty": 1
+    },
+    {
+      "question": "Toán tử nào sau đây kết hợp với luồng cin để đọc dữ liệu?",
+      "code_snippet": null,
+      "options": [">>", "<<", "->", "::"],
+      "correct_index": 0,
+      "explanation": "cin sử dụng toán tử trích xuất '>>' (extraction operator) để đọc dữ liệu vào biến.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau sẽ in ra giá trị gì?",
+      "code_snippet": "int a = 7, b = 2;\ncout << a / b;",
+      "options": ["3.5", "3", "4", "3.0"],
+      "correct_index": 1,
+      "explanation": "Phép chia giữa hai số nguyên trong C++ là phép chia nguyên, phần thập phân bị cắt bỏ: 7 / 2 = 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để ép kiểu biến int x sang kiểu double trong C++, cú pháp hiện đại nào được khuyên dùng?",
+      "code_snippet": null,
+      "options": ["(double)x", "static_cast<double>(x)", "convert<double>(x)", "x.toDouble()"],
+      "correct_index": 1,
+      "explanation": "Cú pháp static_cast<double>(x) là chuẩn C++ tường minh, an toàn và dễ kiểm tra lỗi biên dịch.",
+      "difficulty": 2
+    },
+    {
+      "question": "Kết quả xuất ra màn hình của đoạn mã sau là gì?",
+      "code_snippet": "int x = 10;\ncout << (x % 3);",
+      "options": ["3", "1", "0", "3.33"],
+      "correct_index": 1,
+      "explanation": "Toán tử '%' là phép chia lấy phần dư: 10 chia cho 3 được 3 dư 1.",
+      "difficulty": 1
+    },
+    {
+      "question": "Kiểu dữ liệu nào trong C++ dùng để lưu số thực (có phần thập phân)?",
+      "code_snippet": null,
+      "options": ["double", "int", "char", "bool"],
+      "correct_index": 0,
+      "explanation": "Kiểu double lưu số thực dấu chấm động với độ chính xác cao, còn int, char, bool là các kiểu khác.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách khai báo đúng một biến kiểu char lưu ký tự a là gì?",
+      "code_snippet": null,
+      "options": ["char c = 'a';", "char c = \"a\";", "string c = 'a';", "char c = a;"],
+      "correct_index": 0,
+      "explanation": "Ký tự đơn được đặt trong dấu nháy đơn và gán cho biến kiểu char: char c = 'a';.",
+      "difficulty": 1
+    },
+    {
+      "question": "Kiểu bool trong C++ có thể nhận những giá trị nào?",
+      "code_snippet": null,
+      "options": ["true hoặc false", "Chỉ giá trị 0", "Mọi số nguyên", "Chuỗi ký tự"],
+      "correct_index": 0,
+      "explanation": "Kiểu bool chỉ nhận hai giá trị logic là true (đúng) và false (sai).",
+      "difficulty": 1
+    },
+    {
+      "question": "Trên hệ thống 64-bit hiện đại, kiểu int thường chiếm bao nhiêu byte?",
+      "code_snippet": null,
+      "options": ["4 bytes", "1 byte", "2 bytes", "8 bytes"],
+      "correct_index": 0,
+      "explanation": "Kiểu int thường chiếm 4 bytes, tức 32-bit, lưu số nguyên khoảng -2 tỷ đến 2 tỷ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh nào khai báo một biến kiểu int tên là age?",
+      "code_snippet": null,
+      "options": ["int age;", "age int;", "var age;", "int = age;"],
+      "correct_index": 0,
+      "explanation": "Cú pháp khai báo biến trong C++ là kiểu dữ liệu trước, rồi tên biến: int age;.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 5, b = 2;\ncout << a * b + 1;",
+      "options": ["11", "12", "10", "7"],
+      "correct_index": 0,
+      "explanation": "Phép nhân được thực hiện trước phép cộng: 5 * 2 = 10, rồi 10 + 1 = 11.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "double d = 7 / 2;\ncout << d;",
+      "options": ["3", "3.5", "3.0", "4"],
+      "correct_index": 0,
+      "explanation": "7 / 2 là phép chia hai số nguyên nên cho 3 trước, sau đó mới gán vào double d, nên in ra 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 7, b = 2;\ncout << static_cast<double>(a) / b;",
+      "options": ["3.5", "3", "3.0", "4"],
+      "correct_index": 0,
+      "explanation": "Ép a sang double trước khi chia khiến phép chia trở thành phép chia số thực: 7.0 / 2 = 3.5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi cộng một biến int với một biến double, kết quả có kiểu gì?",
+      "code_snippet": null,
+      "options": ["double", "int", "char", "bool"],
+      "correct_index": 0,
+      "explanation": "C++ tự động nâng kiểu về kiểu 'rộng' hơn, nên int kết hợp với double cho kết quả kiểu double.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "cout << 10.0 / 4;",
+      "options": ["2.5", "2", "2.0", "3"],
+      "correct_index": 0,
+      "explanation": "Vì 10.0 là số thực nên phép chia là chia số thực: 10.0 / 4 = 2.5.",
+      "difficulty": 2
+    },
+    {
+      "question": "Điều gì xảy ra khi dùng cin đọc vào biến int nhưng người dùng nhập chữ cái?",
+      "code_snippet": null,
+      "options": ["cin đặt cờ lỗi (failbit) và không gán giá trị hợp lệ cho biến", "cin tự động đổi chữ cái thành số", "Chương trình luôn dừng ngay lập tức", "cin bỏ qua mà không đặt cờ lỗi nào"],
+      "correct_index": 0,
+      "explanation": "Khi dữ liệu nhập không khớp kiểu, cin thất bại và đặt cờ lỗi (failbit) thay vì đọc được giá trị đúng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "long long x = 2000000000;\ncout << x + x;",
+      "options": ["4000000000", "-294967296", "0", "Lỗi biên dịch"],
+      "correct_index": 0,
+      "explanation": "Vì x có kiểu long long (64-bit) nên x + x = 4000000000 vẫn nằm trong giới hạn và in đúng; nếu dùng int sẽ bị tràn số.",
+      "difficulty": 3
+    },
+    {
+      "question": "Biến hằng khai báo bằng const khác gì biến thường?",
+      "code_snippet": null,
+      "options": ["Không thể gán lại giá trị sau khi khởi tạo", "Chạy nhanh hơn biến thường", "Chỉ dùng được với kiểu int", "Tự động ép kiểu khi gán"],
+      "correct_index": 0,
+      "explanation": "Giá trị của biến const phải được khởi tạo và không thể thay đổi sau đó, giúp tránh sửa nhầm.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int a = 9, b = 2;\ndouble c = a / b;\ncout << c + 0.5;",
+      "options": ["4.5", "5.0", "5.5", "4.0"],
+      "correct_index": 0,
+      "explanation": "a / b là chia nguyên: 9 / 2 = 4, gán vào double c thành 4.0, rồi 4.0 + 0.5 = 4.5.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong C++, kết quả của -7 % 3 là bao nhiêu?",
+      "code_snippet": null,
+      "options": ["-1", "1", "-2", "2"],
+      "correct_index": 0,
+      "explanation": "Toán tử % giữ dấu của số bị chia: -7 chia 3 được -2 dư -1, nên -7 % 3 = -1.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Chu vi và Diện tích hình chữ nhật",
+      "description": "Nhập vào 2 số nguyên dương $a$ và $b$ lần lượt là chiều dài và chiều rộng của hình chữ nhật ($1 \\le a, b \\le 10^9$). Hãy in ra chu vi và diện tích của hình chữ nhật đó trên cùng 1 dòng, cách nhau bởi 1 dấu cách.",
+      "test_cases": [
+        { "input": "3 4", "expected_output": "14 12", "is_sample": true, "note": "Ví dụ mẫu nhỏ" },
+        { "input": "5 5", "expected_output": "20 25", "is_sample": true, "note": "Ví dụ mẫu hình vuông" },
+        { "input": "1 1", "expected_output": "4 1", "is_sample": false, "note": "Trường hợp biên kích thước tối thiểu" },
+        { "input": "1000000 2000000", "expected_output": "6000000 2000000000000", "is_sample": false, "note": "Trường hợp biên số lớn: diện tích vượt quá giới hạn kiểu int 32-bit (cần long long)" }
+      ],
+      "hints": [
+        "Chu vi = (a + b) * 2.",
+        "Diện tích = a * b. Chú ý diện tích có thể vượt quá giới hạn của kiểu int (2 tỷ), nên khai báo biến kiểu 'long long'.",
+        "In ra bằng: cout << (a + b) * 2 << ' ' << a * b;"
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    long long a, b;\n    if (cin >> a >> b) {\n        cout << (a + b) * 2 << \" \" << a * b;\n    }\n    return 0;\n}",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "pygame.font.Font(None, 48) tạo ra gì?",
+      "code_snippet": null,
+      "options": ["Một đối tượng font mặc định cỡ 48", "Một Surface chứa chữ", "Một Rect cỡ 48", "Một cửa sổ 48 pixel"],
+      "correct_index": 0,
+      "explanation": "Font(None, 48) tạo font mặc định của pygame với cỡ chữ 48.",
+      "difficulty": 1
+    },
+    {
+      "question": "font.render(\"Điểm: 3\", True, (255, 255, 255)) trả về gì?",
+      "code_snippet": null,
+      "options": ["Một Surface chứa dòng chữ", "Một Rect", "Một font mới", "Một giá trị True"],
+      "correct_index": 0,
+      "explanation": "render() trả về Surface chứa chữ đã vẽ theo font và màu; sau đó blit Surface này lên màn hình.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tham số thứ hai True trong font.render(text, True, color) có ý nghĩa gì?",
+      "code_snippet": null,
+      "options": ["Bật khử răng cưa (antialias) cho chữ mượt hơn", "Bật đậm chữ", "Lặp chữ vô hạn", "Đặt chữ thành màu trắng"],
+      "correct_index": 0,
+      "explanation": "Tham số antialias=True làm viền chữ mượt; False cho chữ răng cưa, cứng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn canh dòng chữ ra chính giữa màn hình, viết thế nào?",
+      "code_snippet": null,
+      "options": ["text_rect = text.get_rect(center=(WIDTH // 2, HEIGHT // 2))", "text_rect = text.get_rect(topleft=(0, 0))", "text_rect = (WIDTH, HEIGHT)", "text.center = WIDTH // 2"],
+      "correct_index": 0,
+      "explanation": "get_rect(center=...) đặt tâm của Surface chữ tại điểm mong muốn.",
+      "difficulty": 2
+    },
+    {
+      "question": "screen.blit(text, text_rect) làm gì?",
+      "code_snippet": null,
+      "options": ["Vẽ Surface chữ text lên screen tại vị trí text_rect", "Xóa chữ khỏi màn hình", "Tạo font mới", "Đổi màu chữ"],
+      "correct_index": 0,
+      "explanation": "blit() vẽ (dán) một Surface lên một Surface khác tại vị trí cho trước.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong game, \"state\" (trạng thái) là gì?",
+      "code_snippet": null,
+      "options": ["Tình trạng hiện tại của game, ví dụ menu/đang chơi/kết thúc", "Kích thước cửa sổ", "Tốc độ FPS", "Danh sách các file ảnh"],
+      "correct_index": 0,
+      "explanation": "State cho biết game đang ở giai đoạn nào để xử lý sự kiện và vẽ màn hình phù hợp.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau làm gì?",
+      "code_snippet": "state = \"menu\"\nif state == \"playing\":\n    update_game()",
+      "options": ["Chỉ cập nhật game khi trạng thái là đang chơi", "Luôn cập nhật game", "Không bao giờ cập nhật", "Đổi trạng thái sang playing"],
+      "correct_index": 0,
+      "explanation": "Câu lệnh if chỉ cho update_game() chạy khi state bằng \"playing\".",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi bắt đầu một ván mới, điều quan trọng cần làm với điểm số là gì?",
+      "code_snippet": null,
+      "options": ["Đặt lại điểm về 0", "Giữ nguyên điểm cũ", "Nhân đôi điểm", "Không cần làm gì"],
+      "correct_index": 0,
+      "explanation": "Mỗi ván mới cần reset điểm (và cả vị trí, danh sách vật) về giá trị ban đầu, nếu không sẽ thừa dữ liệu cũ.",
+      "difficulty": 3
+    },
+    {
+      "question": "pygame.font.SysFont(\"arial\", 32) khác gì so với pygame.font.Font(None, 32)?",
+      "code_snippet": null,
+      "options": ["SysFont dùng một font hệ thống theo tên, còn Font(None, ...) dùng font mặc định của pygame", "SysFont nhanh gấp đôi", "SysFont chỉ vẽ được số", "Không có khác gì"],
+      "correct_index": 0,
+      "explanation": "SysFont() chọn font theo tên có trên hệ điều hành; Font(None, size) dùng font mặc định đi kèm pygame.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi người chơi thua, nên đặt biến state thành gì?",
+      "code_snippet": null,
+      "options": ["state = GAME_OVER (hoặc chuỗi tương ứng)", "state = MENU ngay lập tức", "score = 0", "pygame.quit()"],
+      "correct_index": 0,
+      "explanation": "Chuyển state sang trạng thái kết thúc để hiện màn hình thua và chờ người chơi bấm phím chơi lại.",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh nào tăng điểm số thêm 1?",
+      "code_snippet": null,
+      "options": ["score += 1", "score = 1", "score == 1", "score -= 1"],
+      "correct_index": 0,
+      "explanation": "score += 1 cộng thêm 1 vào giá trị hiện tại của điểm.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi bắt đầu một ván mới, những gì cần được đưa về giá trị ban đầu?",
+      "code_snippet": null,
+      "options": ["Điểm số và vị trí các đối tượng trong game", "Chỉ biến running", "Chỉ giá trị FPS", "Chỉ tiêu đề cửa sổ"],
+      "correct_index": 0,
+      "explanation": "Ván mới cần reset điểm và mọi đối tượng (vị trí nhân vật, danh sách vật rơi) để bắt đầu sạch.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong trạng thái GAME_OVER, để chơi lại người ta thường làm gì trước?",
+      "code_snippet": null,
+      "options": ["Reset điểm và vị trí các đối tượng rồi đưa state về PLAYING", "Chỉ đổi state, không cần reset gì", "Thoát chương trình", "Tăng điểm lên"],
+      "correct_index": 0,
+      "explanation": "Phải reset điểm và vị trí để ván mới bắt đầu sạch sẽ, tránh lỗi từ dữ liệu ván cũ.",
+      "difficulty": 3
+    },
+    {
+      "question": "Tham số color của font.render cần ở dạng nào?",
+      "code_snippet": null,
+      "options": ["Bộ ba RGB như (255, 255, 255)", "Một số nguyên đơn", "Một chuỗi tên màu", "Một đối tượng Rect"],
+      "correct_index": 0,
+      "explanation": "color là bộ ba RGB; cũng có thể truyền pygame.Color.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để vẽ một Surface lên màn hình, blit() cần tối thiểu những gì?",
+      "code_snippet": null,
+      "options": ["Surface nguồn và vị trí (Rect hoặc tọa độ)", "Chỉ Surface nguồn", "Chỉ vị trí", "Surface và một font"],
+      "correct_index": 0,
+      "explanation": "blit(surface, dest) cần Surface cần vẽ và điểm đến (Rect hoặc cặp x, y).",
+      "difficulty": 1
+    },
+    {
+      "question": "Câu lệnh nào hiển thị điểm hiện tại lên màn hình đúng cách?",
+      "code_snippet": null,
+      "options": ["text = font.render(f\"Điểm: {score}\", True, (255, 255, 255))", "text = font.render(score, False, 255)", "text = print(f\"Điểm: {score}\")", "text = score.render()"],
+      "correct_index": 0,
+      "explanation": "Dùng f-string chèn điểm vào chuỗi, rồi render với antialias và màu RGB.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao nên tạo đối tượng font một lần ngoài vòng lặp game thay vì mỗi khung hình?",
+      "code_snippet": null,
+      "options": ["Tạo font liên tục gây tốn tài nguyên và làm game giật", "Vì pygame cấm tạo font trong vòng lặp", "Vì font sẽ đổi màu", "Không có lý do gì"],
+      "correct_index": 0,
+      "explanation": "Tạo Font mỗi khung hình rất tốn kém; nên tạo một lần và tái dùng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Ở trạng thái MENU, hành động hợp lý khi người chơi nhấn phím SPACE là gì?",
+      "code_snippet": null,
+      "options": ["Bắt đầu game: chuyển state sang PLAYING và reset điểm", "Thoát chương trình", "Hiện màn hình thua", "Tăng FPS"],
+      "correct_index": 0,
+      "explanation": "MENU chờ người chơi bắt đầu; nhấn SPACE sẽ khởi động ván mới bằng cách đổi state và reset.",
+      "difficulty": 3
+    },
+    {
+      "question": "text.get_rect() trên Surface chữ dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Lấy Rect khớp kích thước chữ để dễ đặt vị trí khi blit", "Đổi màu chữ", "Đổi font chữ", "Xóa chữ"],
+      "correct_index": 0,
+      "explanation": "get_rect() cho Rect của Surface chữ; ta gán center/topleft để đặt chữ đúng chỗ khi blit.",
+      "difficulty": 2
+    },
+    {
+      "question": "Sau khi vẽ chữ bằng blit() trong khung hình, cần gọi gì để nó hiện ra?",
+      "code_snippet": null,
+      "options": ["pygame.display.flip() hoặc pygame.display.update()", "pygame.quit()", "font.render()", "pygame.event.get()"],
+      "correct_index": 0,
+      "explanation": "blit chỉ vẽ lên buffer; flip()/update() mới đưa nội dung ra cửa sổ.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Mô phỏng máy trạng thái của game",
+      "description": "Mô phỏng vòng đời trạng thái của một game. Ban đầu state = \"MENU\" và score = 0. Đọc vào dòng 1 là số nguyên n (số sự kiện), rồi n dòng sự kiện. Các sự kiện: \"start\" (MENU -> PLAYING, đưa điểm về 0), \"hit k\" (chỉ có tác dụng khi đang PLAYING, cộng k điểm), \"gameover\" (PLAYING -> GAME_OVER), \"restart\" (GAME_OVER -> PLAYING, đưa điểm về 0). Sự kiện không đúng trạng thái hiện tại thì bị bỏ qua. In ra trạng thái cuối cùng và điểm, cách nhau bởi một dấu cách, ví dụ \"GAME_OVER 15\".",
+      "test_cases": [
+        { "input": "4\nstart\nhit 10\nhit 5\ngameover", "expected_output": "GAME_OVER 15", "is_sample": true, "note": "Chơi, ghi điểm, rồi thua" },
+        { "input": "5\nhit 10\nstart\nhit 3\ngameover\nrestart", "expected_output": "PLAYING 0", "is_sample": true, "note": "Sự kiện hit khi chưa chơi bị bỏ qua; restart reset điểm" },
+        { "input": "1\nstart", "expected_output": "PLAYING 0", "is_sample": false, "note": "Chỉ bắt đầu ván chơi" },
+        { "input": "2\ngameover\ngameover", "expected_output": "MENU 0", "is_sample": false, "note": "Sự kiện sai trạng thái bị bỏ qua" }
+      ],
+      "hints": [
+        "Khởi tạo state = \"MENU\", score = 0; dùng input().split() để tách sự kiện và tham số.",
+        "Kiểm tra sự kiện \"hit\" bằng ev == \"hit\" rồi lấy điểm bằng int(parts[1]).",
+        "Luôn kiểm tra trạng thái hiện tại trước khi xử lý: chỉ cộng điểm khi state == \"PLAYING\"."
+      ],
+      "solution": "n = int(input())\nstate = \"MENU\"\nscore = 0\nfor _ in range(n):\n    parts = input().split()\n    ev = parts[0]\n    if state == \"MENU\" and ev == \"start\":\n        state = \"PLAYING\"\n        score = 0\n    elif state == \"PLAYING\" and ev == \"hit\":\n        score += int(parts[1])\n    elif state == \"PLAYING\" and ev == \"gameover\":\n        state = \"GAME_OVER\"\n    elif state == \"GAME_OVER\" and ev == \"restart\":\n        state = \"PLAYING\"\n        score = 0\nprint(f\"{state} {score}\")",
+      "difficulty": 3
+    }
+  ]
+}

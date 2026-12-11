@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Vì sao nên tổ chức game thành nhiều lớp (Player, Falling, Game)?",
+      "code_snippet": null,
+      "options": ["Để mỗi lớp có một trách nhiệm riêng, dễ đọc và dễ sửa", "Vì pygame yêu cầu bắt buộc", "Để game chạy nhanh gấp đôi", "Để giảm FPS"],
+      "correct_index": 0,
+      "explanation": "Tách lớp giúp mã rõ ràng, mỗi lớp lo một việc, dễ bảo trì và mở rộng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau có tác dụng gì?",
+      "code_snippet": "if __name__ == \"__main__\":\n    main()",
+      "options": ["Chỉ chạy main() khi file được chạy trực tiếp, không chạy khi bị import", "Luôn chạy main() hai lần", "Chặn không cho main() chạy", "Đổi tên file"],
+      "correct_index": 0,
+      "explanation": "Khối này đảm bảo phần khởi động game chỉ chạy khi file là chương trình chính, an toàn khi import.",
+      "difficulty": 1
+    },
+    {
+      "question": "PyInstaller dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Đóng gói chương trình Python thành file chạy độc lập", "Cài đặt pygame", "Vẽ sprite", "Nén ảnh PNG"],
+      "correct_index": 0,
+      "explanation": "PyInstaller gói mã Python cùng thư viện thành file thực thi để chạy trên máy không cài Python.",
+      "difficulty": 2
+    },
+    {
+      "question": "Lệnh nào đóng gói main.py thành một file .exe không kèm cửa sổ console?",
+      "code_snippet": null,
+      "options": ["pyinstaller --onefile --windowed main.py", "python main.py --exe", "pyinstaller --run main.py", "pip install main.py"],
+      "correct_index": 0,
+      "explanation": "--onefile gộp thành một file; --windowed (hay --noconsole) bỏ cửa sổ console.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trên Windows, tùy chọn --windowed tương đương với gì?",
+      "code_snippet": null,
+      "options": ["--noconsole", "--noicon", "--silent", "--hidden"],
+      "correct_index": 0,
+      "explanation": "Trên Windows --windowed là bí danh của --noconsole: không mở cửa sổ console.",
+      "difficulty": 3
+    },
+    {
+      "question": "Sau khi chạy PyInstaller, file kết quả nằm ở đâu?",
+      "code_snippet": null,
+      "options": ["Thư mục dist/", "Thư mục build/", "Ngay trong thư mục gốc cạnh main.py", "Thư mục Downloads"],
+      "correct_index": 0,
+      "explanation": "PyInstaller đặt file chạy trong dist/; build/ chỉ chứa dữ liệu trung gian.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tùy chọn --add-data của PyInstaller dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Nhúng thêm tài nguyên (ảnh, âm thanh) vào bản đóng gói", "Thêm điểm số ban đầu", "Tăng FPS", "Thêm font chữ"],
+      "correct_index": 0,
+      "explanation": "--add-data đưa file/thư mục tài nguyên vào gói, phân tách nguồn và đích bằng ; trên Windows.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong bản PyInstaller --onefile, sys._MEIPASS là gì?",
+      "code_snippet": null,
+      "options": ["Thư mục tạm nơi tài nguyên được giải nén khi chạy", "Số điểm cao nhất", "Tên của file exe", "Đường dẫn tới Python"],
+      "correct_index": 0,
+      "explanation": "PyInstaller giải nén tài nguyên vào thư mục tạm sys._MEIPASS; cần dùng nó để tìm file ảnh/âm thanh.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vòng lặp chính của game thường chứa những bước nào?",
+      "code_snippet": null,
+      "options": ["Xử lý sự kiện, cập nhật, vẽ, giới hạn FPS", "Chỉ vẽ", "Chỉ đọc bàn phím", "Chỉ tải ảnh"],
+      "correct_index": 0,
+      "explanation": "Vòng lặp game lặp lại bốn bước: sự kiện, cập nhật, vẽ, clock.tick.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách đơn giản để tăng độ khó dần theo điểm số là gì?",
+      "code_snippet": null,
+      "options": ["Tăng dần vận tốc vật rơi theo điểm, ví dụ speed = 3 + score // 5", "Giảm FPS", "Tắt âm thanh", "Thu nhỏ cửa sổ"],
+      "correct_index": 0,
+      "explanation": "Cho vận tốc (hoặc tần suất sinh vật) phụ thuộc vào điểm để game khó dần tự nhiên.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tại sao cần clock.tick(60) trong game hoàn chỉnh?",
+      "code_snippet": null,
+      "options": ["Để giới hạn 60 FPS, giữ tốc độ game ổn định và giảm tải CPU", "Để vẽ 60 hình", "Để phát nhạc", "Để đếm điểm"],
+      "correct_index": 0,
+      "explanation": "tick() giới hạn vòng lặp ở 60 khung/giây, giúp game chạy đều và không ngốn CPU.",
+      "difficulty": 2
+    },
+    {
+      "question": "Lớp Falling kế thừa pygame.sprite.Sprite cần gì để hoạt động với Group?",
+      "code_snippet": null,
+      "options": ["super().__init__(), self.image, self.rect và có thể cả update()", "Chỉ cần self.x", "Chỉ cần pygame.init()", "Không cần gì"],
+      "correct_index": 0,
+      "explanation": "Sprite cần gọi super().__init__(), có image và rect; update() để Group tự cập nhật.",
+      "difficulty": 3
+    },
+    {
+      "question": "Khi một vật rơi vượt khỏi mép dưới màn hình, nên làm gì?",
+      "code_snippet": null,
+      "options": ["Xóa nó khỏi group bằng self.kill()", "Đặt vận tốc bằng 0", "Đổi màu nó", "Không làm gì"],
+      "correct_index": 0,
+      "explanation": "self.kill() xóa sprite khỏi mọi group chứa nó, tránh rò rỉ bộ nhớ và giữ group gọn.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào vừa phát hiện vật hứng được vừa tự xóa chúng khỏi group?",
+      "code_snippet": null,
+      "options": ["pygame.sprite.spritecollide(player, items, True)", "pygame.sprite.spritecollide(player, items, False)", "items.draw(screen)", "player.update()"],
+      "correct_index": 0,
+      "explanation": "Tham số thứ ba dokill=True khiến các sprite va chạm bị xóa khỏi group ngay.",
+      "difficulty": 3
+    },
+    {
+      "question": "Nếu quên gọi pygame.quit() ở cuối chương trình thì sao?",
+      "code_snippet": null,
+      "options": ["Tài nguyên pygame không được giải phóng, một số hệ thống có thể treo", "Không ảnh hưởng gì", "Game chạy nhanh hơn", "Cửa sổ tự đóng"],
+      "correct_index": 0,
+      "explanation": "pygame.quit() giải phóng display, font, mixer; bỏ qua có thể để lại tài nguyên treo, nhất là khi chạy lại trong cùng tiến trình.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cấu trúc thư mục nào hợp lý cho một dự án game pygame?",
+      "code_snippet": null,
+      "options": ["main.py cùng thư mục assets/ chứa ảnh và âm thanh", "Tất cả file ảnh để lẫn với mã, không phân loại gì", "Chỉ một file duy nhất không có tài nguyên", "Đặt ảnh trong thư mục Python cài đặt"],
+      "correct_index": 0,
+      "explanation": "Giữ mã ở gốc và gom tài nguyên vào assets/ giúp quản lý và đóng gói dễ dàng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau khai báo lớp Player kế thừa từ đâu?",
+      "code_snippet": "class Player(pygame.sprite.Sprite):\n    def __init__(self):\n        super().__init__()",
+      "options": ["pygame.sprite.Sprite", "pygame.Surface", "pygame.Rect", "object"],
+      "correct_index": 0,
+      "explanation": "Player kế thừa pygame.sprite.Sprite để dùng được với Group và spritecollide.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao nên tải tài nguyên qua hàm resource_path dùng sys._MEIPASS?",
+      "code_snippet": null,
+      "options": ["Để tài nguyên tìm thấy đúng cả khi chạy mã nguồn lẫn bản đóng gói", "Để ảnh tự xoay", "Để tăng độ phân giải", "Để nén file exe"],
+      "correct_index": 0,
+      "explanation": "Bản --onefile giải nén tài nguyên vào sys._MEIPASS; dùng getattr để hoạt động ở cả hai trường hợp.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong Falling.update(), dòng nào làm vật rơi xuống mỗi khung hình?",
+      "code_snippet": null,
+      "options": ["self.rect.y += self.speed", "self.rect.x += self.speed", "self.image.fill(color)", "self.kill()"],
+      "correct_index": 0,
+      "explanation": "Tăng tọa độ y làm vật đi xuống vì trục y hướng xuống dưới.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đóng gói bằng PyInstaller giải quyết vấn đề gì?",
+      "code_snippet": null,
+      "options": ["Để game chạy trên máy không cài Python", "Để game có đồ họa đẹp hơn", "Để tăng tốc độ mạng", "Để giảm dung lượng ảnh"],
+      "correct_index": 0,
+      "explanation": "PyInstaller kèm sẵn mọi thứ cần thiết để game chạy độc lập, không cần cài Python hay pygame.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Thời gian vật rơi và số khung hình",
+      "description": "Trong game hứng vật, một vật bắt đầu ở độ cao 0 và rơi xuống; mỗi khung hình vị trí y tăng thêm speed. Vật coi như chạm đáy khi y >= H. Đọc vào dòng gồm ba số nguyên H, speed, fps (H là chiều cao màn hình, speed > 0 là tốc độ mỗi khung, fps là số khung mỗi giây). In ra: dòng 1 là số khung hình tối thiểu để vật chạm đáy (làm tròn lên), dòng 2 là thời gian rơi tính bằng giây với 2 chữ số thập phân.",
+      "test_cases": [
+        { "input": "600 5 60", "expected_output": "120\n2.00", "is_sample": true, "note": "600 / 5 = 120 khung, đúng 2 giây ở 60 FPS" },
+        { "input": "480 7 60", "expected_output": "69\n1.15", "is_sample": true, "note": "480 / 7 làm tròn lên thành 69 khung" },
+        { "input": "10 3 30", "expected_output": "4\n0.13", "is_sample": false, "note": "10 / 3 làm tròn lên thành 4 khung" },
+        { "input": "100 100 50", "expected_output": "1\n0.02", "is_sample": false, "note": "Rơi hết ngay khung đầu tiên" }
+      ],
+      "hints": [
+        "Đọc dữ liệu: H, speed, fps = map(int, input().split()).",
+        "Số khung làm tròn lên bằng -(-H // speed) (tương đương ceil(H / speed)).",
+        "Thời gian (giây) bằng số khung chia fps, in với f\"{frames / fps:.2f}\"."
+      ],
+      "solution": "H, speed, fps = map(int, input().split())\nframes = -(-H // speed)\nprint(frames)\nprint(f\"{frames / fps:.2f}\")",
+      "difficulty": 3
+    }
+  ]
+}

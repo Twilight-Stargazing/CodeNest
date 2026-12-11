@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Kiểu trả về của hàm không trả về giá trị nào là gì?",
+      "code_snippet": null,
+      "options": ["int", "void", "null", "None"],
+      "correct_index": 1,
+      "explanation": "void nghĩa là hàm không trả về giá trị.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "void f(int x) { x = 100; }\nint main() {\n    int a = 1;\n    f(a);\n    cout << a;\n}",
+      "options": ["1", "100", "0", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "Tham số truyền theo giá trị nên a không đổi, vẫn là 1.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để hàm sửa được biến truyền vào, tham số phải khai báo thế nào?",
+      "code_snippet": null,
+      "options": ["int x", "int &x", "int *x", "const int x"],
+      "correct_index": 1,
+      "explanation": "Tham chiếu int &x cho phép sửa trực tiếp biến gốc.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int power(int b, int e = 2) { int r = 1; for (int i = 0; i < e; i++) r *= b; return r; }\ncout << power(3);",
+      "options": ["3", "6", "9", "27"],
+      "correct_index": 2,
+      "explanation": "e mặc định = 2, 3^2 = 9.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nạp chồng hàm (overloading) là gì?",
+      "code_snippet": null,
+      "options": ["Nhiều hàm cùng tên khác tham số", "Một hàm gọi chính nó", "Hàm không có kiểu trả về", "Hàm trả về nhiều giá trị"],
+      "correct_index": 0,
+      "explanation": "Overloading cho phép nhiều hàm cùng tên nhưng khác danh sách tham số.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao nên dùng const T& cho tham số lớn?",
+      "code_snippet": null,
+      "options": ["Để sửa được tham số", "Để tránh sao chép mà vẫn không cho sửa", "Vì bắt buộc trong C++", "Để tăng tốc biên dịch"],
+      "correct_index": 1,
+      "explanation": "const T& tránh copy tốn kém và đảm bảo hàm không sửa giá trị.",
+      "difficulty": 3
+    },
+    {
+      "question": "Hàm sau trả về gì với factorial(5)?",
+      "code_snippet": "long long factorial(int n) {\n    if (n <= 1) return 1;\n    return n * factorial(n - 1);\n}",
+      "options": ["5", "24", "120", "720"],
+      "correct_index": 2,
+      "explanation": "5! = 120.",
+      "difficulty": 2
+    },
+    {
+      "question": "Prototype (khai báo trước) của hàm dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Định nghĩa thân hàm", "Cho trình biên dịch biết hàm tồn tại trước khi định nghĩa", "Gọi hàm", "Xóa hàm"],
+      "correct_index": 1,
+      "explanation": "Prototype cho biên dịch biết chữ ký hàm để dùng trước khi định nghĩa.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int f(int n) {\n    if (n == 0) return 0;\n    return n + f(n - 1);\n}\ncout << f(4);",
+      "options": ["4", "10", "24", "0"],
+      "correct_index": 1,
+      "explanation": "4+3+2+1+0 = 10.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tham số mặc định trong C++ phải đặt ở đâu?",
+      "code_snippet": null,
+      "options": ["Bên trái các tham số khác", "Bên phải các tham số không có mặc định", "Bất kỳ đâu", "Chỉ tham số đầu tiên"],
+      "correct_index": 1,
+      "explanation": "Tham số có giá trị mặc định phải đứng sau các tham số không mặc định.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào KHÔNG hợp lệ (nạp chồng sai)?",
+      "code_snippet": null,
+      "options": ["int f(int); double f(double);", "int f(int); int f(int, int);", "int f(int); void f(int);", "int f(int); long f(long);"],
+      "correct_index": 2,
+      "explanation": "Hai hàm chỉ khác kiểu trả về (cùng tham số) là lỗi biên dịch.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "void swap(int &a, int &b) {\n    int t = a; a = b; b = t;\n}\nint x = 1, y = 2;\nswap(x, y);\ncout << x << y;",
+      "options": ["12", "21", "11", "22"],
+      "correct_index": 1,
+      "explanation": "swap đổi chỗ qua tham chiếu: x = 2, y = 1 -> 21.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đệ quy cần điều kiện gì để không lặp vô hạn?",
+      "code_snippet": null,
+      "options": ["Vòng lặp for", "Trường hợp cơ sở (base case) dừng đệ quy", "Biến toàn cục", "Câu lệnh break"],
+      "correct_index": 1,
+      "explanation": "Đệ quy phải có trường hợp cơ sở để dừng lại.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int f(int a, int b = 10) { return a + b; }\ncout << f(5) << \" \" << f(5, 1);",
+      "options": ["15 6", "5 6", "15 15", "6 15"],
+      "correct_index": 0,
+      "explanation": "f(5) = 5 + 10 = 15; f(5, 1) = 6.",
+      "difficulty": 2
+    },
+    {
+      "question": "Trong C++, hàm có thể định nghĩa lồng nhau (hàm trong hàm) như Python không?",
+      "code_snippet": null,
+      "options": ["Có, như Python", "Không, trừ lambda", "Chỉ trong main", "Chỉ với hàm void"],
+      "correct_index": 1,
+      "explanation": "C++ không cho định nghĩa hàm lồng nhau như Python; có thể dùng lambda.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int f(int a = 1, int b = 2) { return a + b; }\ncout << f();",
+      "options": ["3", "12", "0", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "Không truyền tham số nên dùng cả hai giá trị mặc định: 1 + 2 = 3.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int fib(int n) {\n    if (n < 2) return n;\n    return fib(n - 1) + fib(n - 2);\n}\ncout << fib(6);",
+      "options": ["5", "8", "13", "6"],
+      "correct_index": 1,
+      "explanation": "Dãy Fibonacci: 0, 1, 1, 2, 3, 5, 8, nên fib(6) = 8.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "int f(int n) {\n    if (n == 0) return 1;\n    return 2 * f(n - 1);\n}\ncout << f(4);",
+      "options": ["8", "16", "4", "24"],
+      "correct_index": 1,
+      "explanation": "Đệ quy nhân đôi mỗi bước: f(4) = 2^4 = 16.",
+      "difficulty": 3
+    },
+    {
+      "question": "Trong C++, một hàm có thể trả về đồng thời nhiều giá trị bằng câu lệnh return không?",
+      "code_snippet": null,
+      "options": ["Có, trả về bao nhiêu cũng được", "Không, mỗi return chỉ trả về một giá trị", "Chỉ khi dùng void", "Chỉ trong main"],
+      "correct_index": 1,
+      "explanation": "Mỗi return chỉ trả về một giá trị; muốn nhiều giá trị, gói chúng vào struct, pair hoặc vector.",
+      "difficulty": 2
+    },
+    {
+      "question": "Câu lệnh nào kết thúc hàm ngay và trả giá trị về cho nơi gọi?",
+      "code_snippet": null,
+      "options": ["break", "return", "continue", "exit"],
+      "correct_index": 1,
+      "explanation": "return kết thúc hàm hiện tại và trả giá trị về nơi gọi.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Hàm tính giai thừa",
+      "description": "Viết hàm `long long factorial(int n)` trả về $n!$. Đọc số nguyên $n$ ($0 \\le n \\le 20$) và in ra $n!$.",
+      "test_cases": [
+        { "input": "5", "expected_output": "120", "is_sample": true, "note": "5! = 120" },
+        { "input": "0", "expected_output": "1", "is_sample": true, "note": "0! = 1" },
+        { "input": "1", "expected_output": "1", "is_sample": false, "note": "Trường hợp biên: 1! = 1" },
+        { "input": "20", "expected_output": "2432902008176640000", "is_sample": false, "note": "Trường hợp biên lớn: cần long long" }
+      ],
+      "hints": [
+        "Hàm đệ quy: n <= 1 trả về 1, ngược lại trả n * factorial(n - 1).",
+        "Khai báo kết quả kiểu long long để chứa số lớn.",
+        "20! vượt quá giới hạn int, nên dùng long long."
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nlong long factorial(int n) {\n    if (n <= 1) return 1;\n    return n * factorial(n - 1);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    cout << factorial(n);\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

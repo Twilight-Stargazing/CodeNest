@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "s = \"CodeNest\"\nprint(s[4:])",
+      "options": ["Code", "Nest", "CodeN", "eNest"],
+      "correct_index": 1,
+      "explanation": "Cắt từ chỉ số 4 đến hết: 'Nest'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"abc\"[::-1])",
+      "options": ["abc", "cba", "a", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Bước -1 đảo ngược chuỗi: 'cba'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Chuỗi trong Python có sửa trực tiếp từng ký tự được không?",
+      "code_snippet": null,
+      "options": ["Có, như list", "Không, chuỗi là bất biến", "Chỉ sửa được ký tự đầu", "Chỉ khi chuỗi ngắn"],
+      "correct_index": 1,
+      "explanation": "Chuỗi immutable — muốn đổi phải tạo chuỗi mới.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"  hi  \".strip())",
+      "options": ["  hi  ", "hi", "h i", "hi\\\\n"],
+      "correct_index": 1,
+      "explanation": "strip() loại bỏ khoảng trắng ở hai đầu.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"a,b,c\".split(\",\"))",
+      "options": ["'abc'", "['a', 'b', 'c']", "('a', 'b', 'c')", "a b c"],
+      "correct_index": 1,
+      "explanation": "split(',') tách thành list các phần tử.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"-\".join([\"a\", \"b\", \"c\"]))",
+      "options": ["abc", "a-b-c", "a, b, c", "['a', 'b', 'c']"],
+      "correct_index": 1,
+      "explanation": "join nối các phần tử của list bằng dấu '-'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"hello\".find(\"z\"))",
+      "options": ["0", "-1", "None", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "find trả về -1 khi không tìm thấy ký tự.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "pi = 3.14159\nprint(f\"{pi:.2f}\")",
+      "options": ["3.14159", "3.14", "3.1", "3"],
+      "correct_index": 1,
+      "explanation": ".2f làm tròn tới 2 chữ số thập phân: 3.14.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(f\"{42:05d}\")",
+      "options": ["42", "00042", "05", "42000"],
+      "correct_index": 1,
+      "explanation": "Định dạng 05d đệm số 0 cho đủ 5 chữ số: 00042.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "s = \"Python\"\nprint(s[-2:])",
+      "options": ["ho", "on", "th", "Pyt"],
+      "correct_index": 1,
+      "explanation": "Hai ký tự cuối 'o' và 'n' -> 'on'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"ABC\".lower() + \"def\".upper())",
+      "options": ["abcDEF", "ABcdef", "abcdef", "ABCdef"],
+      "correct_index": 0,
+      "explanation": "lower của 'ABC' là 'abc', upper của 'def' là 'DEF' -> 'abcDEF'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"banana\".count(\"na\"))",
+      "options": ["1", "2", "3", "0"],
+      "correct_index": 1,
+      "explanation": "'banana' chứa 'na' hai lần.",
+      "difficulty": 2
+    },
+    {
+      "question": "Phương thức nào kiểm tra chuỗi chỉ gồm chữ số?",
+      "code_snippet": null,
+      "options": ["isnum()", "isdigit()", "number()", "isint()"],
+      "correct_index": 1,
+      "explanation": "isdigit() trả về True nếu mọi ký tự là chữ số.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"hello world\".replace(\"world\", \"Python\"))",
+      "options": ["hello Python", "hello world", "Python world", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "replace thay 'world' bằng 'Python'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "x = 0.25\nprint(f\"{x:.0%}\")",
+      "options": ["0.25", "25%", "0%", "0.3"],
+      "correct_index": 1,
+      "explanation": "Định dạng phần trăm .0% nhân 100 và thêm %: 25%.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách nối nhiều chuỗi trong list hiệu quả nhất?",
+      "code_snippet": null,
+      "options": ["\"\".join(list)", "cộng += từng phần tử trong vòng lặp", "dùng dict", "dùng set"],
+      "correct_index": 0,
+      "explanation": "join hiệu quả hơn nối += nhiều lần vì tránh tạo chuỗi mới liên tục.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"a\" in \"banana\")",
+      "options": ["True", "False", "1", "0"],
+      "correct_index": 1,
+      "explanation": "'a' không xuất hiện trong 'banana'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Kết quả của \"Hello\"[1:4] là gì?",
+      "code_snippet": null,
+      "options": ["Hel", "ell", "ello", "llo"],
+      "correct_index": 1,
+      "explanation": "Lấy chỉ số 1,2,3: 'e','l','l' -> 'ell'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "s = \"line1\\\\nline2\"\nprint(len(s.split(\"\\\\n\")))",
+      "options": ["1", "2", "15", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "Tách theo ký tự xuống dòng được 2 phần.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "print(\"  a b c  \".split())",
+      "options": ["['a', 'b', 'c']", "['  a', 'b', 'c  ']", "['a', 'b', 'c', '']", "Lỗi"],
+      "correct_index": 0,
+      "explanation": "split() không có tham số tách theo khoảng trắng và bỏ khoảng trắng thừa.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Đếm nguyên âm trong chuỗi",
+      "description": "Đọc một chuỗi (có thể chứa khoảng trắng). Đếm và in ra số lượng ký tự nguyên âm (a, e, i, o, u, không phân biệt hoa thường).",
+      "test_cases": [
+        { "input": "hello", "expected_output": "2", "is_sample": true, "note": "e, o" },
+        { "input": "CodeNest", "expected_output": "3", "is_sample": true, "note": "o, e, e" },
+        { "input": "xyz", "expected_output": "0", "is_sample": false, "note": "Trường hợp biên: không có nguyên âm" },
+        { "input": "AEIOU", "expected_output": "5", "is_sample": false, "note": "Trường hợp đặc biệt: toàn chữ hoa" }
+      ],
+      "hints": [
+        "Đọc s = input().lower() để không phân biệt hoa thường.",
+        "Đặt một chuỗi nguyên âm vowels = \"aeiou\".",
+        "Đếm bằng sum(1 for ch in s if ch in vowels)."
+      ],
+      "solution": "s = input().lower()\nvowels = \"aeiou\"\ncount = sum(1 for ch in s if ch in vowels)\nprint(count)",
+      "difficulty": 2
+    }
+  ]
+}

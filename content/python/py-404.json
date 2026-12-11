@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Hàm nào dùng để đọc file CSV trong pandas?",
+      "code_snippet": null,
+      "options": ["pd.read_csv", "pd.open_csv", "pd.load", "pd.read_file"],
+      "correct_index": 0,
+      "explanation": "pd.read_csv là hàm chuẩn để đọc file CSV thành DataFrame.",
+      "difficulty": 1
+    },
+    {
+      "question": "Tham số sep trong read_csv dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Chỉ định dấu phân cách giữa các cột", "Chỉ định số hàng đọc", "Đổi tên cột", "Chỉ định encoding"],
+      "correct_index": 0,
+      "explanation": "sep quy định ký tự ngăn cột, ví dụ sep=';' cho file dùng dấu chấm phẩy.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào ghi DataFrame ra file CSV?",
+      "code_snippet": null,
+      "options": ["df.to_csv", "df.save_csv", "df.write_csv", "df.export"],
+      "correct_index": 0,
+      "explanation": "df.to_csv ghi DataFrame ra CSV; các định dạng khác dùng to_excel, to_json.",
+      "difficulty": 1
+    },
+    {
+      "question": "Tham số index=False trong df.to_csv có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Không ghi cột index vào file", "Không ghi dòng tiêu đề", "Sắp xếp lại cột", "Xóa dữ liệu thiếu"],
+      "correct_index": 0,
+      "explanation": "index=False bỏ cột index (0, 1, 2...) khỏi file kết quả.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi ghi CSV tiếng Việt để mở bằng Excel, nên dùng encoding nào?",
+      "code_snippet": null,
+      "options": ["utf-8-sig", "ascii", "utf-16", "latin-1 mặc định"],
+      "correct_index": 0,
+      "explanation": "utf-8-sig thêm BOM giúp Excel nhận đúng UTF-8 và không lỗi dấu tiếng Việt.",
+      "difficulty": 3
+    },
+    {
+      "question": "df.isna() trả về gì?",
+      "code_snippet": null,
+      "options": ["Bảng True/False đánh dấu ô thiếu", "Số lượng ô thiếu", "Các hàng đã xóa", "Giá trị trung bình"],
+      "correct_index": 0,
+      "explanation": "isna() trả về cùng kích thước DataFrame với True ở vị trí giá trị thiếu.",
+      "difficulty": 1
+    },
+    {
+      "question": "df.isna().sum() cho biết điều gì?",
+      "code_snippet": null,
+      "options": ["Số giá trị thiếu của từng cột", "Tổng số hàng", "Giá trị lớn nhất mỗi cột", "Số cột"],
+      "correct_index": 0,
+      "explanation": "Cộng các True theo cột cho số ô thiếu trong mỗi cột.",
+      "difficulty": 2
+    },
+    {
+      "question": "df.dropna() mặc định xóa gì?",
+      "code_snippet": null,
+      "options": ["Mọi hàng có ít nhất một giá trị thiếu", "Mọi cột có giá trị thiếu", "Chỉ cột đầu tiên", "Toàn bộ DataFrame"],
+      "correct_index": 0,
+      "explanation": "dropna() mặc định theo hàng (axis=0) và xóa hàng chứa bất kỳ NaN nào.",
+      "difficulty": 2
+    },
+    {
+      "question": "Muốn điền giá trị thiếu của cột diem bằng trung bình cột đó, viết thế nào?",
+      "code_snippet": null,
+      "options": ["df['diem'].fillna(df['diem'].mean())", "df['diem'].dropna()", "df['diem'].mean().fill()", "df['diem'].replace(0)"],
+      "correct_index": 0,
+      "explanation": "fillna nhận giá trị cần điền; ở đây là trung bình của chính cột diem.",
+      "difficulty": 1
+    },
+    {
+      "question": "pd.to_numeric(df['x'], errors='coerce') làm gì với giá trị không đổi được sang số?",
+      "code_snippet": null,
+      "options": ["Biến thành NaN", "Báo lỗi dừng chương trình", "Biến thành 0", "Giữ nguyên chuỗi"],
+      "correct_index": 0,
+      "explanation": "errors='coerce' biến các giá trị lỗi thành NaN thay vì ném ngoại lệ, tiện khi làm sạch.",
+      "difficulty": 3
+    },
+    {
+      "question": "df['tuoi'].astype(int) làm gì?",
+      "code_snippet": null,
+      "options": ["Đổi cột tuoi sang kiểu số nguyên", "Xóa cột tuoi", "Điền giá trị thiếu", "Sắp xếp cột tuoi"],
+      "correct_index": 0,
+      "explanation": "astype đổi kiểu dữ liệu của cột sang kiểu chỉ định.",
+      "difficulty": 2
+    },
+    {
+      "question": "df.groupby('lop')['diem'].mean() trả về gì?",
+      "code_snippet": null,
+      "options": ["Điểm trung bình của từng lớp", "Tổng điểm toàn bảng", "Số học sinh mỗi lớp", "Điểm cao nhất mỗi lớp"],
+      "correct_index": 0,
+      "explanation": "groupby chia theo lớp rồi lấy mean trên cột diem của mỗi nhóm.",
+      "difficulty": 1
+    },
+    {
+      "question": "groupby dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Chia dữ liệu thành các nhóm theo giá trị cột rồi tính toán trên từng nhóm", "Sắp xếp bảng theo cột", "Xóa giá trị thiếu", "Đổi tên cột"],
+      "correct_index": 0,
+      "explanation": "groupby nhóm các hàng theo một hoặc nhiều cột, phục vụ tổng hợp theo nhóm.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách nào tính đồng thời trung bình, nhỏ nhất và lớn nhất của diem theo lớp?",
+      "code_snippet": null,
+      "options": ["df.groupby('lop')['diem'].agg(['mean', 'min', 'max'])", "df.groupby('lop')['diem'].mean()", "df['diem'].describe()", "df.agg('lop')"],
+      "correct_index": 0,
+      "explanation": "agg nhận list tên hàm để tính nhiều chỉ số tổng hợp cùng lúc.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao thường gọi reset_index() sau groupby?",
+      "code_snippet": null,
+      "options": ["Để đưa cột nhóm từ index về cột thường", "Để xóa các nhóm", "Để sắp xếp lại bảng", "Để điền giá trị thiếu"],
+      "correct_index": 0,
+      "explanation": "Kết quả groupby lấy cột nhóm làm index; reset_index đưa nó về cột bình thường.",
+      "difficulty": 3
+    },
+    {
+      "question": "transform('mean') trong groupby khác mean() ở điểm nào?",
+      "code_snippet": null,
+      "options": ["transform trả về Series cùng độ dài với dữ liệu gốc", "transform nhanh hơn", "transform chỉ dùng cho chuỗi", "Cả hai hoàn toàn giống nhau"],
+      "correct_index": 0,
+      "explanation": "transform trả kết quả theo từng hàng gốc, nên tiện để điền giá trị thiếu theo nhóm.",
+      "difficulty": 3
+    },
+    {
+      "question": "df.dropna(subset=['diem']) khác df.dropna() thế nào?",
+      "code_snippet": null,
+      "options": ["Chỉ xét giá trị thiếu ở cột diem", "Chỉ xóa cột diem", "Xóa mọi cột có thiếu", "Không xóa gì cả"],
+      "correct_index": 0,
+      "explanation": "subset giới hạn việc kiểm tra thiếu vào các cột được nêu.",
+      "difficulty": 2
+    },
+    {
+      "question": "df.fillna(method='ffill') thực hiện điều gì?",
+      "code_snippet": null,
+      "options": ["Lấy giá trị phía trên để điền vào ô thiếu", "Điền giá trị trung bình", "Xóa các hàng thiếu", "Điền số 0"],
+      "correct_index": 0,
+      "explanation": "ffill (forward fill) lan truyền giá trị hợp lệ gần nhất phía trên xuống.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cột ngay dạng chuỗi muốn chuyển sang kiểu ngày tháng, dùng hàm nào?",
+      "code_snippet": null,
+      "options": ["pd.to_datetime", "pd.to_date", "df.to_time", "pd.parse_date"],
+      "correct_index": 0,
+      "explanation": "pd.to_datetime chuyển chuỗi sang kiểu datetime để tính toán theo thời gian.",
+      "difficulty": 2
+    },
+    {
+      "question": "df.groupby(['lop', 'gio'])['diem'].mean() nhóm theo gì?",
+      "code_snippet": null,
+      "options": ["Theo tổ hợp cả lop và gio", "Chỉ theo lop", "Chỉ theo gio", "Theo từng hàng"],
+      "correct_index": 0,
+      "explanation": "Truyền list cột sẽ nhóm theo mọi tổ hợp giá trị của các cột đó.",
+      "difficulty": 3
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Điểm trung bình theo nhóm",
+      "description": "Dòng đầu là số nguyên n. Tiếp theo là n dòng, mỗi dòng gồm tên nhóm và một số cách nhau bởi dấu cách. Dùng pandas tính giá trị trung bình của từng nhóm, in ra theo thứ tự tên nhóm tăng dần, mỗi dòng dạng 'nhom trungbinh' với trung bình 2 chữ số thập phân.",
+      "test_cases": [
+        { "input": "5\nA 8\nA 10\nB 6\nB 4\nA 6", "expected_output": "A 8.00\nB 5.00", "is_sample": true, "note": "Ví dụ mẫu hai nhóm" },
+        { "input": "3\nX 5\nY 7\nX 9", "expected_output": "X 7.00\nY 7.00", "is_sample": true, "note": "Hai nhóm cùng trung bình" },
+        { "input": "2\nM 1\nM 3", "expected_output": "M 2.00", "is_sample": false, "note": "Chỉ một nhóm" },
+        { "input": "4\nB 2\nA 4\nB 6\nA 2", "expected_output": "A 3.00\nB 4.00", "is_sample": false, "note": "Dữ liệu xen kẽ, cần sắp theo tên nhóm" }
+      ],
+      "hints": [
+        "Đọc n rồi vòng lặp đọc từng dòng bằng input().split().",
+        "Tạo DataFrame với hai cột, ví dụ 'nhom' và 'so'.",
+        "Dùng df.groupby('nhom')['so'].mean() rồi sort_index() để kết quả theo tên nhóm tăng dần."
+      ],
+      "solution": "import pandas as pd\nn = int(input())\nnhom = []\nso = []\nfor _ in range(n):\n    g, v = input().split()\n    nhom.append(g)\n    so.append(float(v))\ndf = pd.DataFrame({'nhom': nhom, 'so': so})\nres = df.groupby('nhom')['so'].mean().sort_index()\nfor g, v in res.items():\n    print(f'{g} {v:.2f}')",
+      "difficulty": 2
+    }
+  ]
+}

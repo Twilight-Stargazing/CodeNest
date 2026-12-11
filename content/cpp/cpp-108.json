@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Hàm nào trong <string> trả về độ dài chuỗi?",
+      "code_snippet": null,
+      "options": ["strlen()", "s.length() hoặc s.size()", "s.count()", "s.len()"],
+      "correct_index": 1,
+      "explanation": "std::string có length() và size() trả về số ký tự.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khác biệt giữa cin >> word và getline(cin, line) là gì?",
+      "code_snippet": null,
+      "options": ["Giống nhau", "cin >> dừng ở khoảng trắng, getline đọc cả dòng", "getline nhanh hơn", "cin >> đọc cả dòng"],
+      "correct_index": 1,
+      "explanation": "cin >> chỉ đọc tới khoảng trắng; getline đọc toàn bộ dòng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s = \"Hello\";\ncout << s.substr(1, 3);",
+      "options": ["Hel", "ell", "llo", "Hell"],
+      "correct_index": 1,
+      "explanation": "substr(1, 3) lấy 3 ký tự từ vị trí 1: 'ell'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách chuyển chuỗi \"42\" sang số nguyên?",
+      "code_snippet": null,
+      "options": ["int(42)", "stoi(42)", "atoi(42)", "to_int(42)"],
+      "correct_index": 1,
+      "explanation": "stoi (string to int) chuyển chuỗi thành int.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm nào chuyển số 42 thành chuỗi \"42\"?",
+      "code_snippet": null,
+      "options": ["str(42)", "to_string(42)", "string(42)", "itos(42)"],
+      "correct_index": 1,
+      "explanation": "to_string() chuyển giá trị số thành std::string.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s = \"abc\";\ns += \"de\";\ncout << s.size();",
+      "options": ["3", "5", "6", "abcde"],
+      "correct_index": 1,
+      "explanation": "Nối thêm 2 ký tự, độ dài thành 5.",
+      "difficulty": 1
+    },
+    {
+      "question": "find() trả về gì khi không tìm thấy chuỗi con?",
+      "code_snippet": null,
+      "options": ["-1", "string::npos", "nullptr", "0"],
+      "correct_index": 1,
+      "explanation": "find trả về string::npos (giá trị đặc biệt) khi không tìm thấy.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s(3, 'a');\ncout << s;",
+      "options": ["a", "aaa", "3a", "a3"],
+      "correct_index": 1,
+      "explanation": "string(n, ch) tạo chuỗi gồm n ký tự ch: 'aaa'.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách đảo ngược chuỗi s?",
+      "code_snippet": null,
+      "options": ["s.reverse()", "reverse(s.begin(), s.end())", "s.flip()", "s[::-1]"],
+      "correct_index": 1,
+      "explanation": "Dùng std::reverse với iterator đầu và cuối. C++ không có slicing như Python.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau gây ra vấn đề gì?",
+      "code_snippet": "string s = \"a\" + 1;",
+      "options": ["Chạy bình thường -> a1", "Lỗi biên dịch", "Bằng 'b'", "Bằng 'a'"],
+      "correct_index": 1,
+      "explanation": "Không cộng trực tiếp chuỗi với số; phải dùng \"a\" + to_string(1).",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s = \"Hello\";\ns[0] = 'J';\ncout << s;",
+      "options": ["Hello", "Jello", "J", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "std::string cho phép sửa ký tự trực tiếp qua chỉ số.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao nên dùng std::string thay vì mảng char kiểu C?",
+      "code_snippet": null,
+      "options": ["Nhanh hơn tuyệt đối", "Tự quản lý bộ nhớ, an toàn và nhiều tiện ích", "Bắt buộc trong C++", "Không cần thư viện"],
+      "correct_index": 1,
+      "explanation": "std::string tự quản lý bộ nhớ, tránh lỗi tràn bộ đệm và có nhiều hàm tiện dụng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s = \"banana\";\ncout << s.find(\"na\");",
+      "options": ["1", "2", "3", "npos"],
+      "correct_index": 1,
+      "explanation": "'na' xuất hiện đầu tiên ở vị trí 2 (b-a-n).",
+      "difficulty": 2
+    },
+    {
+      "question": "Thư viện nào cần include để dùng std::string?",
+      "code_snippet": null,
+      "options": ["<cstring>", "<string>", "<iostream>", "<text>"],
+      "correct_index": 1,
+      "explanation": "Cần #include <string> để dùng std::string.",
+      "difficulty": 1
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s = \"123\";\ncout << stoi(s) + 1;",
+      "options": ["1231", "124", "123", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "stoi(\"123\") = 123, cộng 1 = 124.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s = \"Hello\";\ncout << s.substr(2);",
+      "options": ["He", "llo", "ll", "lo"],
+      "correct_index": 1,
+      "explanation": "Bỏ tham số độ dài, substr(2) lấy từ vị trí 2 tới hết chuỗi: 'llo'.",
+      "difficulty": 2
+    },
+    {
+      "question": "s.pop_back() làm gì với chuỗi?",
+      "code_snippet": null,
+      "options": ["Thêm ký tự vào cuối", "Xóa ký tự cuối cùng", "Xóa toàn bộ chuỗi", "Đảo ngược chuỗi"],
+      "correct_index": 1,
+      "explanation": "pop_back() xóa ký tự cuối cùng của std::string.",
+      "difficulty": 1
+    },
+    {
+      "question": "Sau khi đọc số bằng cin >> n, muốn dùng getline cho dòng tiếp theo thì cần gọi gì trước?",
+      "code_snippet": null,
+      "options": ["Không cần gì", "cin.ignore()", "cin.clear()", "getline tự xử lý"],
+      "correct_index": 1,
+      "explanation": "cin >> để lại ký tự xuống dòng; cin.ignore() bỏ nó để getline đọc đúng dòng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "string s = \"banana\";\ncout << count(s.begin(), s.end(), 'a');",
+      "options": ["1", "2", "3", "0"],
+      "correct_index": 2,
+      "explanation": "Chuỗi 'banana' có 3 ký tự 'a'.",
+      "difficulty": 3
+    },
+    {
+      "question": "Hàm nào chuyển chuỗi \"3.14\" thành số thực double?",
+      "code_snippet": null,
+      "options": ["stoi", "stod", "atoi", "to_string"],
+      "correct_index": 1,
+      "explanation": "stod (string to double) chuyển chuỗi thành double.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Đảo ngược và đếm ký tự",
+      "description": "Đọc một chuỗi (không chứa khoảng trắng). In ra chuỗi đảo ngược trên dòng thứ nhất và độ dài chuỗi trên dòng thứ hai.",
+      "test_cases": [
+        { "input": "abc", "expected_output": "cba\n3", "is_sample": true, "note": "Đảo ngược abc" },
+        { "input": "CodeNest", "expected_output": "tseNedoC\n8", "is_sample": true, "note": "Ví dụ dài hơn" },
+        { "input": "a", "expected_output": "a\n1", "is_sample": false, "note": "Trường hợp biên: một ký tự" },
+        { "input": "noon", "expected_output": "noon\n4", "is_sample": false, "note": "Trường hợp đặc biệt: chuỗi đối xứng" }
+      ],
+      "hints": [
+        "Đọc chuỗi bằng cin >> s hoặc getline.",
+        "Dùng #include <algorithm> và reverse(s.begin(), s.end()).",
+        "In độ dài bằng s.size()."
+      ],
+      "solution": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s;\n    cin >> s;\n    reverse(s.begin(), s.end());\n    cout << s << endl;\n    cout << s.size();\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

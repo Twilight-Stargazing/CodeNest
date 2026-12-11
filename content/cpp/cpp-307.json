@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Vì sao nên tách game thành các lớp như Player, FallingObject, Game?",
+      "code_snippet": null,
+      "options": ["Để code rõ ràng, dễ mở rộng và bảo trì", "Để game chạy nhanh hơn", "Để giảm dung lượng file", "Vì SFML bắt buộc"],
+      "correct_index": 0,
+      "explanation": "Tách lớp giúp mỗi phần lo một việc, dễ đọc, sửa và thêm tính năng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cấu trúc nào phù hợp để lưu danh sách các vật đang rơi?",
+      "code_snippet": null,
+      "options": ["std::vector<FallingObject>", "int", "sf::Text", "std::string"],
+      "correct_index": 0,
+      "explanation": "Số lượng vật thay đổi liên tục nên dùng std::vector chứa các đối tượng động.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi một vật cần bị bỏ khỏi danh sách vector, thao tác đúng là gì?",
+      "code_snippet": null,
+      "options": ["Xóa bằng erase và không tăng chỉ số tại vị trí vừa xóa", "Đặt vị trí vật về (0,0)", "Đổi màu vật thành trong suốt", "Không làm gì cả"],
+      "correct_index": 0,
+      "explanation": "Sau erase, phần tử phía sau dồn lên nên không được tăng chỉ số i tại bước đó.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách tăng độ khó theo thời gian hợp lý là gì?",
+      "code_snippet": null,
+      "options": ["Giảm dần khoảng thời gian sinh vật", "Tăng kích thước cửa sổ mỗi giây", "Giảm FPS xuống", "Tắt âm thanh"],
+      "correct_index": 0,
+      "explanation": "Rút ngắn spawnInterval khiến vật xuất hiện dày hơn, game khó dần.",
+      "difficulty": 3
+    },
+    {
+      "question": "Khi hứng được một vật, thường làm gì?",
+      "code_snippet": null,
+      "options": ["Tăng điểm và xóa vật khỏi danh sách", "Giảm điểm", "Dừng game ngay", "Đổi font chữ"],
+      "correct_index": 0,
+      "explanation": "Hứng được vật thì cộng điểm và loại vật đó khỏi danh sách để không tính lại.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi bỏ lỡ một vật (rơi khỏi màn hình), thường làm gì?",
+      "code_snippet": null,
+      "options": ["Giảm một mạng", "Tăng điểm", "Không làm gì", "Đổi màu nền"],
+      "correct_index": 0,
+      "explanation": "Để vật rơi mất thì bị trừ một mạng; hết mạng thì kết thúc game.",
+      "difficulty": 1
+    },
+    {
+      "question": "Kiểm tra người chơi hứng được vật bằng lệnh nào?",
+      "code_snippet": null,
+      "options": ["player.getGlobalBounds().intersects(obj.getGlobalBounds())", "player.getPosition() == obj.getPosition()", "player.getSize().x > 0", "obj.getRadius() > 0"],
+      "correct_index": 0,
+      "explanation": "Dùng hộp bao và intersects để kiểm tra hai đối tượng chồng lên nhau.",
+      "difficulty": 2
+    },
+    {
+      "question": "Tốc độ rơi cần nhân với gì để đúng theo thời gian thực?",
+      "code_snippet": null,
+      "options": ["delta time", "FPS", "số mạng", "điểm số"],
+      "correct_index": 0,
+      "explanation": "Nhân tốc độ với delta time để quãng đường rơi không phụ thuộc FPS.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao nên tách hàm update() và render()?",
+      "code_snippet": null,
+      "options": ["Tách logic cập nhật khỏi phần vẽ để code gọn và dễ sửa", "Vì SFML bắt buộc phải vậy", "Để tăng độ phân giải màn hình", "Để tiết kiệm pin"],
+      "correct_index": 0,
+      "explanation": "Cập nhật trạng thái (update) và vẽ (render) là hai việc khác nhau, tách ra cho dễ quản lý.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi phát hành, nên đặt tài nguyên (ảnh, âm thanh, font) ở đâu?",
+      "code_snippet": null,
+      "options": ["Thư mục assets cạnh file thực thi, dùng đường dẫn tương đối", "Đường dẫn tuyệt đối như C:\\Users\\...", "Nhúng vào ổ đĩa hệ thống", "Không cần tài nguyên"],
+      "correct_index": 0,
+      "explanation": "Đường dẫn tương đối tới thư mục assets cạnh .exe chạy được trên mọi máy.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi phát hành game SFML cho máy khác (Windows), cần copy gì cạnh file .exe?",
+      "code_snippet": null,
+      "options": ["Các file DLL của SFML", "Toàn bộ mã nguồn", "Các file .cpp", "Trình biên dịch"],
+      "correct_index": 0,
+      "explanation": "Máy khác không có SFML nên phải copy các file sfml-*-2.dll (trừ khi liên kết tĩnh).",
+      "difficulty": 1
+    },
+    {
+      "question": "Nên build bản phát hành ở chế độ nào?",
+      "code_snippet": null,
+      "options": ["Release", "Debug", "Chế độ nào cũng như nhau", "Không cần build"],
+      "correct_index": 0,
+      "explanation": "Bản Release tối ưu và không phụ thuộc DLL debug, phù hợp để phát hành.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách sinh vị trí ngẫu nhiên cho vật rơi trong C++ là gì?",
+      "code_snippet": null,
+      "options": ["std::mt19937 kèm std::uniform_real_distribution", "Đặt cố định một vị trí duy nhất", "Dùng sf::Music", "Dùng sf::Text"],
+      "correct_index": 0,
+      "explanation": "Dùng bộ sinh số ngẫu nhiên chuẩn kèm phân phối đều để chọn cột ngẫu nhiên.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi bắt đầu ván mới, cần reset những gì?",
+      "code_snippet": null,
+      "options": ["Điểm, mạng, danh sách vật thể, độ khó", "Chỉ điểm số", "Chỉ màu nền", "Không cần gì"],
+      "correct_index": 0,
+      "explanation": "Reset toàn bộ dữ liệu ván để ván mới bắt đầu sạch sẽ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao nên truyền đối tượng lớn qua const reference?",
+      "code_snippet": null,
+      "options": ["Tránh copy tốn kém mà vẫn đảm bảo không sửa đối tượng", "Để tăng điểm số", "Vì SFML bắt buộc", "Để tự động xóa đối tượng"],
+      "correct_index": 0,
+      "explanation": "const reference tránh sao chép dữ liệu lớn và đảm bảo hàm không thay đổi đối tượng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách đóng gói game để gửi cho người khác?",
+      "code_snippet": null,
+      "options": ["Nén file .exe + DLL + thư mục assets thành một file zip", "Gửi mỗi file .cpp", "Gửi file .sln", "Gửi ảnh chụp màn hình"],
+      "correct_index": 0,
+      "explanation": "Đóng gói đủ file chạy được (exe, DLL, tài nguyên) thành một gói để chia sẻ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách quản lý bộ nhớ an toàn cho danh sách vật thể động?",
+      "code_snippet": null,
+      "options": ["Dùng std::vector chứa đối tượng giá trị (hoặc vector<unique_ptr>)", "Dùng new thủ công rồi quên delete", "Dùng mảng thô kích thước cố định 1", "Dùng con trỏ chưa khởi tạo"],
+      "correct_index": 0,
+      "explanation": "std::vector tự quản lý bộ nhớ, tránh rò rỉ so với new/delete thủ công.",
+      "difficulty": 3
+    },
+    {
+      "question": "Cách đo và hiển thị FPS trong game?",
+      "code_snippet": null,
+      "options": ["FPS = 1 / dt, với dt lấy từ sf::Clock", "FPS = số đối tượng trên màn hình", "FPS = điểm số hiện tại", "Không thể đo FPS"],
+      "correct_index": 0,
+      "explanation": "Mỗi khung hình mất dt giây, nên FPS trung bình là 1 / dt.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau có vấn đề gì?",
+      "code_snippet": "for (size_t i = 0; i < objs.size(); ++i) {\n    if (objs[i].hetHan())\n        objs.erase(objs.begin() + i);\n}",
+      "options": ["Sau erase không được tăng i nên có thể bỏ sót phần tử", "Không có vấn đề gì", "Thiếu dấu chấm phẩy", "vector không hỗ trợ erase"],
+      "correct_index": 0,
+      "explanation": "Sau erase, phần tử phía sau dồn lên vị trí i; tăng i ngay sẽ bỏ qua một phần tử.",
+      "difficulty": 3
+    },
+    {
+      "question": "Vì sao nên dùng hộp bao (getGlobalBounds) thay vì so sánh tọa độ bằng ==?",
+      "code_snippet": null,
+      "options": ["Vì tọa độ hiếm khi trùng khít, hộp bao kiểm tra vùng chồng lấn chính xác hơn", "Vì dấu == chậm hơn", "Vì getGlobalBounds trả về int", "Vì SFML không cho dùng dấu =="],
+      "correct_index": 0,
+      "explanation": "Hai vật chạm nhau khi vùng của chúng chồng lấn, không phải khi tọa độ bằng nhau.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Đếm số vật hứng được",
+      "description": "Người chơi là một thanh rộng 3 đơn vị nằm ở cột playerX trên lưới. Các vật rơi xuống tại các cột cho trước; một vật được hứng nếu cột của nó cách cột người chơi không quá 1 đơn vị. Dòng đầu gồm hai số nguyên N (số vật) và playerX. N dòng tiếp theo, mỗi dòng một số nguyên là cột của vật. In ra số vật hứng được.",
+      "test_cases": [
+        { "input": "3 5\n4\n5\n7", "expected_output": "2", "is_sample": true, "note": "Vật ở cột 7 bị bỏ lỡ" },
+        { "input": "1 0\n5", "expected_output": "0", "is_sample": true, "note": "Vật quá xa" },
+        { "input": "4 2\n1\n2\n3\n4", "expected_output": "3", "is_sample": false, "note": "Vật ở cột 4 bị bỏ lỡ" },
+        { "input": "5 10\n8\n9\n10\n11\n12", "expected_output": "3", "is_sample": false, "note": "Chỉ hứng ba vật giữa" }
+      ],
+      "hints": [
+        "Đọc N và playerX trước, rồi đọc lần lượt N cột vật.",
+        "Khoảng cách = |x - playerX|; có thể tính bằng cách lấy hiệu rồi đổi dấu nếu âm.",
+        "Vật được hứng khi khoảng cách <= 1 (thanh rộng 3, tức nửa bên phải và nửa bên trái mỗi bên 1)."
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n, playerX;\n    if (cin >> n >> playerX) {\n        int count = 0;\n        for (int i = 0; i < n; ++i) {\n            int x;\n            cin >> x;\n            int d = x - playerX;\n            if (d < 0) d = -d;\n            if (d <= 1) ++count;\n        }\n        cout << count;\n    }\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

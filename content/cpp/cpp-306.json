@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "sf::SoundBuffer và sf::Sound khác nhau thế nào?",
+      "code_snippet": null,
+      "options": ["Buffer giữ dữ liệu âm thanh, Sound là bộ phát", "Giống hệt nhau", "Sound giữ dữ liệu, Buffer phát", "Cả hai đều là hình ảnh"],
+      "correct_index": 0,
+      "explanation": "SoundBuffer chứa dữ liệu âm thanh; sf::Sound là đối tượng phát buffer đó.",
+      "difficulty": 1
+    },
+    {
+      "question": "Hàm nào phát âm thanh của sf::Sound?",
+      "code_snippet": null,
+      "options": ["sound.play()", "sound.start()", "sound.run()", "sound.exec()"],
+      "correct_index": 0,
+      "explanation": "sf::Sound phát âm thanh bằng sound.play().",
+      "difficulty": 1
+    },
+    {
+      "question": "Nạp một file âm thanh vào SoundBuffer bằng lệnh nào?",
+      "code_snippet": null,
+      "options": ["buffer.loadFromFile(\"hit.wav\")", "buffer.open(\"hit.wav\")", "buffer.read(\"hit.wav\")", "buffer.load(\"hit.wav\")"],
+      "correct_index": 0,
+      "explanation": "SoundBuffer dùng loadFromFile để nạp file âm thanh vào bộ nhớ.",
+      "difficulty": 1
+    },
+    {
+      "question": "Khi nào nên dùng sf::Music thay vì sf::Sound?",
+      "code_snippet": null,
+      "options": ["Với nhạc nền dài, vì Music phát theo luồng", "Với hiệu ứng ngắn vài giây", "Khi cần vẽ hình", "Khi cần xử lý chuột"],
+      "correct_index": 0,
+      "explanation": "sf::Music phát file theo luồng nên phù hợp với nhạc dài, không nạp hết vào RAM.",
+      "difficulty": 2
+    },
+    {
+      "question": "music.setLoop(true) làm gì?",
+      "code_snippet": null,
+      "options": ["Phát lặp lại nhạc khi hết", "Tắt nhạc", "Tăng âm lượng", "Đổi sang bài nhạc khác"],
+      "correct_index": 0,
+      "explanation": "setLoop(true) khiến nhạc tự phát lại khi kết thúc, dùng cho nhạc nền game.",
+      "difficulty": 1
+    },
+    {
+      "question": "Nạp font chữ bằng lệnh nào?",
+      "code_snippet": null,
+      "options": ["font.loadFromFile(\"arial.ttf\")", "font.open(\"arial.ttf\")", "font.load(\"arial.ttf\")", "font.read(\"arial.ttf\")"],
+      "correct_index": 0,
+      "explanation": "sf::Font dùng loadFromFile để nạp file font TrueType.",
+      "difficulty": 1
+    },
+    {
+      "question": "sf::Text cần gì để hiển thị được chữ?",
+      "code_snippet": null,
+      "options": ["Một sf::Font còn sống", "Một sf::SoundBuffer", "Một sf::Sprite", "Một sf::Clock"],
+      "correct_index": 0,
+      "explanation": "Text cần một font còn tồn tại trong suốt thời gian dùng; font gán bằng setFont.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đổi nội dung hiển thị của sf::Text bằng lệnh nào?",
+      "code_snippet": null,
+      "options": ["text.setString(...)", "text.setText(...)", "text.write(...)", "text.setContent(...)"],
+      "correct_index": 0,
+      "explanation": "Nội dung chữ đặt bằng setString, thường kèm std::to_string cho điểm số.",
+      "difficulty": 1
+    },
+    {
+      "question": "text.setCharacterSize(24) đặt gì?",
+      "code_snippet": null,
+      "options": ["Cỡ chữ 24 pixel", "Số ký tự tối đa là 24", "Màu chữ", "Vị trí chữ"],
+      "correct_index": 0,
+      "explanation": "setCharacterSize đặt cỡ (chiều cao) ký tự theo pixel.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khai báo trạng thái game gọn gàng trong C++ hiện đại là cách nào?",
+      "code_snippet": null,
+      "options": ["enum class GameState { Menu, Playing, GameOver };", "#define MENU 0", "int state = 1;", "string state = \"menu\";"],
+      "correct_index": 0,
+      "explanation": "enum class giới hạn phạm vi giá trị và đặt tên rõ ràng cho các trạng thái.",
+      "difficulty": 2
+    },
+    {
+      "question": "Để rẽ nhánh theo trạng thái game, dùng cấu trúc nào?",
+      "code_snippet": null,
+      "options": ["switch (state) { case GameState::Menu: ... }", "if (state == \"menu\")", "goto state;", "while (state == Menu)"],
+      "correct_index": 0,
+      "explanation": "switch trên enum class giúp xử lý riêng cho từng trạng thái rõ ràng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi chơi lại (restart), việc quan trọng nhất là gì?",
+      "code_snippet": null,
+      "options": ["Reset toàn bộ dữ liệu ván cũ: điểm, mạng, danh sách vật thể", "Chỉ đổi màu nền", "Tạo cửa sổ mới", "Không cần làm gì"],
+      "correct_index": 0,
+      "explanation": "Nếu quên reset, ván mới sẽ bắt đầu với dữ liệu cũ (điểm, vật thể còn sót).",
+      "difficulty": 2
+    },
+    {
+      "question": "Kiểm tra một sf::Sound đang phát bằng lệnh nào?",
+      "code_snippet": null,
+      "options": ["sound.getStatus() == sf::Sound::Playing", "sound.isPlaying()", "sound.active()", "sound.playing"],
+      "correct_index": 0,
+      "explanation": "getStatus() trả về trạng thái (Stopped, Paused, Playing) của sound.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nếu cần phát nhiều hiệu ứng âm thanh đồng thời, nên làm gì?",
+      "code_snippet": null,
+      "options": ["Tạo nhiều đối tượng sf::Sound (hoặc một pool các sound)", "Dùng một sf::Sound cho mọi hiệu ứng", "Dùng sf::Music", "Không thể phát đồng thời"],
+      "correct_index": 0,
+      "explanation": "Mỗi sf::Sound chỉ phát một lúc; muốn đồng thời phải có nhiều đối tượng sf::Sound dùng chung buffer.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách nối điểm số vào chuỗi để hiển thị bằng sf::Text?",
+      "code_snippet": null,
+      "options": ["\"Score: \" + std::to_string(score)", "\"Score: \" + score", "\"Score: \" . score", "score + \"Score: \""],
+      "correct_index": 0,
+      "explanation": "Phải dùng std::to_string để đổi số sang chuỗi trước khi nối với chuỗi khác.",
+      "difficulty": 2
+    },
+    {
+      "question": "Dừng nhạc nền khi chuyển sang Game Over bằng lệnh nào?",
+      "code_snippet": null,
+      "options": ["music.stop()", "music.pause()", "music.close()", "music.end()"],
+      "correct_index": 0,
+      "explanation": "music.stop() dừng phát; pause() chỉ tạm dừng còn giữ vị trí.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau chuyển sang Game Over khi nào?",
+      "code_snippet": "case GameState::Playing:\n    // update game...\n    if (lives <= 0)\n        state = GameState::GameOver;\n    break;",
+      "options": ["Khi số mạng lives <= 0", "Khi điểm score > 0", "Khi bấm phím Space", "Khi FPS giảm xuống"],
+      "correct_index": 0,
+      "explanation": "Trong trạng thái Playing, hết mạng (lives <= 0) thì chuyển sang GameOver.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao không nên chạy logic gameplay khi đang ở trạng thái Menu?",
+      "code_snippet": null,
+      "options": ["Vì game chưa bắt đầu, chạy sẽ làm sai trạng thái", "Vì sẽ hết pin", "Vì Menu không có hình", "Không có lý do gì"],
+      "correct_index": 0,
+      "explanation": "Chỉ cập nhật gameplay khi đang chơi; ở Menu phải chờ người chơi nhấn bắt đầu.",
+      "difficulty": 3
+    },
+    {
+      "question": "text.setOrigin(...) thường dùng để làm gì khi hiển thị điểm?",
+      "code_snippet": null,
+      "options": ["Canh giữa hoặc canh lề text dựa trên getLocalBounds", "Đổi font chữ", "Tô màu text", "Đổi nội dung text"],
+      "correct_index": 0,
+      "explanation": "Đặt origin theo getLocalBounds giúp canh giữa text hoặc canh sát lề phải.",
+      "difficulty": 3
+    },
+    {
+      "question": "setPosition của sf::Text đặt cái gì?",
+      "code_snippet": null,
+      "options": ["Vị trí của text theo origin đã chọn", "Kích thước chữ", "Màu chữ", "Font chữ"],
+      "correct_index": 0,
+      "explanation": "setPosition đặt vị trí mà tại đó origin của text nằm.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Tính điểm, mạng và trạng thái game",
+      "description": "Mỗi đồng xu hứng được cộng 10 điểm; mỗi lần bị đánh trúng mất 1 mạng. Người chơi bắt đầu với 0 điểm và 3 mạng. Đọc hai số nguyên coins (số xu hứng được) và hits (số lần bị trúng). Điểm = coins * 10; mạng = max(0, 3 - hits). In ra ba giá trị cách nhau bởi dấu cách: điểm, mạng, và trạng thái PLAYING nếu mạng > 0, ngược lại GAME OVER.",
+      "test_cases": [
+        { "input": "5 2", "expected_output": "50 1 PLAYING", "is_sample": true, "note": "Còn mạng" },
+        { "input": "0 3", "expected_output": "0 0 GAME OVER", "is_sample": true, "note": "Hết mạng đúng lúc" },
+        { "input": "10 4", "expected_output": "100 0 GAME OVER", "is_sample": false, "note": "Bị trúng nhiều hơn số mạng" },
+        { "input": "0 0", "expected_output": "0 3 PLAYING", "is_sample": false, "note": "Chưa làm gì" }
+      ],
+      "hints": [
+        "Điểm = coins * 10.",
+        "Mạng = 3 - hits, nhưng phải chặn không cho âm: nếu < 0 thì đặt bằng 0.",
+        "Trạng thái: cout << (lives > 0 ? \"PLAYING\" : \"GAME OVER\");"
+      ],
+      "solution": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int coins, hits;\n    if (cin >> coins >> hits) {\n        int score = coins * 10;\n        int lives = 3 - hits;\n        if (lives < 0) lives = 0;\n        cout << score << \" \" << lives << \" \" << (lives > 0 ? \"PLAYING\" : \"GAME OVER\");\n    }\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}

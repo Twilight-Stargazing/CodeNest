@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Thư viện chuẩn nào dùng để đo thời gian thực thi trong C++?",
+      "code_snippet": null,
+      "options": ["<time.h>", "<chrono>", "<clock>", "<timer>"],
+      "correct_index": 1,
+      "explanation": "C++ hiện đại dùng <chrono> để đo thời gian.",
+      "difficulty": 1
+    },
+    {
+      "question": "high_resolution_clock dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Đo thời gian với độ phân giải cao", "Đọc tệp nhanh", "Tạo luồng", "Sắp xếp mảng"],
+      "correct_index": 0,
+      "explanation": "high_resolution_clock cung cấp mốc thời gian chính xác cao để đo hiệu năng.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi xử lý tệp dữ liệu lớn, bước nào thường tốn thời gian nhất?",
+      "code_snippet": null,
+      "options": ["Đọc/ghi tệp (I/O)", "Cộng hai số", "Gọi cout", "Khai báo biến"],
+      "correct_index": 0,
+      "explanation": "I/O đĩa thường là điểm nghẽn lớn nhất khi xử lý dữ liệu lớn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Hàm now() trong <chrono> trả về gì?",
+      "code_snippet": null,
+      "options": ["Một time_point (mốc thời gian)", "Số nguyên mili giây", "Chuỗi ngày giờ", "Một duration"],
+      "correct_index": 0,
+      "explanation": "now() trả về time_point; hiệu hai time_point cho ra duration.",
+      "difficulty": 2
+    },
+    {
+      "question": "duration_cast<milliseconds>(d).count() làm gì?",
+      "code_snippet": null,
+      "options": ["Đổi duration sang mili giây và lấy số đếm", "Tạo duration mới", "Xóa duration", "In trực tiếp"],
+      "correct_index": 0,
+      "explanation": "duration_cast đổi đơn vị thời lượng; count() lấy số lượng đơn vị.",
+      "difficulty": 3
+    },
+    {
+      "question": "Pipeline phân tích dữ liệu điển hình gồm các bước nào?",
+      "code_snippet": null,
+      "options": ["Đọc dữ liệu, phân tích, in báo cáo", "Chỉ in báo cáo", "Chỉ sắp xếp", "Chỉ mở tệp"],
+      "correct_index": 0,
+      "explanation": "Quy trình: đọc dữ liệu -> tính thống kê -> xuất báo cáo.",
+      "difficulty": 1
+    },
+    {
+      "question": "Để so sánh đơn luồng với đa luồng cần làm gì?",
+      "code_snippet": null,
+      "options": ["Đo thời gian chạy của cả hai", "Chỉ chạy một cách", "Đếm số dòng mã", "Đo dung lượng tệp"],
+      "correct_index": 0,
+      "explanation": "Phải đo thời gian thực thi của cả hai phiên bản trên cùng dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao nên đọc dữ liệu từ tệp chỉ một lần?",
+      "code_snippet": null,
+      "options": ["Giảm chi phí I/O", "Vì tệp chỉ đọc được một lần", "Vì getline tự xóa tệp", "Để tiết kiệm RAM"],
+      "correct_index": 0,
+      "explanation": "Đọc tệp nhiều lần nhân chi phí I/O lên; nên đọc một lần vào bộ nhớ.",
+      "difficulty": 2
+    },
+    {
+      "question": "Gọi reserve() cho vector khi biết trước kích thước có tác dụng gì?",
+      "code_snippet": null,
+      "options": ["Giảm số lần cấp phát lại bộ nhớ", "Sắp xếp vector", "Xóa vector", "Đổi kiểu phần tử"],
+      "correct_index": 0,
+      "explanation": "reserve cấp trước bộ nhớ nên push_back ít phải cấp phát lại, nhanh hơn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Khi cộng tổng các số nguyên lớn, nên dùng kiểu nào để tránh tràn?",
+      "code_snippet": null,
+      "options": ["short", "int", "long long", "bool"],
+      "correct_index": 2,
+      "explanation": "long long 64-bit chứa được tổng lớn mà int dễ tràn.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao tăng tốc đọc tệp bằng nhiều luồng thường không hiệu quả?",
+      "code_snippet": null,
+      "options": ["I/O đĩa bị giới hạn, không song song tốt", "Vì getline không dùng được trong luồng", "Vì tệp quá lớn", "Vì C++ cấm đa luồng với tệp"],
+      "correct_index": 0,
+      "explanation": "Tốc độ đĩa là giới hạn chung; nhiều luồng đọc cùng đĩa không nhanh hơn nhiều.",
+      "difficulty": 3
+    },
+    {
+      "question": "Sau khi song song hóa phép tính tổng, cách kiểm chứng kết quả đúng là gì?",
+      "code_snippet": null,
+      "options": ["So sánh với kết quả của cách đơn luồng", "In ra rồi đoán", "Chạy lại nhiều lần", "Bỏ qua kiểm tra"],
+      "correct_index": 0,
+      "explanation": "So với đơn luồng là cách chắc chắn để phát hiện sai do race condition.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "auto t1 = high_resolution_clock::now();\n// cong viec\nauto t2 = high_resolution_clock::now();\nauto ms = duration_cast<milliseconds>(t2 - t1).count();",
+      "options": ["Số mili giây thực thi", "Số giây", "Một time_point", "Số nano giây"],
+      "correct_index": 0,
+      "explanation": "duration_cast<milliseconds>(t2-t1).count() cho số mili giây đã trôi qua.",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi đo hiệu năng, nên tránh điều gì?",
+      "code_snippet": null,
+      "options": ["Chỉ đo một lần với dữ liệu quá nhỏ", "Đo với dữ liệu lớn", "Chạy trên máy thật", "So sánh hai cách trên cùng dữ liệu"],
+      "correct_index": 0,
+      "explanation": "Dữ liệu nhỏ và đo một lần dễ bị nhiễu; nên dùng dữ liệu lớn và chạy lặp.",
+      "difficulty": 3
+    },
+    {
+      "question": "Báo cáo phân tích dữ liệu thường nên gồm những gì?",
+      "code_snippet": null,
+      "options": ["Số dòng, tổng, trung bình, min, max, trung vị", "Chỉ số dòng", "Chỉ trung bình", "Chỉ tên tệp"],
+      "correct_index": 0,
+      "explanation": "Báo cáo nên tóm tắt các chỉ số thống kê chính của dữ liệu.",
+      "difficulty": 1
+    },
+    {
+      "question": "Sự khác nhau giữa milliseconds và nanoseconds trong <chrono> là gì?",
+      "code_snippet": null,
+      "options": ["Đơn vị thời lượng khác nhau", "Kiểu số khác nhau", "Không khác gì", "milliseconds là thời điểm"],
+      "correct_index": 0,
+      "explanation": "Cả hai là đơn vị duration; nanoseconds mịn hơn milliseconds.",
+      "difficulty": 2
+    },
+    {
+      "question": "Nếu kết quả đa luồng khác kết quả đơn luồng, nghi ngờ nguyên nhân nào?",
+      "code_snippet": null,
+      "options": ["Race condition hoặc chia đoạn sai", "Sai số dấu phẩy động", "Lỗi in ấn", "Tệp bị hỏng"],
+      "correct_index": 0,
+      "explanation": "Kết quả khác nhau là dấu hiệu kinh điển của race condition hoặc chia dữ liệu sai.",
+      "difficulty": 2
+    },
+    {
+      "question": "Chia mảng lớn cho các luồng theo đoạn chỉ số liên tiếp có lợi gì?",
+      "code_snippet": null,
+      "options": ["Tăng tính cục bộ bộ nhớ cache", "Giảm độ chính xác", "Tăng tràn số", "Không có lợi gì"],
+      "correct_index": 0,
+      "explanation": "Truy cập liên tiếp giúp tận dụng cache tốt hơn, tăng hiệu năng.",
+      "difficulty": 3
+    },
+    {
+      "question": "Khi không mở được tệp dữ liệu, chương trình nên làm gì?",
+      "code_snippet": null,
+      "options": ["Báo lỗi và thoát", "Tiếp tục với dữ liệu rỗng trong im lặng", "Tự tạo tệp mới", "Bỏ qua dòng"],
+      "correct_index": 0,
+      "explanation": "Kiểm tra if(!fin) rồi báo lỗi và thoát an toàn thay vì xử lý sai.",
+      "difficulty": 1
+    },
+    {
+      "question": "Về tối ưu hiệu năng, nguyên tắc đúng là gì?",
+      "code_snippet": null,
+      "options": ["Đo trước rồi mới tối ưu", "Tối ưu mọi chỗ ngay từ đầu", "Không bao giờ đo", "Luôn dùng đa luồng"],
+      "correct_index": 0,
+      "explanation": "Đo đạc để tìm điểm nghẽn thật rồi tối ưu, tránh tối ưu mò.",
+      "difficulty": 2
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Báo cáo thống kê từ dữ liệu CSV",
+      "description": "Dòng đầu là số nguyên n (1 <= n <= 100000). n dòng tiếp theo, mỗi dòng dạng ten,diem (tên không chứa dấu phẩy, điểm là số nguyên). In một dòng báo cáo theo đúng định dạng: n=<số> tong=<tổng> mean=<trung bình 2 chữ số thập phân> min=<nhỏ nhất> max=<lớn nhất> median=<trung vị 1 chữ số thập phân>. Các thành phần cách nhau bởi một dấu cách.",
+      "test_cases": [
+        { "input": "3\nAn,8\nBinh,6\nChi,9", "expected_output": "n=3 tong=23 mean=7.67 min=6 max=9 median=8.0", "is_sample": true, "note": "n lẻ" },
+        { "input": "4\nA,1\nB,2\nC,3\nD,4", "expected_output": "n=4 tong=10 mean=2.50 min=1 max=4 median=2.5", "is_sample": true, "note": "n chẵn" },
+        { "input": "1\nX,10", "expected_output": "n=1 tong=10 mean=10.00 min=10 max=10 median=10.0", "is_sample": false, "note": "Một dòng" },
+        { "input": "5\nA,0\nB,0\nC,0\nD,0\nE,10", "expected_output": "n=5 tong=10 mean=2.00 min=0 max=10 median=0.0", "is_sample": false, "note": "Có giá trị 0" }
+      ],
+      "hints": [
+        "Đọc n rồi bỏ phần còn lại của dòng đầu trước khi getline từng dòng.",
+        "Tách ten,diem bằng stringstream với dấu phân cách ','.",
+        "Trung bình in 2 chữ số, trung vị in 1 chữ số: dùng fixed và setprecision."
+      ],
+      "solution": "#include <iostream>\n#include <iomanip>\n#include <sstream>\n#include <string>\n#include <vector>\n#include <algorithm>\n#include <numeric>\nusing namespace std;\n\nint main() {\n    int n;\n    if (!(cin >> n)) return 0;\n    string bo;\n    getline(cin, bo);\n\n    vector<int> diem;\n    for (int i = 0; i < n; ++i) {\n        string line;\n        if (!getline(cin, line)) break;\n        if (line.empty()) { --i; continue; }\n        stringstream ss(line);\n        string ten;\n        int d = 0;\n        getline(ss, ten, ',');\n        ss >> d;\n        diem.push_back(d);\n    }\n\n    size_t k = diem.size();\n    long long tong = accumulate(diem.begin(), diem.end(), 0LL);\n    double mean = k ? (double)tong / k : 0.0;\n    int mn = *min_element(diem.begin(), diem.end());\n    int mx = *max_element(diem.begin(), diem.end());\n\n    vector<int> s = diem;\n    sort(s.begin(), s.end());\n    double median = (k % 2 == 1)\n        ? s[k / 2]\n        : (s[k / 2 - 1] + s[k / 2]) / 2.0;\n\n    cout << \"n=\" << k << \" tong=\" << tong\n         << \" mean=\" << fixed << setprecision(2) << mean\n         << \" min=\" << mn << \" max=\" << mx\n         << \" median=\" << setprecision(1) << median << endl;\n    return 0;\n}",
+      "difficulty": 3
+    }
+  ]
+}

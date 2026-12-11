@@ -1,0 +1,183 @@
+{
+  "quizzes": [
+    {
+      "question": "Thư viện nào cung cấp ifstream và ofstream?",
+      "code_snippet": null,
+      "options": ["<iostream>", "<fstream>", "<sstream>", "<string>"],
+      "correct_index": 1,
+      "explanation": "ifstream và ofstream là luồng tệp, nằm trong <fstream>.",
+      "difficulty": 1
+    },
+    {
+      "question": "getline(fin, line) đọc gì từ tệp?",
+      "code_snippet": null,
+      "options": ["Một ký tự", "Một dòng tới ký tự xuống dòng", "Toàn bộ tệp", "Một số nguyên"],
+      "correct_index": 1,
+      "explanation": "getline mặc định đọc tới ký tự '\\n' và bỏ ký tự đó.",
+      "difficulty": 1
+    },
+    {
+      "question": "Cách kiểm tra mở tệp thành công là gì?",
+      "code_snippet": null,
+      "options": ["if (fin)", "if (fin == true)", "Cả hai cách trên", "Không cần kiểm tra"],
+      "correct_index": 2,
+      "explanation": "ifstream chuyển đổi sang bool theo trạng thái, nên cả if(fin) lẫn if(fin==true) đều kiểm tra được.",
+      "difficulty": 2
+    },
+    {
+      "question": "Vì sao sau cin >> n rồi gọi getline(cin, line) thì line có thể rỗng?",
+      "code_snippet": null,
+      "options": ["Vì getline bị lỗi", "Vì ký tự xuống dòng còn sót trong bộ đệm", "Vì thiếu include", "Vì line chưa khởi tạo"],
+      "correct_index": 1,
+      "explanation": "toán tử >> để lại ký tự Enter trong bộ đệm, getline đọc ngay dòng trống đó.",
+      "difficulty": 3
+    },
+    {
+      "question": "stringstream dùng để làm gì?",
+      "code_snippet": null,
+      "options": ["Ghi tệp nhị phân", "Tách chuỗi thành các trường", "Đo kích thước dãy", "Sắp xếp vector"],
+      "correct_index": 1,
+      "explanation": "stringstream cho phép dùng getline và >> trên một chuỗi để tách trường.",
+      "difficulty": 2
+    },
+    {
+      "question": "Dấu phân cách mặc định của getline là ký tự nào?",
+      "code_snippet": null,
+      "options": ["','", "'\\n'", "'\\t'", "';'"],
+      "correct_index": 1,
+      "explanation": "getline mặc định dùng ký tự xuống dòng '\\n' làm dấu phân cách.",
+      "difficulty": 1
+    },
+    {
+      "question": "getline(ss, field, ',') đọc tới đâu?",
+      "code_snippet": null,
+      "options": ["Hết chuỗi", "Tới dấu phẩy", "Tới khoảng trắng", "Tới dấu chấm"],
+      "correct_index": 1,
+      "explanation": "Tham số thứ ba là dấu phân cách, ở đây là dấu phẩy.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau làm gì khi tệp không tồn tại?",
+      "code_snippet": "ifstream fin(\"a.txt\");\nif (!fin) cout << \"loi\";",
+      "options": ["In ra loi", "Tạo tệp mới", "Lỗi biên dịch", "Không làm gì"],
+      "correct_index": 0,
+      "explanation": "Khi mở tệp thất bại, !fin là true nên in ra loi.",
+      "difficulty": 1
+    },
+    {
+      "question": "ofstream mặc định mở tệp ở chế độ nào?",
+      "code_snippet": null,
+      "options": ["Ghi nối vào cuối", "Ghi đè (xóa nội dung cũ)", "Chỉ đọc", "Chỉ đọc ký tự"],
+      "correct_index": 1,
+      "explanation": "Mặc định ofstream ghi đè nội dung tệp (trunc).",
+      "difficulty": 3
+    },
+    {
+      "question": "Để ghi nối vào cuối tệp cần thêm chế độ nào?",
+      "code_snippet": null,
+      "options": ["ios::trunc", "ios::app", "ios::binary", "ios::read"],
+      "correct_index": 1,
+      "explanation": "ios::app mở tệp ở chế độ ghi nối vào cuối.",
+      "difficulty": 2
+    },
+    {
+      "question": "stoi(\"42\") trả về gì?",
+      "code_snippet": null,
+      "options": ["Chuỗi \"42\"", "Số nguyên 42", "Số thực 42.0", "Lỗi"],
+      "correct_index": 1,
+      "explanation": "stoi chuyển chuỗi thành số nguyên int.",
+      "difficulty": 1
+    },
+    {
+      "question": "Vì sao thường phải bỏ dòng tiêu đề của tệp CSV?",
+      "code_snippet": null,
+      "options": ["Vì dòng đầu chứa tên cột, không phải dữ liệu", "Vì dòng đầu luôn trống", "Vì CSV không có tiêu đề", "Vì getline bỏ qua nó"],
+      "correct_index": 0,
+      "explanation": "Dòng tiêu đề chứa tên cột nên cần bỏ trước khi xử lý dữ liệu.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "stringstream ss(\"a,b,c\");\nstring f;\nwhile (getline(ss, f, ',')) cout << f << \" \";",
+      "options": ["a b c", "abc", "a,b,c", "a b"],
+      "correct_index": 0,
+      "explanation": "Tách theo dấu phẩy cho ba trường a, b, c in cách nhau dấu cách.",
+      "difficulty": 2
+    },
+    {
+      "question": "Hàm fin.eof() trả về true khi nào?",
+      "code_snippet": null,
+      "options": ["Khi mở tệp", "Khi đã đọc tới cuối tệp", "Khi tệp rỗng", "Khi ghi tệp"],
+      "correct_index": 1,
+      "explanation": "eof() báo đã chạm cuối tệp; thường dùng while(getline(...)) thay vì tự kiểm tra.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cách ghi một dòng CSV gồm tên và điểm là gì?",
+      "code_snippet": null,
+      "options": ["fout << ten << \",\" << diem << \"\\n\";", "fout << ten << diem;", "fout.write(ten, diem);", "fout.append(ten, diem);"],
+      "correct_index": 0,
+      "explanation": "Ghi các trường phân tách bằng dấu phẩy và kết thúc bằng '\\n'.",
+      "difficulty": 1
+    },
+    {
+      "question": "Kiểm tra luồng tệp bị lỗi (không mở được) bằng cách nào?",
+      "code_snippet": null,
+      "options": ["fin.good()", "fin.fail() hoặc !fin", "fin.close()", "fin.clear()"],
+      "correct_index": 1,
+      "explanation": "fail() (hoặc !fin) cho biết thao tác/mở tệp thất bại.",
+      "difficulty": 2
+    },
+    {
+      "question": "Cạm bẫy nào khi tách CSV bằng getline đơn giản?",
+      "code_snippet": null,
+      "options": ["Trường chứa dấu phẩy trong ngoặc kép bị tách sai", "getline không đọc số", "CSV không dùng dấu phẩy", "getline làm tràn bộ nhớ"],
+      "correct_index": 0,
+      "explanation": "Trường \"Ha Noi, VN\" chứa dấu phẩy sẽ bị tách thành hai, cần phân tích đầy đủ hơn.",
+      "difficulty": 3
+    },
+    {
+      "question": "Đổi chuỗi \"3.14\" sang double bằng hàm nào?",
+      "code_snippet": null,
+      "options": ["stoi", "stod", "atoi", "to_int"],
+      "correct_index": 1,
+      "explanation": "stod chuyển chuỗi thành double.",
+      "difficulty": 2
+    },
+    {
+      "question": "Đoạn mã sau in ra gì?",
+      "code_snippet": "stringstream ss(\"7,8,9\");\nstring s;\ngetline(ss, s, ',');\ncout << s;",
+      "options": ["7", "7,8,9", "8", "9"],
+      "correct_index": 0,
+      "explanation": "Lần gọi đầu tiên đọc tới dấu phẩy đầu tiên nên được \"7\".",
+      "difficulty": 2
+    },
+    {
+      "question": "Khi nào nên dùng while (getline(fin, line))?",
+      "code_snippet": null,
+      "options": ["Để đọc lần lượt mọi dòng tới khi hết tệp", "Để ghi tệp", "Để mở tệp nhị phân", "Để xóa tệp"],
+      "correct_index": 0,
+      "explanation": "getline trả về false khi hết tệp, nên vòng while dừng đúng lúc.",
+      "difficulty": 1
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Đọc CSV điểm và tìm người cao nhất",
+      "description": "Dòng đầu là số nguyên n (1 <= n <= 100000). n dòng tiếp theo, mỗi dòng có dạng ten,diem (tên không chứa dấu phẩy, điểm là số nguyên). In ra tổng điểm và tên người có điểm cao nhất; nếu trùng điểm, chọn người xuất hiện trước. Hai giá trị cách nhau bởi một dấu cách.",
+      "test_cases": [
+        { "input": "3\nAn,8\nBinh,6\nChi,9", "expected_output": "23 Chi", "is_sample": true, "note": "Ba dòng dữ liệu" },
+        { "input": "2\nNam,10\nHoa,10", "expected_output": "20 Nam", "is_sample": true, "note": "Trùng điểm, lấy người trước" },
+        { "input": "1\nKhoa,7", "expected_output": "7 Khoa", "is_sample": false, "note": "Một dòng" },
+        { "input": "4\nA,0\nB,5\nC,5\nD,2", "expected_output": "12 B", "is_sample": false, "note": "Điểm nhỏ và trùng" }
+      ],
+      "hints": [
+        "Đọc n bằng cin >> n rồi bỏ phần còn lại của dòng đầu trước khi getline.",
+        "Dùng stringstream để tách ten và diem theo dấu phẩy.",
+        "So sánh > (không phải >=) để giữ người xuất hiện trước khi trùng điểm."
+      ],
+      "solution": "#include <iostream>\n#include <sstream>\n#include <string>\nusing namespace std;\n\nint main() {\n    int n;\n    if (!(cin >> n)) return 0;\n    string bo;\n    getline(cin, bo);          // bo phan con lai cua dong dau\n\n    long long tong = 0;\n    string tenCaoNhat;\n    int diemCaoNhat = -1;\n\n    for (int i = 0; i < n; ++i) {\n        string line;\n        if (!getline(cin, line)) break;\n        if (line.empty()) { --i; continue; }\n\n        stringstream ss(line);\n        string ten;\n        getline(ss, ten, ',');\n        int diem = 0;\n        ss >> diem;\n\n        tong += diem;\n        if (diem > diemCaoNhat) {\n            diemCaoNhat = diem;\n            tenCaoNhat = ten;\n        }\n    }\n\n    cout << tong << \" \" << tenCaoNhat << endl;\n    return 0;\n}",
+      "difficulty": 2
+    }
+  ]
+}
